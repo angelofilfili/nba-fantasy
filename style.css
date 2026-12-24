@@ -1,0 +1,9 @@
+th, td{
+    padding: 8px;
+    border-bottom: 2.5px solid #000;
+}
+
+th{
+    background-color: #fcd200;
+    -webkit-text-fill-color: #172033;
+}
