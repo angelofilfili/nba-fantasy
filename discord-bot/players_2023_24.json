@@ -1,0 +1,2862 @@
+[
+  {
+    "name": "A.J. Lawson",
+    "team": "DAL",
+    "ppg": 3.2
+  },
+  {
+    "name": "AJ Green",
+    "team": "MIL",
+    "ppg": 4.5
+  },
+  {
+    "name": "AJ Griffin",
+    "team": "ATL",
+    "ppg": 2.4
+  },
+  {
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "ppg": 13.9
+  },
+  {
+    "name": "Aaron Holiday",
+    "team": "HOU",
+    "ppg": 6.6
+  },
+  {
+    "name": "Aaron Nesmith",
+    "team": "IND",
+    "ppg": 12.2
+  },
+  {
+    "name": "Aaron Wiggins",
+    "team": "OKC",
+    "ppg": 6.9
+  },
+  {
+    "name": "Adam Flagler",
+    "team": "OKC",
+    "ppg": 1.5
+  },
+  {
+    "name": "Adama Sanogo",
+    "team": "CHI",
+    "ppg": 4.0
+  },
+  {
+    "name": "Admiral Schofield",
+    "team": "ORL",
+    "ppg": 1.1
+  },
+  {
+    "name": "Al Horford",
+    "team": "BOS",
+    "ppg": 8.6
+  },
+  {
+    "name": "Alec Burks",
+    "team": "NYK",
+    "ppg": 10.4
+  },
+  {
+    "name": "Aleksej Pokusevski",
+    "team": "CHA",
+    "ppg": 5.2
+  },
+  {
+    "name": "Alex Caruso",
+    "team": "CHI",
+    "ppg": 10.1
+  },
+  {
+    "name": "Alex Fudge",
+    "team": "DAL",
+    "ppg": 2.5
+  },
+  {
+    "name": "Alex Len",
+    "team": "SAC",
+    "ppg": 2.5
+  },
+  {
+    "name": "Alondes Williams",
+    "team": "MIA",
+    "ppg": 0.7
+  },
+  {
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "ppg": 21.1
+  },
+  {
+    "name": "Amari Bailey",
+    "team": "CHA",
+    "ppg": 2.3
+  },
+  {
+    "name": "Amen Thompson",
+    "team": "HOU",
+    "ppg": 9.5
+  },
+  {
+    "name": "Amir Coffey",
+    "team": "LAC",
+    "ppg": 6.6
+  },
+  {
+    "name": "Andre Drummond",
+    "team": "CHI",
+    "ppg": 8.4
+  },
+  {
+    "name": "Andre Jackson Jr.",
+    "team": "MIL",
+    "ppg": 2.2
+  },
+  {
+    "name": "Andrew Funk",
+    "team": "CHI",
+    "ppg": 0.0
+  },
+  {
+    "name": "Andrew Nembhard",
+    "team": "IND",
+    "ppg": 9.2
+  },
+  {
+    "name": "Andrew Wiggins",
+    "team": "GSW",
+    "ppg": 13.2
+  },
+  {
+    "name": "Anfernee Simons",
+    "team": "POR",
+    "ppg": 22.6
+  },
+  {
+    "name": "Anthony Black",
+    "team": "ORL",
+    "ppg": 4.6
+  },
+  {
+    "name": "Anthony Davis",
+    "team": "LAL",
+    "ppg": 24.7
+  },
+  {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "ppg": 25.9
+  },
+  {
+    "name": "Anthony Gill",
+    "team": "WAS",
+    "ppg": 3.8
+  },
+  {
+    "name": "Armoni Brooks",
+    "team": "BKN",
+    "ppg": 4.2
+  },
+  {
+    "name": "Ashton Hagans",
+    "team": "POR",
+    "ppg": 4.2
+  },
+  {
+    "name": "Ausar Thompson",
+    "team": "DET",
+    "ppg": 8.8
+  },
+  {
+    "name": "Austin Reaves",
+    "team": "LAL",
+    "ppg": 15.9
+  },
+  {
+    "name": "Ayo Dosunmu",
+    "team": "CHI",
+    "ppg": 12.2
+  },
+  {
+    "name": "Bam Adebayo",
+    "team": "MIA",
+    "ppg": 19.3
+  },
+  {
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "ppg": 4.4
+  },
+  {
+    "name": "Ben Simmons",
+    "team": "BKN",
+    "ppg": 6.1
+  },
+  {
+    "name": "Bennedict Mathurin",
+    "team": "IND",
+    "ppg": 14.5
+  },
+  {
+    "name": "Bilal Coulibaly",
+    "team": "WAS",
+    "ppg": 8.4
+  },
+  {
+    "name": "Bismack Biyombo",
+    "team": "OKC",
+    "ppg": 4.4
+  },
+  {
+    "name": "Blake Wesley",
+    "team": "SAS",
+    "ppg": 4.4
+  },
+  {
+    "name": "Boban Marjanovic",
+    "team": "HOU",
+    "ppg": 3.2
+  },
+  {
+    "name": "Bobby Portis",
+    "team": "MIL",
+    "ppg": 13.8
+  },
+  {
+    "name": "Bogdan Bogdanovi\u0107",
+    "team": "ATL",
+    "ppg": 16.9
+  },
+  {
+    "name": "Bojan Bogdanovic",
+    "team": "NYK",
+    "ppg": 15.2
+  },
+  {
+    "name": "Bol Bol",
+    "team": "PHX",
+    "ppg": 5.2
+  },
+  {
+    "name": "Bones Hyland",
+    "team": "LAC",
+    "ppg": 6.9
+  },
+  {
+    "name": "Bradley Beal",
+    "team": "PHX",
+    "ppg": 18.2
+  },
+  {
+    "name": "Brandin Podziemski",
+    "team": "GSW",
+    "ppg": 9.2
+  },
+  {
+    "name": "Brandon Boston",
+    "team": "LAC",
+    "ppg": 5.2
+  },
+  {
+    "name": "Brandon Clarke",
+    "team": "MEM",
+    "ppg": 11.3
+  },
+  {
+    "name": "Brandon Ingram",
+    "team": "NOP",
+    "ppg": 20.8
+  },
+  {
+    "name": "Brandon Miller",
+    "team": "CHA",
+    "ppg": 17.3
+  },
+  {
+    "name": "Brandon Williams",
+    "team": "DAL",
+    "ppg": 3.2
+  },
+  {
+    "name": "Braxton Key",
+    "team": "DEN",
+    "ppg": 1.1
+  },
+  {
+    "name": "Brice Sensabaugh",
+    "team": "UTA",
+    "ppg": 7.5
+  },
+  {
+    "name": "Brook Lopez",
+    "team": "MIL",
+    "ppg": 12.5
+  },
+  {
+    "name": "Bruce Brown",
+    "team": "TOR",
+    "ppg": 10.8
+  },
+  {
+    "name": "Bruno Fernando",
+    "team": "ATL",
+    "ppg": 6.3
+  },
+  {
+    "name": "Bryce McGowens",
+    "team": "CHA",
+    "ppg": 5.1
+  },
+  {
+    "name": "Buddy Boeheim",
+    "team": "DET",
+    "ppg": 3.4
+  },
+  {
+    "name": "Buddy Hield",
+    "team": "PHI",
+    "ppg": 12.1
+  },
+  {
+    "name": "CJ McCollum",
+    "team": "NOP",
+    "ppg": 20.0
+  },
+  {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "ppg": 22.7
+  },
+  {
+    "name": "Caleb Houstan",
+    "team": "ORL",
+    "ppg": 4.3
+  },
+  {
+    "name": "Caleb Martin",
+    "team": "MIA",
+    "ppg": 10.0
+  },
+  {
+    "name": "Cam Reddish",
+    "team": "LAL",
+    "ppg": 5.4
+  },
+  {
+    "name": "Cam Thomas",
+    "team": "BKN",
+    "ppg": 22.5
+  },
+  {
+    "name": "Cam Whitmore",
+    "team": "HOU",
+    "ppg": 12.3
+  },
+  {
+    "name": "Cameron Johnson",
+    "team": "BKN",
+    "ppg": 13.4
+  },
+  {
+    "name": "Cameron Payne",
+    "team": "PHI",
+    "ppg": 7.4
+  },
+  {
+    "name": "Caris LeVert",
+    "team": "CLE",
+    "ppg": 14.0
+  },
+  {
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "ppg": 6.8
+  },
+  {
+    "name": "Cedi Osman",
+    "team": "SAS",
+    "ppg": 6.8
+  },
+  {
+    "name": "Charles Bassey",
+    "team": "SAS",
+    "ppg": 3.3
+  },
+  {
+    "name": "Charlie Brown Jr.",
+    "team": "NYK",
+    "ppg": 0.8
+  },
+  {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "ppg": 16.5
+  },
+  {
+    "name": "Chimezie Metu",
+    "team": "DET",
+    "ppg": 6.5
+  },
+  {
+    "name": "Chris Boucher",
+    "team": "TOR",
+    "ppg": 6.4
+  },
+  {
+    "name": "Chris Duarte",
+    "team": "SAC",
+    "ppg": 3.9
+  },
+  {
+    "name": "Chris Livingston",
+    "team": "MIL",
+    "ppg": 1.2
+  },
+  {
+    "name": "Chris Paul",
+    "team": "GSW",
+    "ppg": 9.2
+  },
+  {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "ppg": 7.3
+  },
+  {
+    "name": "Christian Wood",
+    "team": "LAL",
+    "ppg": 6.9
+  },
+  {
+    "name": "Chuma Okeke",
+    "team": "ORL",
+    "ppg": 2.3
+  },
+  {
+    "name": "Clint Capela",
+    "team": "ATL",
+    "ppg": 11.5
+  },
+  {
+    "name": "Coby White",
+    "team": "CHI",
+    "ppg": 19.1
+  },
+  {
+    "name": "Cody Martin",
+    "team": "CHA",
+    "ppg": 7.5
+  },
+  {
+    "name": "Cody Zeller",
+    "team": "NOP",
+    "ppg": 1.8
+  },
+  {
+    "name": "Colby Jones",
+    "team": "SAC",
+    "ppg": 2.1
+  },
+  {
+    "name": "Cole Anthony",
+    "team": "ORL",
+    "ppg": 11.6
+  },
+  {
+    "name": "Cole Swider",
+    "team": "MIA",
+    "ppg": 2.3
+  },
+  {
+    "name": "Colin Castleton",
+    "team": "LAL",
+    "ppg": 1.5
+  },
+  {
+    "name": "Collin Gillespie",
+    "team": "DEN",
+    "ppg": 3.6
+  },
+  {
+    "name": "Collin Sexton",
+    "team": "UTA",
+    "ppg": 18.7
+  },
+  {
+    "name": "Corey Kispert",
+    "team": "WAS",
+    "ppg": 13.4
+  },
+  {
+    "name": "Cory Joseph",
+    "team": "GSW",
+    "ppg": 2.4
+  },
+  {
+    "name": "Craig Porter Jr.",
+    "team": "CLE",
+    "ppg": 5.6
+  },
+  {
+    "name": "D'Angelo Russell",
+    "team": "LAL",
+    "ppg": 18.0
+  },
+  {
+    "name": "D'Moi Hodge",
+    "team": "LAL",
+    "ppg": 2.0
+  },
+  {
+    "name": "D.J. Carton",
+    "team": "TOR",
+    "ppg": 2.8
+  },
+  {
+    "name": "D.J. Wilson",
+    "team": "ORL",
+    "ppg": 5.0
+  },
+  {
+    "name": "DaQuan Jeffries",
+    "team": "NYK",
+    "ppg": 0.8
+  },
+  {
+    "name": "Daishen Nix",
+    "team": "MIN",
+    "ppg": 1.8
+  },
+  {
+    "name": "Dalano Banton",
+    "team": "POR",
+    "ppg": 10.3
+  },
+  {
+    "name": "Dalen Terry",
+    "team": "CHI",
+    "ppg": 3.1
+  },
+  {
+    "name": "Damian Jones",
+    "team": "CLE",
+    "ppg": 2.7
+  },
+  {
+    "name": "Damian Lillard",
+    "team": "MIL",
+    "ppg": 24.3
+  },
+  {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "ppg": 11.0
+  },
+  {
+    "name": "Daniel Theis",
+    "team": "LAC",
+    "ppg": 6.3
+  },
+  {
+    "name": "Danilo Gallinari",
+    "team": "MIL",
+    "ppg": 5.7
+  },
+  {
+    "name": "Danny Green",
+    "team": "PHI",
+    "ppg": 0.0
+  },
+  {
+    "name": "Dante Exum",
+    "team": "DAL",
+    "ppg": 7.8
+  },
+  {
+    "name": "Danuel House Jr.",
+    "team": "PHI",
+    "ppg": 4.2
+  },
+  {
+    "name": "Dario Saric",
+    "team": "GSW",
+    "ppg": 8.0
+  },
+  {
+    "name": "Dariq Whitehead",
+    "team": "BKN",
+    "ppg": 1.5
+  },
+  {
+    "name": "Darius Bazley",
+    "team": "UTA",
+    "ppg": 5.3
+  },
+  {
+    "name": "Darius Garland",
+    "team": "CLE",
+    "ppg": 18.0
+  },
+  {
+    "name": "David Duke Jr.",
+    "team": "SAS",
+    "ppg": 6.5
+  },
+  {
+    "name": "David Roddy",
+    "team": "PHX",
+    "ppg": 6.5
+  },
+  {
+    "name": "Davion Mitchell",
+    "team": "SAC",
+    "ppg": 5.3
+  },
+  {
+    "name": "Davis Bertans",
+    "team": "CHA",
+    "ppg": 6.7
+  },
+  {
+    "name": "Day'Ron Sharpe",
+    "team": "BKN",
+    "ppg": 6.8
+  },
+  {
+    "name": "De'Aaron Fox",
+    "team": "SAC",
+    "ppg": 26.6
+  },
+  {
+    "name": "De'Andre Hunter",
+    "team": "ATL",
+    "ppg": 15.6
+  },
+  {
+    "name": "De'Anthony Melton",
+    "team": "PHI",
+    "ppg": 11.1
+  },
+  {
+    "name": "DeAndre Jordan",
+    "team": "DEN",
+    "ppg": 3.9
+  },
+  {
+    "name": "DeJon Jarreau",
+    "team": "MEM",
+    "ppg": 4.8
+  },
+  {
+    "name": "DeMar DeRozan",
+    "team": "CHI",
+    "ppg": 24.0
+  },
+  {
+    "name": "Dean Wade",
+    "team": "CLE",
+    "ppg": 5.4
+  },
+  {
+    "name": "Deandre Ayton",
+    "team": "POR",
+    "ppg": 16.7
+  },
+  {
+    "name": "Dejounte Murray",
+    "team": "ATL",
+    "ppg": 22.5
+  },
+  {
+    "name": "Delon Wright",
+    "team": "MIA",
+    "ppg": 4.5
+  },
+  {
+    "name": "Deni Avdija",
+    "team": "WAS",
+    "ppg": 14.7
+  },
+  {
+    "name": "Dennis Schr\u00f6der",
+    "team": "BKN",
+    "ppg": 14.0
+  },
+  {
+    "name": "Dennis Smith Jr.",
+    "team": "BKN",
+    "ppg": 6.6
+  },
+  {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "ppg": 8.8
+  },
+  {
+    "name": "Dereon Seabron",
+    "team": "NOP",
+    "ppg": 2.3
+  },
+  {
+    "name": "Derrick Jones Jr.",
+    "team": "DAL",
+    "ppg": 8.6
+  },
+  {
+    "name": "Derrick Rose",
+    "team": "MEM",
+    "ppg": 8.0
+  },
+  {
+    "name": "Derrick White",
+    "team": "BOS",
+    "ppg": 15.2
+  },
+  {
+    "name": "Desmond Bane",
+    "team": "MEM",
+    "ppg": 23.7
+  },
+  {
+    "name": "Devin Booker",
+    "team": "PHX",
+    "ppg": 27.1
+  },
+  {
+    "name": "Devin Vassell",
+    "team": "SAS",
+    "ppg": 19.5
+  },
+  {
+    "name": "Devonte' Graham",
+    "team": "SAS",
+    "ppg": 5.0
+  },
+  {
+    "name": "Dexter Dennis",
+    "team": "DAL",
+    "ppg": 5.5
+  },
+  {
+    "name": "Dillon Brooks",
+    "team": "HOU",
+    "ppg": 12.7
+  },
+  {
+    "name": "Dmytro Skapintsev",
+    "team": "NYK",
+    "ppg": 0.0
+  },
+  {
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "ppg": 19.4
+  },
+  {
+    "name": "Dominick Barlow",
+    "team": "SAS",
+    "ppg": 4.4
+  },
+  {
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "ppg": 26.6
+  },
+  {
+    "name": "Donte DiVincenzo",
+    "team": "NYK",
+    "ppg": 15.5
+  },
+  {
+    "name": "Dorian Finney-Smith",
+    "team": "BKN",
+    "ppg": 8.5
+  },
+  {
+    "name": "Doug McDermott",
+    "team": "IND",
+    "ppg": 5.5
+  },
+  {
+    "name": "Draymond Green",
+    "team": "GSW",
+    "ppg": 8.6
+  },
+  {
+    "name": "Drew Eubanks",
+    "team": "PHX",
+    "ppg": 5.1
+  },
+  {
+    "name": "Drew Peterson",
+    "team": "BOS",
+    "ppg": 3.7
+  },
+  {
+    "name": "Dru Smith",
+    "team": "MIA",
+    "ppg": 4.3
+  },
+  {
+    "name": "Duncan Robinson",
+    "team": "MIA",
+    "ppg": 12.9
+  },
+  {
+    "name": "Duop Reath",
+    "team": "POR",
+    "ppg": 9.1
+  },
+  {
+    "name": "Dwight Powell",
+    "team": "DAL",
+    "ppg": 3.3
+  },
+  {
+    "name": "Dylan Windler",
+    "team": "ATL",
+    "ppg": 2.5
+  },
+  {
+    "name": "Dyson Daniels",
+    "team": "NOP",
+    "ppg": 5.8
+  },
+  {
+    "name": "E.J. Liddell",
+    "team": "NOP",
+    "ppg": 0.5
+  },
+  {
+    "name": "Emoni Bates",
+    "team": "CLE",
+    "ppg": 2.7
+  },
+  {
+    "name": "Eric Gordon",
+    "team": "PHX",
+    "ppg": 11.0
+  },
+  {
+    "name": "Eugene Omoruyi",
+    "team": "WAS",
+    "ppg": 4.8
+  },
+  {
+    "name": "Evan Fournier",
+    "team": "DET",
+    "ppg": 6.9
+  },
+  {
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "ppg": 15.7
+  },
+  {
+    "name": "Filip Petrusev",
+    "team": "PHI",
+    "ppg": 1.0
+  },
+  {
+    "name": "Frank Ntilikina",
+    "team": "CHA",
+    "ppg": 1.0
+  },
+  {
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "ppg": 19.7
+  },
+  {
+    "name": "Fred VanVleet",
+    "team": "HOU",
+    "ppg": 17.4
+  },
+  {
+    "name": "Furkan Korkmaz",
+    "team": "PHI",
+    "ppg": 2.5
+  },
+  {
+    "name": "GG Jackson",
+    "team": "MEM",
+    "ppg": 14.6
+  },
+  {
+    "name": "Gabe Vincent",
+    "team": "LAL",
+    "ppg": 3.1
+  },
+  {
+    "name": "Garrett Temple",
+    "team": "TOR",
+    "ppg": 3.3
+  },
+  {
+    "name": "Garrison Mathews",
+    "team": "ATL",
+    "ppg": 4.9
+  },
+  {
+    "name": "Gary Harris",
+    "team": "ORL",
+    "ppg": 6.9
+  },
+  {
+    "name": "Gary Payton II",
+    "team": "GSW",
+    "ppg": 5.5
+  },
+  {
+    "name": "Gary Trent Jr.",
+    "team": "TOR",
+    "ppg": 13.7
+  },
+  {
+    "name": "Georges Niang",
+    "team": "CLE",
+    "ppg": 9.4
+  },
+  {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIL",
+    "ppg": 30.4
+  },
+  {
+    "name": "Goga Bitadze",
+    "team": "ORL",
+    "ppg": 5.0
+  },
+  {
+    "name": "Gordon Hayward",
+    "team": "OKC",
+    "ppg": 9.8
+  },
+  {
+    "name": "Gradey Dick",
+    "team": "TOR",
+    "ppg": 8.5
+  },
+  {
+    "name": "Grant Williams",
+    "team": "CHA",
+    "ppg": 10.3
+  },
+  {
+    "name": "Grayson Allen",
+    "team": "PHX",
+    "ppg": 13.5
+  },
+  {
+    "name": "Greg Brown III",
+    "team": "DAL",
+    "ppg": 2.5
+  },
+  {
+    "name": "Gui Santos",
+    "team": "GSW",
+    "ppg": 3.6
+  },
+  {
+    "name": "Hamidou Diallo",
+    "team": "WAS",
+    "ppg": 1.0
+  },
+  {
+    "name": "Harrison Barnes",
+    "team": "SAC",
+    "ppg": 12.2
+  },
+  {
+    "name": "Harry Giles III",
+    "team": "LAL",
+    "ppg": 2.4
+  },
+  {
+    "name": "Haywood Highsmith",
+    "team": "MIA",
+    "ppg": 6.1
+  },
+  {
+    "name": "Henri Drell",
+    "team": "CHI",
+    "ppg": 2.8
+  },
+  {
+    "name": "Herbert Jones",
+    "team": "NOP",
+    "ppg": 11.0
+  },
+  {
+    "name": "Hunter Tyson",
+    "team": "DEN",
+    "ppg": 1.1
+  },
+  {
+    "name": "Ibou Badji",
+    "team": "POR",
+    "ppg": 1.5
+  },
+  {
+    "name": "Immanuel Quickley",
+    "team": "TOR",
+    "ppg": 17.0
+  },
+  {
+    "name": "Isaac Okoro",
+    "team": "CLE",
+    "ppg": 9.4
+  },
+  {
+    "name": "Isaiah Hartenstein",
+    "team": "NYK",
+    "ppg": 7.8
+  },
+  {
+    "name": "Isaiah Jackson",
+    "team": "IND",
+    "ppg": 6.4
+  },
+  {
+    "name": "Isaiah Joe",
+    "team": "OKC",
+    "ppg": 8.2
+  },
+  {
+    "name": "Isaiah Livers",
+    "team": "DET",
+    "ppg": 5.0
+  },
+  {
+    "name": "Isaiah Mobley",
+    "team": "CLE",
+    "ppg": 2.3
+  },
+  {
+    "name": "Isaiah Stewart",
+    "team": "DET",
+    "ppg": 10.9
+  },
+  {
+    "name": "Isaiah Thomas",
+    "team": "PHX",
+    "ppg": 1.3
+  },
+  {
+    "name": "Isaiah Wong",
+    "team": "IND",
+    "ppg": 2.0
+  },
+  {
+    "name": "Ish Smith",
+    "team": "CHA",
+    "ppg": 3.2
+  },
+  {
+    "name": "Ish Wainright",
+    "team": "PHX",
+    "ppg": 2.1
+  },
+  {
+    "name": "Ivica Zubac",
+    "team": "LAC",
+    "ppg": 11.7
+  },
+  {
+    "name": "Izaiah Brockington",
+    "team": "NOP",
+    "ppg": 4.0
+  },
+  {
+    "name": "JD Davison",
+    "team": "BOS",
+    "ppg": 2.0
+  },
+  {
+    "name": "JT Thor",
+    "team": "CHA",
+    "ppg": 3.2
+  },
+  {
+    "name": "Ja Morant",
+    "team": "MEM",
+    "ppg": 25.1
+  },
+  {
+    "name": "JaVale McGee",
+    "team": "SAC",
+    "ppg": 4.0
+  },
+  {
+    "name": "Jabari Smith Jr.",
+    "team": "HOU",
+    "ppg": 13.7
+  },
+  {
+    "name": "Jabari Walker",
+    "team": "POR",
+    "ppg": 8.9
+  },
+  {
+    "name": "Jack White",
+    "team": "OKC",
+    "ppg": 1.5
+  },
+  {
+    "name": "Jacob Gilyard",
+    "team": "BKN",
+    "ppg": 4.2
+  },
+  {
+    "name": "Jacob Toppin",
+    "team": "NYK",
+    "ppg": 1.4
+  },
+  {
+    "name": "Jaden Hardy",
+    "team": "DAL",
+    "ppg": 7.3
+  },
+  {
+    "name": "Jaden Ivey",
+    "team": "DET",
+    "ppg": 15.4
+  },
+  {
+    "name": "Jaden McDaniels",
+    "team": "MIN",
+    "ppg": 10.5
+  },
+  {
+    "name": "Jaden Springer",
+    "team": "BOS",
+    "ppg": 3.3
+  },
+  {
+    "name": "Jae Crowder",
+    "team": "MIL",
+    "ppg": 6.2
+  },
+  {
+    "name": "Jae'Sean Tate",
+    "team": "HOU",
+    "ppg": 4.1
+  },
+  {
+    "name": "Jahmi'us Ramsey",
+    "team": "TOR",
+    "ppg": 6.7
+  },
+  {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIA",
+    "ppg": 11.9
+  },
+  {
+    "name": "Jake LaRavia",
+    "team": "MEM",
+    "ppg": 10.8
+  },
+  {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "ppg": 11.1
+  },
+  {
+    "name": "Jalen Brunson",
+    "team": "NYK",
+    "ppg": 28.7
+  },
+  {
+    "name": "Jalen Crutcher",
+    "team": "NOP",
+    "ppg": 0.0
+  },
+  {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "ppg": 13.8
+  },
+  {
+    "name": "Jalen Green",
+    "team": "HOU",
+    "ppg": 19.6
+  },
+  {
+    "name": "Jalen Hood-Schifino",
+    "team": "LAL",
+    "ppg": 1.6
+  },
+  {
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "ppg": 16.0
+  },
+  {
+    "name": "Jalen McDaniels",
+    "team": "TOR",
+    "ppg": 3.4
+  },
+  {
+    "name": "Jalen Pickett",
+    "team": "DEN",
+    "ppg": 1.6
+  },
+  {
+    "name": "Jalen Slawson",
+    "team": "SAC",
+    "ppg": 0.7
+  },
+  {
+    "name": "Jalen Smith",
+    "team": "IND",
+    "ppg": 9.9
+  },
+  {
+    "name": "Jalen Suggs",
+    "team": "ORL",
+    "ppg": 12.6
+  },
+  {
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "ppg": 19.1
+  },
+  {
+    "name": "Jalen Wilson",
+    "team": "BKN",
+    "ppg": 5.0
+  },
+  {
+    "name": "Jamal Cain",
+    "team": "MIA",
+    "ppg": 3.7
+  },
+  {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "ppg": 21.2
+  },
+  {
+    "name": "Jamaree Bouyea",
+    "team": "SAS",
+    "ppg": 2.3
+  },
+  {
+    "name": "James Bouknight",
+    "team": "CHA",
+    "ppg": 3.6
+  },
+  {
+    "name": "James Harden",
+    "team": "LAC",
+    "ppg": 16.6
+  },
+  {
+    "name": "James Johnson",
+    "team": "IND",
+    "ppg": 0.9
+  },
+  {
+    "name": "James Wiseman",
+    "team": "DET",
+    "ppg": 7.1
+  },
+  {
+    "name": "Jarace Walker",
+    "team": "IND",
+    "ppg": 3.6
+  },
+  {
+    "name": "Jared Butler",
+    "team": "WAS",
+    "ppg": 6.3
+  },
+  {
+    "name": "Jared Rhoden",
+    "team": "DET",
+    "ppg": 4.9
+  },
+  {
+    "name": "Jaren Jackson Jr.",
+    "team": "MEM",
+    "ppg": 22.5
+  },
+  {
+    "name": "Jarred Vanderbilt",
+    "team": "LAL",
+    "ppg": 5.2
+  },
+  {
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "ppg": 16.5
+  },
+  {
+    "name": "Jason Preston",
+    "team": "UTA",
+    "ppg": 1.7
+  },
+  {
+    "name": "Javon Freeman-Liberty",
+    "team": "TOR",
+    "ppg": 7.0
+  },
+  {
+    "name": "Javonte Green",
+    "team": "CHI",
+    "ppg": 12.2
+  },
+  {
+    "name": "Javonte Smart",
+    "team": "PHI",
+    "ppg": 0.0
+  },
+  {
+    "name": "Jaxson Hayes",
+    "team": "LAL",
+    "ppg": 4.3
+  },
+  {
+    "name": "Jay Huff",
+    "team": "DEN",
+    "ppg": 1.2
+  },
+  {
+    "name": "Jaylen Brown",
+    "team": "BOS",
+    "ppg": 23.0
+  },
+  {
+    "name": "Jaylen Nowell",
+    "team": "SAC",
+    "ppg": 6.2
+  },
+  {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "ppg": 4.0
+  },
+  {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "ppg": 26.9
+  },
+  {
+    "name": "Jeff Dowtin Jr.",
+    "team": "PHI",
+    "ppg": 4.3
+  },
+  {
+    "name": "Jeff Green",
+    "team": "HOU",
+    "ppg": 6.5
+  },
+  {
+    "name": "Jerami Grant",
+    "team": "POR",
+    "ppg": 21.0
+  },
+  {
+    "name": "Jeremiah Robinson-Earl",
+    "team": "NOP",
+    "ppg": 2.9
+  },
+  {
+    "name": "Jeremy Sochan",
+    "team": "SAS",
+    "ppg": 11.6
+  },
+  {
+    "name": "Jericho Sims",
+    "team": "NYK",
+    "ppg": 2.0
+  },
+  {
+    "name": "Jermaine Samuels Jr.",
+    "team": "HOU",
+    "ppg": 1.4
+  },
+  {
+    "name": "Jerome Robinson",
+    "team": "GSW",
+    "ppg": 1.4
+  },
+  {
+    "name": "Jett Howard",
+    "team": "ORL",
+    "ppg": 1.6
+  },
+  {
+    "name": "Jevon Carter",
+    "team": "CHI",
+    "ppg": 5.0
+  },
+  {
+    "name": "Jimmy Butler III",
+    "team": "MIA",
+    "ppg": 20.8
+  },
+  {
+    "name": "Jock Landale",
+    "team": "HOU",
+    "ppg": 4.9
+  },
+  {
+    "name": "Joe Harris",
+    "team": "DET",
+    "ppg": 2.4
+  },
+  {
+    "name": "Joe Ingles",
+    "team": "ORL",
+    "ppg": 4.4
+  },
+  {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "ppg": 34.7
+  },
+  {
+    "name": "John Collins",
+    "team": "UTA",
+    "ppg": 15.1
+  },
+  {
+    "name": "John Konchar",
+    "team": "MEM",
+    "ppg": 4.3
+  },
+  {
+    "name": "Johnny Davis",
+    "team": "WAS",
+    "ppg": 3.0
+  },
+  {
+    "name": "Johnny Juzang",
+    "team": "UTA",
+    "ppg": 7.2
+  },
+  {
+    "name": "Jonas Valan\u010di\u016bnas",
+    "team": "NOP",
+    "ppg": 12.2
+  },
+  {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "ppg": 6.8
+  },
+  {
+    "name": "Jonathan Kuminga",
+    "team": "GSW",
+    "ppg": 16.1
+  },
+  {
+    "name": "Jontay Porter",
+    "team": "DET",
+    "ppg": 4.4
+  },
+  {
+    "name": "Jordan Clarkson",
+    "team": "UTA",
+    "ppg": 17.1
+  },
+  {
+    "name": "Jordan Ford",
+    "team": "SAC",
+    "ppg": 2.0
+  },
+  {
+    "name": "Jordan Goodwin",
+    "team": "MEM",
+    "ppg": 6.5
+  },
+  {
+    "name": "Jordan Hawkins",
+    "team": "NOP",
+    "ppg": 7.8
+  },
+  {
+    "name": "Jordan McLaughlin",
+    "team": "MIN",
+    "ppg": 3.5
+  },
+  {
+    "name": "Jordan Miller",
+    "team": "LAC",
+    "ppg": 1.6
+  },
+  {
+    "name": "Jordan Nwora",
+    "team": "TOR",
+    "ppg": 7.0
+  },
+  {
+    "name": "Jordan Poole",
+    "team": "WAS",
+    "ppg": 17.4
+  },
+  {
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "ppg": 1.7
+  },
+  {
+    "name": "Jose Alvarado",
+    "team": "NOP",
+    "ppg": 7.1
+  },
+  {
+    "name": "Josh Giddey",
+    "team": "OKC",
+    "ppg": 12.3
+  },
+  {
+    "name": "Josh Green",
+    "team": "DAL",
+    "ppg": 8.2
+  },
+  {
+    "name": "Josh Hart",
+    "team": "NYK",
+    "ppg": 9.4
+  },
+  {
+    "name": "Josh Minott",
+    "team": "MIN",
+    "ppg": 1.6
+  },
+  {
+    "name": "Josh Okogie",
+    "team": "PHX",
+    "ppg": 4.6
+  },
+  {
+    "name": "Josh Richardson",
+    "team": "MIA",
+    "ppg": 9.9
+  },
+  {
+    "name": "Joshua Primo",
+    "team": "LAC",
+    "ppg": 1.0
+  },
+  {
+    "name": "Jrue Holiday",
+    "team": "BOS",
+    "ppg": 12.5
+  },
+  {
+    "name": "Juan Toscano-Anderson",
+    "team": "SAC",
+    "ppg": 0.6
+  },
+  {
+    "name": "Jules Bernard",
+    "team": "WAS",
+    "ppg": 3.9
+  },
+  {
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "ppg": 6.8
+  },
+  {
+    "name": "Julian Phillips",
+    "team": "CHI",
+    "ppg": 2.2
+  },
+  {
+    "name": "Julian Strawther",
+    "team": "DEN",
+    "ppg": 4.5
+  },
+  {
+    "name": "Julius Randle",
+    "team": "NYK",
+    "ppg": 24.0
+  },
+  {
+    "name": "Justin Champagnie",
+    "team": "WAS",
+    "ppg": 5.9
+  },
+  {
+    "name": "Justin Holiday",
+    "team": "DEN",
+    "ppg": 4.0
+  },
+  {
+    "name": "Justin Jackson",
+    "team": "MIN",
+    "ppg": 0.0
+  },
+  {
+    "name": "Justin Minaya",
+    "team": "POR",
+    "ppg": 1.8
+  },
+  {
+    "name": "Jusuf Nurki\u0107",
+    "team": "PHX",
+    "ppg": 10.9
+  },
+  {
+    "name": "KJ Martin",
+    "team": "PHI",
+    "ppg": 3.7
+  },
+  {
+    "name": "Kaiser Gates",
+    "team": "NOP",
+    "ppg": 0.0
+  },
+  {
+    "name": "Karl-Anthony Towns",
+    "team": "MIN",
+    "ppg": 21.8
+  },
+  {
+    "name": "Kawhi Leonard",
+    "team": "LAC",
+    "ppg": 23.7
+  },
+  {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "ppg": 15.2
+  },
+  {
+    "name": "Keita Bates-Diop",
+    "team": "BKN",
+    "ppg": 3.7
+  },
+  {
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "ppg": 15.7
+  },
+  {
+    "name": "Kelly Olynyk",
+    "team": "TOR",
+    "ppg": 9.8
+  },
+  {
+    "name": "Kelly Oubre Jr.",
+    "team": "PHI",
+    "ppg": 15.4
+  },
+  {
+    "name": "Kendall Brown",
+    "team": "IND",
+    "ppg": 1.4
+  },
+  {
+    "name": "Kenneth Lofton Jr.",
+    "team": "UTA",
+    "ppg": 4.6
+  },
+  {
+    "name": "Kenrich Williams",
+    "team": "OKC",
+    "ppg": 4.7
+  },
+  {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "DEN",
+    "ppg": 10.1
+  },
+  {
+    "name": "Keon Ellis",
+    "team": "SAC",
+    "ppg": 5.4
+  },
+  {
+    "name": "Keon Johnson",
+    "team": "BKN",
+    "ppg": 6.2
+  },
+  {
+    "name": "Kessler Edwards",
+    "team": "SAC",
+    "ppg": 1.7
+  },
+  {
+    "name": "Kevin Durant",
+    "team": "PHX",
+    "ppg": 27.1
+  },
+  {
+    "name": "Kevin Huerter",
+    "team": "SAC",
+    "ppg": 10.2
+  },
+  {
+    "name": "Kevin Knox II",
+    "team": "POR",
+    "ppg": 7.2
+  },
+  {
+    "name": "Kevin Love",
+    "team": "MIA",
+    "ppg": 8.8
+  },
+  {
+    "name": "Kevon Harris",
+    "team": "ORL",
+    "ppg": 2.0
+  },
+  {
+    "name": "Kevon Looney",
+    "team": "GSW",
+    "ppg": 4.5
+  },
+  {
+    "name": "Keyontae Johnson",
+    "team": "OKC",
+    "ppg": 1.2
+  },
+  {
+    "name": "Keyonte George",
+    "team": "UTA",
+    "ppg": 13.0
+  },
+  {
+    "name": "Khris Middleton",
+    "team": "MIL",
+    "ppg": 15.1
+  },
+  {
+    "name": "Killian Hayes",
+    "team": "DET",
+    "ppg": 6.9
+  },
+  {
+    "name": "Kira Lewis Jr.",
+    "team": "UTA",
+    "ppg": 3.2
+  },
+  {
+    "name": "Klay Thompson",
+    "team": "GSW",
+    "ppg": 17.9
+  },
+  {
+    "name": "Kobe Brown",
+    "team": "LAC",
+    "ppg": 2.0
+  },
+  {
+    "name": "Kobe Bufkin",
+    "team": "ATL",
+    "ppg": 4.8
+  },
+  {
+    "name": "Kobi Simmons",
+    "team": "TOR",
+    "ppg": 5.0
+  },
+  {
+    "name": "Kris Dunn",
+    "team": "UTA",
+    "ppg": 5.4
+  },
+  {
+    "name": "Kris Murray",
+    "team": "POR",
+    "ppg": 6.1
+  },
+  {
+    "name": "Kristaps Porzi\u0146\u0123is",
+    "team": "BOS",
+    "ppg": 20.1
+  },
+  {
+    "name": "Kyle Anderson",
+    "team": "MIN",
+    "ppg": 6.4
+  },
+  {
+    "name": "Kyle Kuzma",
+    "team": "WAS",
+    "ppg": 22.2
+  },
+  {
+    "name": "Kyle Lowry",
+    "team": "PHI",
+    "ppg": 8.1
+  },
+  {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "ppg": 25.6
+  },
+  {
+    "name": "LaMelo Ball",
+    "team": "CHA",
+    "ppg": 23.9
+  },
+  {
+    "name": "Lamar Stevens",
+    "team": "MEM",
+    "ppg": 7.2
+  },
+  {
+    "name": "Landry Shamet",
+    "team": "WAS",
+    "ppg": 7.1
+  },
+  {
+    "name": "Larry Nance Jr.",
+    "team": "NOP",
+    "ppg": 5.7
+  },
+  {
+    "name": "Lauri Markkanen",
+    "team": "UTA",
+    "ppg": 23.2
+  },
+  {
+    "name": "LeBron James",
+    "team": "LAL",
+    "ppg": 25.7
+  },
+  {
+    "name": "Leaky Black",
+    "team": "CHA",
+    "ppg": 2.7
+  },
+  {
+    "name": "Leonard Miller",
+    "team": "MIN",
+    "ppg": 1.7
+  },
+  {
+    "name": "Lester Quinones",
+    "team": "GSW",
+    "ppg": 4.4
+  },
+  {
+    "name": "Lindell Wigginton",
+    "team": "MIL",
+    "ppg": 2.0
+  },
+  {
+    "name": "Lindy Waters III",
+    "team": "OKC",
+    "ppg": 3.6
+  },
+  {
+    "name": "Lonnie Walker IV",
+    "team": "BKN",
+    "ppg": 9.7
+  },
+  {
+    "name": "Luguentz Dort",
+    "team": "OKC",
+    "ppg": 10.9
+  },
+  {
+    "name": "Luka Don\u010di\u0107",
+    "team": "DAL",
+    "ppg": 33.9
+  },
+  {
+    "name": "Luka Garza",
+    "team": "MIN",
+    "ppg": 4.0
+  },
+  {
+    "name": "Luka Samanic",
+    "team": "UTA",
+    "ppg": 4.1
+  },
+  {
+    "name": "Luke Kennard",
+    "team": "MEM",
+    "ppg": 11.0
+  },
+  {
+    "name": "Luke Kornet",
+    "team": "BOS",
+    "ppg": 5.3
+  },
+  {
+    "name": "Malachi Flynn",
+    "team": "DET",
+    "ppg": 5.5
+  },
+  {
+    "name": "Malaki Branham",
+    "team": "SAS",
+    "ppg": 9.2
+  },
+  {
+    "name": "Malcolm Brogdon",
+    "team": "POR",
+    "ppg": 15.7
+  },
+  {
+    "name": "Malcolm Cazalon",
+    "team": "DET",
+    "ppg": 0.0
+  },
+  {
+    "name": "Malik Beasley",
+    "team": "MIL",
+    "ppg": 11.3
+  },
+  {
+    "name": "Malik Monk",
+    "team": "SAC",
+    "ppg": 15.4
+  },
+  {
+    "name": "Malik Williams",
+    "team": "TOR",
+    "ppg": 2.7
+  },
+  {
+    "name": "Mamadi Diakite",
+    "team": "NYK",
+    "ppg": 2.0
+  },
+  {
+    "name": "Maozinha Pereira",
+    "team": "MEM",
+    "ppg": 6.9
+  },
+  {
+    "name": "MarJon Beauchamp",
+    "team": "MIL",
+    "ppg": 4.4
+  },
+  {
+    "name": "Marcus Morris Sr.",
+    "team": "CLE",
+    "ppg": 6.4
+  },
+  {
+    "name": "Marcus Sasser",
+    "team": "DET",
+    "ppg": 8.3
+  },
+  {
+    "name": "Marcus Smart",
+    "team": "MEM",
+    "ppg": 14.5
+  },
+  {
+    "name": "Mark Williams",
+    "team": "CHA",
+    "ppg": 12.7
+  },
+  {
+    "name": "Markelle Fultz",
+    "team": "ORL",
+    "ppg": 7.8
+  },
+  {
+    "name": "Markieff Morris",
+    "team": "DAL",
+    "ppg": 2.5
+  },
+  {
+    "name": "Markquis Nowell",
+    "team": "TOR",
+    "ppg": 2.0
+  },
+  {
+    "name": "Marques Bolden",
+    "team": "CHA",
+    "ppg": 3.4
+  },
+  {
+    "name": "Marvin Bagley III",
+    "team": "WAS",
+    "ppg": 11.7
+  },
+  {
+    "name": "Mason Jones",
+    "team": "SAC",
+    "ppg": 1.4
+  },
+  {
+    "name": "Mason Plumlee",
+    "team": "LAC",
+    "ppg": 5.3
+  },
+  {
+    "name": "Matisse Thybulle",
+    "team": "POR",
+    "ppg": 5.4
+  },
+  {
+    "name": "Matt Hurt",
+    "team": "MEM",
+    "ppg": 4.0
+  },
+  {
+    "name": "Matt Ryan",
+    "team": "NOP",
+    "ppg": 5.4
+  },
+  {
+    "name": "Max Christie",
+    "team": "LAL",
+    "ppg": 4.2
+  },
+  {
+    "name": "Max Strus",
+    "team": "CLE",
+    "ppg": 12.2
+  },
+  {
+    "name": "Maxi Kleber",
+    "team": "DAL",
+    "ppg": 4.4
+  },
+  {
+    "name": "Maxwell Lewis",
+    "team": "LAL",
+    "ppg": 0.3
+  },
+  {
+    "name": "Micah Potter",
+    "team": "UTA",
+    "ppg": 3.3
+  },
+  {
+    "name": "Michael Porter Jr.",
+    "team": "DEN",
+    "ppg": 16.7
+  },
+  {
+    "name": "Mikal Bridges",
+    "team": "BKN",
+    "ppg": 19.6
+  },
+  {
+    "name": "Mike Conley",
+    "team": "MIN",
+    "ppg": 11.4
+  },
+  {
+    "name": "Mike Muscala",
+    "team": "OKC",
+    "ppg": 3.0
+  },
+  {
+    "name": "Miles Bridges",
+    "team": "CHA",
+    "ppg": 21.0
+  },
+  {
+    "name": "Miles McBride",
+    "team": "NYK",
+    "ppg": 8.3
+  },
+  {
+    "name": "Mitchell Robinson",
+    "team": "NYK",
+    "ppg": 5.6
+  },
+  {
+    "name": "Mo Bamba",
+    "team": "PHI",
+    "ppg": 4.4
+  },
+  {
+    "name": "Monte Morris",
+    "team": "MIN",
+    "ppg": 5.0
+  },
+  {
+    "name": "Moritz Wagner",
+    "team": "ORL",
+    "ppg": 10.9
+  },
+  {
+    "name": "Moses Brown",
+    "team": "POR",
+    "ppg": 3.4
+  },
+  {
+    "name": "Moses Moody",
+    "team": "GSW",
+    "ppg": 8.1
+  },
+  {
+    "name": "Mouhamadou Gueye",
+    "team": "TOR",
+    "ppg": 2.4
+  },
+  {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "ppg": 4.0
+  },
+  {
+    "name": "Moussa Diabat\u00e9",
+    "team": "LAC",
+    "ppg": 2.6
+  },
+  {
+    "name": "Myles Turner",
+    "team": "IND",
+    "ppg": 17.1
+  },
+  {
+    "name": "Naji Marshall",
+    "team": "NOP",
+    "ppg": 7.1
+  },
+  {
+    "name": "Nassir Little",
+    "team": "PHX",
+    "ppg": 3.4
+  },
+  {
+    "name": "Nate Hinton",
+    "team": "HOU",
+    "ppg": 2.2
+  },
+  {
+    "name": "Nate Williams",
+    "team": "HOU",
+    "ppg": 2.9
+  },
+  {
+    "name": "Nathan Mensah",
+    "team": "CHA",
+    "ppg": 1.3
+  },
+  {
+    "name": "Naz Reid",
+    "team": "MIN",
+    "ppg": 13.5
+  },
+  {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "ppg": 5.5
+  },
+  {
+    "name": "Nic Claxton",
+    "team": "BKN",
+    "ppg": 11.8
+  },
+  {
+    "name": "Nick Richards",
+    "team": "CHA",
+    "ppg": 9.7
+  },
+  {
+    "name": "Nick Smith Jr.",
+    "team": "CHA",
+    "ppg": 5.9
+  },
+  {
+    "name": "Nickeil Alexander-Walker",
+    "team": "MIN",
+    "ppg": 8.0
+  },
+  {
+    "name": "Nicolas Batum",
+    "team": "PHI",
+    "ppg": 5.3
+  },
+  {
+    "name": "Nikola Joki\u0107",
+    "team": "DEN",
+    "ppg": 26.4
+  },
+  {
+    "name": "Nikola Jovi\u0107",
+    "team": "MIA",
+    "ppg": 7.7
+  },
+  {
+    "name": "Nikola Vu\u010devi\u0107",
+    "team": "CHI",
+    "ppg": 18.0
+  },
+  {
+    "name": "Noah Clowney",
+    "team": "BKN",
+    "ppg": 5.8
+  },
+  {
+    "name": "Norman Powell",
+    "team": "LAC",
+    "ppg": 13.9
+  },
+  {
+    "name": "OG Anunoby",
+    "team": "NYK",
+    "ppg": 14.7
+  },
+  {
+    "name": "Obi Toppin",
+    "team": "IND",
+    "ppg": 10.3
+  },
+  {
+    "name": "Ochai Agbaji",
+    "team": "TOR",
+    "ppg": 5.8
+  },
+  {
+    "name": "Olivier Sarr",
+    "team": "OKC",
+    "ppg": 2.3
+  },
+  {
+    "name": "Olivier-Maxence Prosper",
+    "team": "DAL",
+    "ppg": 3.0
+  },
+  {
+    "name": "Omer Yurtseven",
+    "team": "UTA",
+    "ppg": 4.6
+  },
+  {
+    "name": "Onuralp Bitim",
+    "team": "CHI",
+    "ppg": 3.5
+  },
+  {
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "ppg": 10.2
+  },
+  {
+    "name": "Orlando Robinson",
+    "team": "MIA",
+    "ppg": 2.8
+  },
+  {
+    "name": "Oscar Tshiebwe",
+    "team": "IND",
+    "ppg": 3.3
+  },
+  {
+    "name": "Oshae Brissett",
+    "team": "BOS",
+    "ppg": 3.7
+  },
+  {
+    "name": "Otto Porter Jr.",
+    "team": "TOR",
+    "ppg": 2.6
+  },
+  {
+    "name": "Ousmane Dieng",
+    "team": "OKC",
+    "ppg": 4.0
+  },
+  {
+    "name": "P.J. Tucker",
+    "team": "LAC",
+    "ppg": 1.7
+  },
+  {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "ppg": 12.9
+  },
+  {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "ppg": 22.6
+  },
+  {
+    "name": "Pascal Siakam",
+    "team": "IND",
+    "ppg": 21.7
+  },
+  {
+    "name": "Pat Connaughton",
+    "team": "MIL",
+    "ppg": 5.6
+  },
+  {
+    "name": "Pat Spencer",
+    "team": "GSW",
+    "ppg": 0.7
+  },
+  {
+    "name": "Patrick Baldwin Jr.",
+    "team": "WAS",
+    "ppg": 4.4
+  },
+  {
+    "name": "Patrick Beverley",
+    "team": "MIL",
+    "ppg": 6.2
+  },
+  {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "ppg": 10.0
+  },
+  {
+    "name": "Patty Mills",
+    "team": "MIA",
+    "ppg": 4.0
+  },
+  {
+    "name": "Paul George",
+    "team": "LAC",
+    "ppg": 22.6
+  },
+  {
+    "name": "Paul Reed",
+    "team": "PHI",
+    "ppg": 7.3
+  },
+  {
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "ppg": 9.6
+  },
+  {
+    "name": "Pete Nance",
+    "team": "CLE",
+    "ppg": 0.4
+  },
+  {
+    "name": "Peyton Watson",
+    "team": "DEN",
+    "ppg": 6.7
+  },
+  {
+    "name": "Precious Achiuwa",
+    "team": "NYK",
+    "ppg": 7.6
+  },
+  {
+    "name": "Quentin Grimes",
+    "team": "DET",
+    "ppg": 7.0
+  },
+  {
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "ppg": 0.7
+  },
+  {
+    "name": "R.J. Hampton",
+    "team": "MIA",
+    "ppg": 1.3
+  },
+  {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "ppg": 20.2
+  },
+  {
+    "name": "RaiQuan Gray",
+    "team": "SAS",
+    "ppg": 7.7
+  },
+  {
+    "name": "Rayan Rupert",
+    "team": "POR",
+    "ppg": 4.0
+  },
+  {
+    "name": "Reggie Bullock Jr.",
+    "team": "HOU",
+    "ppg": 2.2
+  },
+  {
+    "name": "Reggie Jackson",
+    "team": "DEN",
+    "ppg": 10.2
+  },
+  {
+    "name": "Richaun Holmes",
+    "team": "WAS",
+    "ppg": 5.0
+  },
+  {
+    "name": "Ricky Council IV",
+    "team": "PHI",
+    "ppg": 5.4
+  },
+  {
+    "name": "Robert Covington",
+    "team": "PHI",
+    "ppg": 4.4
+  },
+  {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "ppg": 6.8
+  },
+  {
+    "name": "Robin Lopez",
+    "team": "MIL",
+    "ppg": 1.1
+  },
+  {
+    "name": "Ron Harper Jr.",
+    "team": "TOR",
+    "ppg": 0.0
+  },
+  {
+    "name": "Royce O'Neale",
+    "team": "PHX",
+    "ppg": 7.7
+  },
+  {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "ppg": 14.0
+  },
+  {
+    "name": "Rui Hachimura",
+    "team": "LAL",
+    "ppg": 13.6
+  },
+  {
+    "name": "Russell Westbrook",
+    "team": "LAC",
+    "ppg": 11.1
+  },
+  {
+    "name": "Ryan Arcidiacono",
+    "team": "NYK",
+    "ppg": 0.0
+  },
+  {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "ppg": 3.4
+  },
+  {
+    "name": "Saben Lee",
+    "team": "PHX",
+    "ppg": 3.0
+  },
+  {
+    "name": "Saddiq Bey",
+    "team": "ATL",
+    "ppg": 13.7
+  },
+  {
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "ppg": 9.0
+  },
+  {
+    "name": "Sam Merrill",
+    "team": "CLE",
+    "ppg": 8.0
+  },
+  {
+    "name": "Sandro Mamukelashvili",
+    "team": "SAS",
+    "ppg": 4.1
+  },
+  {
+    "name": "Santi Aldama",
+    "team": "MEM",
+    "ppg": 10.7
+  },
+  {
+    "name": "Sasha Vezenkov",
+    "team": "SAC",
+    "ppg": 5.4
+  },
+  {
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "ppg": 14.0
+  },
+  {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "ppg": 19.9
+  },
+  {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "ppg": 12.9
+  },
+  {
+    "name": "Seth Curry",
+    "team": "CHA",
+    "ppg": 5.1
+  },
+  {
+    "name": "Seth Lundy",
+    "team": "ATL",
+    "ppg": 1.6
+  },
+  {
+    "name": "Shaedon Sharpe",
+    "team": "POR",
+    "ppg": 15.9
+  },
+  {
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "ppg": 30.1
+  },
+  {
+    "name": "Shake Milton",
+    "team": "NYK",
+    "ppg": 4.5
+  },
+  {
+    "name": "Shaquille Harrison",
+    "team": "MEM",
+    "ppg": 0.7
+  },
+  {
+    "name": "Sidy Cissoko",
+    "team": "SAS",
+    "ppg": 3.8
+  },
+  {
+    "name": "Simone Fontecchio",
+    "team": "DET",
+    "ppg": 10.5
+  },
+  {
+    "name": "Skylar Mays",
+    "team": "LAL",
+    "ppg": 4.1
+  },
+  {
+    "name": "Spencer Dinwiddie",
+    "team": "LAL",
+    "ppg": 10.5
+  },
+  {
+    "name": "Stanley Umude",
+    "team": "DET",
+    "ppg": 5.3
+  },
+  {
+    "name": "Stephen Curry",
+    "team": "GSW",
+    "ppg": 26.4
+  },
+  {
+    "name": "Svi Mykhailiuk",
+    "team": "BOS",
+    "ppg": 4.0
+  },
+  {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "ppg": 10.2
+  },
+  {
+    "name": "T.J. Warren",
+    "team": "MIN",
+    "ppg": 3.7
+  },
+  {
+    "name": "Taj Gibson",
+    "team": "DET",
+    "ppg": 1.7
+  },
+  {
+    "name": "Talen Horton-Tucker",
+    "team": "UTA",
+    "ppg": 10.1
+  },
+  {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "ppg": 9.8
+  },
+  {
+    "name": "Taurean Prince",
+    "team": "LAL",
+    "ppg": 8.9
+  },
+  {
+    "name": "Taylor Hendricks",
+    "team": "UTA",
+    "ppg": 7.3
+  },
+  {
+    "name": "Taze Moore",
+    "team": "POR",
+    "ppg": 4.5
+  },
+  {
+    "name": "Terance Mann",
+    "team": "LAC",
+    "ppg": 8.8
+  },
+  {
+    "name": "Terquavion Smith",
+    "team": "PHI",
+    "ppg": 3.3
+  },
+  {
+    "name": "Terry Rozier",
+    "team": "MIA",
+    "ppg": 19.8
+  },
+  {
+    "name": "Terry Taylor",
+    "team": "CHI",
+    "ppg": 1.5
+  },
+  {
+    "name": "Thaddeus Young",
+    "team": "PHX",
+    "ppg": 4.2
+  },
+  {
+    "name": "Thanasis Antetokounmpo",
+    "team": "MIL",
+    "ppg": 0.9
+  },
+  {
+    "name": "Theo Maledon",
+    "team": "PHX",
+    "ppg": 3.5
+  },
+  {
+    "name": "Thomas Bryant",
+    "team": "MIA",
+    "ppg": 5.7
+  },
+  {
+    "name": "Tim Hardaway Jr.",
+    "team": "DAL",
+    "ppg": 14.4
+  },
+  {
+    "name": "Timmy Allen",
+    "team": "MEM",
+    "ppg": 2.6
+  },
+  {
+    "name": "Tobias Harris",
+    "team": "PHI",
+    "ppg": 17.2
+  },
+  {
+    "name": "Torrey Craig",
+    "team": "CHI",
+    "ppg": 5.7
+  },
+  {
+    "name": "Tosan Evbuomwan",
+    "team": "DET",
+    "ppg": 5.9
+  },
+  {
+    "name": "Toumani Camara",
+    "team": "POR",
+    "ppg": 7.5
+  },
+  {
+    "name": "Trae Young",
+    "team": "ATL",
+    "ppg": 25.7
+  },
+  {
+    "name": "Trayce Jackson-Davis",
+    "team": "GSW",
+    "ppg": 7.9
+  },
+  {
+    "name": "Tre Jones",
+    "team": "SAS",
+    "ppg": 10.0
+  },
+  {
+    "name": "Tre Mann",
+    "team": "CHA",
+    "ppg": 9.3
+  },
+  {
+    "name": "Trendon Watford",
+    "team": "BKN",
+    "ppg": 6.9
+  },
+  {
+    "name": "Trent Forrest",
+    "team": "ATL",
+    "ppg": 2.2
+  },
+  {
+    "name": "Trevelin Queen",
+    "team": "ORL",
+    "ppg": 2.9
+  },
+  {
+    "name": "Trey Jemison III",
+    "team": "MEM",
+    "ppg": 6.8
+  },
+  {
+    "name": "Trey Lyles",
+    "team": "SAC",
+    "ppg": 7.2
+  },
+  {
+    "name": "Trey Murphy III",
+    "team": "NOP",
+    "ppg": 14.8
+  },
+  {
+    "name": "Tristan Thompson",
+    "team": "CLE",
+    "ppg": 3.3
+  },
+  {
+    "name": "Tristan Vukcevic",
+    "team": "WAS",
+    "ppg": 8.5
+  },
+  {
+    "name": "Troy Brown Jr.",
+    "team": "DET",
+    "ppg": 4.2
+  },
+  {
+    "name": "Ty Jerome",
+    "team": "CLE",
+    "ppg": 2.0
+  },
+  {
+    "name": "TyTy Washington Jr.",
+    "team": "MIL",
+    "ppg": 1.3
+  },
+  {
+    "name": "Tyler Herro",
+    "team": "MIA",
+    "ppg": 20.8
+  },
+  {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "ppg": 20.1
+  },
+  {
+    "name": "Tyrese Maxey",
+    "team": "PHI",
+    "ppg": 25.9
+  },
+  {
+    "name": "Tyus Jones",
+    "team": "WAS",
+    "ppg": 12.0
+  },
+  {
+    "name": "Udoka Azubuike",
+    "team": "PHX",
+    "ppg": 2.2
+  },
+  {
+    "name": "Usman Garuba",
+    "team": "GSW",
+    "ppg": 0.5
+  },
+  {
+    "name": "Vasilije Micic",
+    "team": "CHA",
+    "ppg": 7.0
+  },
+  {
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "ppg": 21.4
+  },
+  {
+    "name": "Vince Williams Jr.",
+    "team": "MEM",
+    "ppg": 10.0
+  },
+  {
+    "name": "V\u00edt Krej\u010d\u00ed",
+    "team": "ATL",
+    "ppg": 6.1
+  },
+  {
+    "name": "Walker Kessler",
+    "team": "UTA",
+    "ppg": 8.1
+  },
+  {
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "ppg": 11.0
+  },
+  {
+    "name": "Wendell Moore Jr.",
+    "team": "MIN",
+    "ppg": 0.7
+  },
+  {
+    "name": "Wenyen Gabriel",
+    "team": "BOS",
+    "ppg": 3.4
+  },
+  {
+    "name": "Wesley Matthews",
+    "team": "ATL",
+    "ppg": 3.1
+  },
+  {
+    "name": "Xavier Moon",
+    "team": "LAC",
+    "ppg": 2.4
+  },
+  {
+    "name": "Xavier Tillman",
+    "team": "BOS",
+    "ppg": 5.3
+  },
+  {
+    "name": "Yuta Watanabe",
+    "team": "MEM",
+    "ppg": 3.4
+  },
+  {
+    "name": "Zach Collins",
+    "team": "SAS",
+    "ppg": 11.2
+  },
+  {
+    "name": "Zach LaVine",
+    "team": "CHI",
+    "ppg": 19.5
+  },
+  {
+    "name": "Zavier Simpson",
+    "team": "DET",
+    "ppg": 6.0
+  },
+  {
+    "name": "Zeke Nnaji",
+    "team": "DEN",
+    "ppg": 3.2
+  },
+  {
+    "name": "Ziaire Williams",
+    "team": "MEM",
+    "ppg": 8.2
+  },
+  {
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "ppg": 22.9
+  }
+]
