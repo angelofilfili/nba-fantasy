@@ -1,8 +1,10 @@
 import discord
 from discord.ext import commands
+from discord import app_commands
 
 from player_lookup import find_player
 from player_lookup import top_scores
+from player_lookup import suggest_player_names
 
 import os
 
@@ -12,7 +14,6 @@ class FantasyBot(commands.Bot):
 
 
 bot = FantasyBot(command_prefix="!", intents=discord.Intents.default())
-
 
 @bot.tree.command(name="player", description="Look up a player's sample stats")
 async def player(interaction: discord.Interaction, name: str):
@@ -33,14 +34,31 @@ async def player(interaction: discord.Interaction, name: str):
 
     await interaction.response.send_message(message)
 
+@player.autocomplete("name")
+async def suggest_players(interaction: discord.Interaction, current: str):
+    names = suggest_player_names(current)
+    choices = []
+
+    for name in names[:25]:
+        choice = app_commands.Choice(name=name, value=name)
+        choices.append(choice)
+    return choices
+
+
+
 @bot.tree.command(name="leaders", description="Sort by highest PPG scorers")
-async def leaders(interaction: discord.Interaction, limit: int):
+async def leaders(interaction: discord.Interaction, limit: int, team: str | None = None):
     if limit < 1:
         message = "Please provide a positive number."
         await interaction.response.send_message(message)
         return
     
-    leaderboard = top_scores(limit)
+    leaderboard = top_scores(limit,team)
+
+    if len(leaderboard) == 0:
+        message = f'No players found for team "{team}".'
+        await interaction.response.send_message(message)
+        return
 
     adapted = []
 

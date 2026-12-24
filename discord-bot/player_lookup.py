@@ -29,6 +29,29 @@ def find_player(name):
 
     return None
 
-def top_scores(limit):
-    ranked = sorted(PLAYERS, key=lambda player: player["ppg"], reverse=True)
+def top_scores(limit, team = None):
+    selected = []
+
+    if team == None:
+        selected = PLAYERS
+    else:
+        for player in PLAYERS:
+            if player["team"].casefold() == team.strip().casefold():
+                selected.append(player)
+
+    ranked = sorted(selected, key=lambda player: player["ppg"], reverse=True)
     return ranked[:limit]
+
+def suggest_player_names(text):
+
+    text = text.strip().casefold()
+    matches = []
+
+    if len(text) == 0:
+        return matches
+
+    for player in PLAYERS:
+        if player["name"].casefold().startswith(text):
+            matches.append(player["name"])
+
+    return matches
