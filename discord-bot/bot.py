@@ -8,6 +8,11 @@ from player_lookup import suggest_player_names
 
 import os
 
+STAT_LABELS = {
+    "ppg": "Points per game (PPG)",
+    "fantasy_ppg": "Fantasy PPG",
+}
+
 class FantasyBot(commands.Bot):
     async def setup_hook(self):
         await self.tree.sync()
@@ -30,7 +35,7 @@ async def player(interaction: discord.Interaction, name: str):
         message = ", ".join(names)
 
     else:
-        message = f'{result["name"]} {result["team"]} - {result["ppg"]} PPG'
+        message = f'{result["name"]} {result["team"]} - {result["ppg"]} PPG · {result["fantasy_ppg"]:.1f} Fantasy PPG'
 
     await interaction.response.send_message(message)
 
@@ -46,14 +51,19 @@ async def suggest_players(interaction: discord.Interaction, current: str):
 
 
 
-@bot.tree.command(name="leaders", description="Sort by highest PPG scorers")
-async def leaders(interaction: discord.Interaction, limit: int, team: str | None = None):
+@bot.tree.command(name="leaders", description="Sort by highest PPG or Fantasy PPG scorers")
+async def leaders(interaction: discord.Interaction, limit: int, team: str | None = None, stat: str="ppg"):
     if limit < 1:
         message = "Please provide a positive number."
         await interaction.response.send_message(message)
         return
+
+    if stat not in ("ppg","fantasy_ppg"):
+        message = 'Please provide a stat (ppg or fantasy_ppg).'
+        await interaction.response.send_message(message)
+        return
     
-    leaderboard = top_scores(limit,team)
+    leaderboard = top_scores(limit,team,stat)
 
     if len(leaderboard) == 0:
         message = f'No players found for team "{team}".'
@@ -63,11 +73,28 @@ async def leaders(interaction: discord.Interaction, limit: int, team: str | None
     adapted = []
 
     for rank, player in enumerate(leaderboard, start=1):
-        adapted.append(f"{rank}. {player["name"]} - {player["ppg"]} PPG")
+        if (stat == "ppg"):
+            adapted.append(f"{rank}. {player["name"]} - {player["ppg"]} PPG")
+        elif (stat == "fantasy_ppg"):
+            adapted.append(f"{rank}. {player["name"]} - {player["fantasy_ppg"]} Fantasy PPG")
 
     message = "\n".join(adapted)
 
     await interaction.response.send_message(message)
+
+@leaders.autocomplete("stat")
+async def suggest_stats(interaction: discord.Interaction, current: str):
+    choices = []
+    current = current.strip().casefold()
+    for key, label in STAT_LABELS.items():
+        if current in label.casefold() or current in key:
+            choice = app_commands.Choice(name=label, value=key)
+            choices.append(choice)
+    return choices[:25]
+
+
+        
+
 
 
 

@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 def load_players():
-    path = Path(__file__).with_name("players.json")
+    path = Path(__file__).with_name("players_2026_27.json")
     with path.open(encoding="utf-8") as file:
         return json.load(file)
 
@@ -29,7 +29,7 @@ def find_player(name):
 
     return None
 
-def top_scores(limit, team = None):
+def top_scores(limit, team = None, stat="ppg"):
     selected = []
 
     if team == None:
@@ -39,7 +39,7 @@ def top_scores(limit, team = None):
             if player["team"].casefold() == team.strip().casefold():
                 selected.append(player)
 
-    ranked = sorted(selected, key=lambda player: player["ppg"], reverse=True)
+    ranked = sorted(selected, key=lambda player: player[stat], reverse=True)
     return ranked[:limit]
 
 def suggest_player_names(text):

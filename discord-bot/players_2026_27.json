@@ -1,0 +1,3026 @@
+[
+  {
+    "name": "AJ Dybantsa",
+    "team": "WAS",
+    "ppg": 17.1,
+    "fantasy_ppg": 29.1
+  },
+  {
+    "name": "AJ Green",
+    "team": "MIL",
+    "ppg": 6.5,
+    "fantasy_ppg": 11.5
+  },
+  {
+    "name": "AJ Johnson",
+    "team": "NOP",
+    "ppg": 1.0,
+    "fantasy_ppg": 2.0
+  },
+  {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "ppg": 10.5,
+    "fantasy_ppg": 22.0
+  },
+  {
+    "name": "Aaron Nesmith",
+    "team": "IND",
+    "ppg": 13.5,
+    "fantasy_ppg": 23.4
+  },
+  {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "ppg": 13.7,
+    "fantasy_ppg": 24.0
+  },
+  {
+    "name": "Ace Bailey",
+    "team": "UTA",
+    "ppg": 14.8,
+    "fantasy_ppg": 29.4
+  },
+  {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "ppg": 11.7,
+    "fantasy_ppg": 30.5
+  },
+  {
+    "name": "Adem Bona",
+    "team": "PHI",
+    "ppg": 3.0,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Adou Thiero",
+    "team": "LAL",
+    "ppg": 2.5,
+    "fantasy_ppg": 9.0
+  },
+  {
+    "name": "Ajay Mitchell",
+    "team": "OKC",
+    "ppg": 17.2,
+    "fantasy_ppg": 30.7
+  },
+  {
+    "name": "Al Horford",
+    "team": "GSW",
+    "ppg": 4.0,
+    "fantasy_ppg": 14.1
+  },
+  {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "ppg": 8.9,
+    "fantasy_ppg": 23.5
+  },
+  {
+    "name": "Alex Karaban",
+    "team": "SAC",
+    "ppg": 0.7,
+    "fantasy_ppg": 1.5
+  },
+  {
+    "name": "Alex Morales",
+    "team": "ORL",
+    "ppg": 1.5,
+    "fantasy_ppg": 4.0
+  },
+  {
+    "name": "Alex Sarr",
+    "team": "WAS",
+    "ppg": 10.4,
+    "fantasy_ppg": 26.5
+  },
+  {
+    "name": "Alijah Martin",
+    "team": "TOR",
+    "ppg": 5.2,
+    "fantasy_ppg": 10.3
+  },
+  {
+    "name": "Allen Graves",
+    "team": "TOR",
+    "ppg": 6.1,
+    "fantasy_ppg": 14.2
+  },
+  {
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "ppg": 22.5,
+    "fantasy_ppg": 48.7
+  },
+  {
+    "name": "Alpha Diallo",
+    "team": "DEN",
+    "ppg": 1.6,
+    "fantasy_ppg": 3.9
+  },
+  {
+    "name": "Amari Williams",
+    "team": "BOS",
+    "ppg": 0.0,
+    "fantasy_ppg": -2.0
+  },
+  {
+    "name": "Amen Thompson",
+    "team": "HOU",
+    "ppg": 16.8,
+    "fantasy_ppg": 33.4
+  },
+  {
+    "name": "Andre Drummond",
+    "team": "NYK",
+    "ppg": 3.4,
+    "fantasy_ppg": 13.2
+  },
+  {
+    "name": "Andrew Nembhard",
+    "team": "IND",
+    "ppg": 13.0,
+    "fantasy_ppg": 29.2
+  },
+  {
+    "name": "Andrew Wiggins",
+    "team": "MIA",
+    "ppg": 8.3,
+    "fantasy_ppg": 17.4
+  },
+  {
+    "name": "Anfernee Simons",
+    "team": "PHI",
+    "ppg": 9.4,
+    "fantasy_ppg": 15.0
+  },
+  {
+    "name": "Anthony Black",
+    "team": "ORL",
+    "ppg": 13.2,
+    "fantasy_ppg": 31.9
+  },
+  {
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "ppg": 24.3,
+    "fantasy_ppg": 48.5
+  },
+  {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "ppg": 33.3,
+    "fantasy_ppg": 51.6
+  },
+  {
+    "name": "Anthony Gill",
+    "team": "WAS",
+    "ppg": 1.0,
+    "fantasy_ppg": 1.1
+  },
+  {
+    "name": "Asa Newell",
+    "team": "ATL",
+    "ppg": 3.6,
+    "fantasy_ppg": 8.0
+  },
+  {
+    "name": "Ausar Thompson",
+    "team": "DET",
+    "ppg": 11.3,
+    "fantasy_ppg": 37.5
+  },
+  {
+    "name": "Austin Reaves",
+    "team": "LAL",
+    "ppg": 25.1,
+    "fantasy_ppg": 39.2
+  },
+  {
+    "name": "Ayo Dosunmu",
+    "team": "MIN",
+    "ppg": 18.0,
+    "fantasy_ppg": 33.9
+  },
+  {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "ppg": 5.0,
+    "fantasy_ppg": 12.4
+  },
+  {
+    "name": "Bam Adebayo",
+    "team": "MIA",
+    "ppg": 19.5,
+    "fantasy_ppg": 40.9
+  },
+  {
+    "name": "Baylor Scheierman",
+    "team": "BOS",
+    "ppg": 6.9,
+    "fantasy_ppg": 16.5
+  },
+  {
+    "name": "Ben Saraf",
+    "team": "BKN",
+    "ppg": 3.0,
+    "fantasy_ppg": 8.0
+  },
+  {
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "ppg": 3.0,
+    "fantasy_ppg": 4.0
+  },
+  {
+    "name": "Bennedict Mathurin",
+    "team": "NOP",
+    "ppg": 5.1,
+    "fantasy_ppg": 7.5
+  },
+  {
+    "name": "Bennett Stirtz",
+    "team": "OKC",
+    "ppg": 8.7,
+    "fantasy_ppg": 18.2
+  },
+  {
+    "name": "Bilal Coulibaly",
+    "team": "WAS",
+    "ppg": 6.6,
+    "fantasy_ppg": 17.8
+  },
+  {
+    "name": "Blake Wesley",
+    "team": "IND",
+    "ppg": 2.8,
+    "fantasy_ppg": 10.2
+  },
+  {
+    "name": "Bobby Portis Jr.",
+    "team": "MIA",
+    "ppg": 7.1,
+    "fantasy_ppg": 16.9
+  },
+  {
+    "name": "Bogdan Bogdanovi\u0107",
+    "team": "HOU",
+    "ppg": 4.5,
+    "fantasy_ppg": 9.2
+  },
+  {
+    "name": "Bogoljub Markovi\u0107",
+    "team": "MIL",
+    "ppg": 0.4,
+    "fantasy_ppg": 1.8
+  },
+  {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "ppg": 12.6,
+    "fantasy_ppg": 25.1
+  },
+  {
+    "name": "Braden Smith",
+    "team": "IND",
+    "ppg": 3.9,
+    "fantasy_ppg": 12.9
+  },
+  {
+    "name": "Branden Carlson",
+    "team": "POR",
+    "ppg": 2.1,
+    "fantasy_ppg": 5.2
+  },
+  {
+    "name": "Brandin Podziemski",
+    "team": "GSW",
+    "ppg": 17.3,
+    "fantasy_ppg": 33.3
+  },
+  {
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "ppg": 15.8,
+    "fantasy_ppg": 26.2
+  },
+  {
+    "name": "Brandon Miller",
+    "team": "CHA",
+    "ppg": 19.5,
+    "fantasy_ppg": 29.0
+  },
+  {
+    "name": "Brandon Williams",
+    "team": "GSW",
+    "ppg": 11.0,
+    "fantasy_ppg": 17.9
+  },
+  {
+    "name": "Brayden Burries",
+    "team": "MIL",
+    "ppg": 12.3,
+    "fantasy_ppg": 25.5
+  },
+  {
+    "name": "Brice Sensabaugh",
+    "team": "UTA",
+    "ppg": 12.2,
+    "fantasy_ppg": 21.1
+  },
+  {
+    "name": "Bronny James",
+    "team": "LAL",
+    "ppg": 1.0,
+    "fantasy_ppg": 0.9
+  },
+  {
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "ppg": 13.2,
+    "fantasy_ppg": 27.0
+  },
+  {
+    "name": "Brooks Barnhizer",
+    "team": "OKC",
+    "ppg": 1.4,
+    "fantasy_ppg": 4.3
+  },
+  {
+    "name": "Bruce Thornton",
+    "team": "HOU",
+    "ppg": 2.5,
+    "fantasy_ppg": 3.3
+  },
+  {
+    "name": "Bryce Hopkins",
+    "team": "DEN",
+    "ppg": 4.4,
+    "fantasy_ppg": 6.5
+  },
+  {
+    "name": "Bryce McGowens",
+    "team": "NOP",
+    "ppg": 6.7,
+    "fantasy_ppg": 14.5
+  },
+  {
+    "name": "Bub Carrington",
+    "team": "WAS",
+    "ppg": 4.1,
+    "fantasy_ppg": 9.9
+  },
+  {
+    "name": "Buddy Hield",
+    "team": "CHI",
+    "ppg": 10.6,
+    "fantasy_ppg": 22.7
+  },
+  {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "ppg": 14.5,
+    "fantasy_ppg": 27.9
+  },
+  {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "ppg": 24.2,
+    "fantasy_ppg": 47.6
+  },
+  {
+    "name": "Caleb Love",
+    "team": "PHI",
+    "ppg": 1.3,
+    "fantasy_ppg": 1.0
+  },
+  {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "ppg": 7.8,
+    "fantasy_ppg": 22.1
+  },
+  {
+    "name": "Caleb Wilson",
+    "team": "CHI",
+    "ppg": 18.9,
+    "fantasy_ppg": 32.9
+  },
+  {
+    "name": "Cam Christie",
+    "team": "LAC",
+    "ppg": 2.6,
+    "fantasy_ppg": 4.7
+  },
+  {
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "ppg": 14.0,
+    "fantasy_ppg": 32.8
+  },
+  {
+    "name": "Cam Thomas",
+    "team": "UTA",
+    "ppg": 9.8,
+    "fantasy_ppg": 17.9
+  },
+  {
+    "name": "Cam Whitmore",
+    "team": "DEN",
+    "ppg": 6.0,
+    "fantasy_ppg": 8.1
+  },
+  {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "ppg": 15.8,
+    "fantasy_ppg": 33.4
+  },
+  {
+    "name": "Cameron Carr",
+    "team": "LAL",
+    "ppg": 3.5,
+    "fantasy_ppg": 4.4
+  },
+  {
+    "name": "Cameron Johnson",
+    "team": "DEN",
+    "ppg": 12.1,
+    "fantasy_ppg": 25.0
+  },
+  {
+    "name": "Caris LeVert",
+    "team": "MIL",
+    "ppg": 2.6,
+    "fantasy_ppg": 7.1
+  },
+  {
+    "name": "Carson Cooper",
+    "team": "LAL",
+    "ppg": 2.5,
+    "fantasy_ppg": 8.1
+  },
+  {
+    "name": "Carter Bryant",
+    "team": "SAS",
+    "ppg": 4.7,
+    "fantasy_ppg": 11.6
+  },
+  {
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "ppg": 6.3,
+    "fantasy_ppg": 18.5
+  },
+  {
+    "name": "Cedric Coward",
+    "team": "MEM",
+    "ppg": 17.9,
+    "fantasy_ppg": 36.3
+  },
+  {
+    "name": "Chaney Johnson",
+    "team": "BKN",
+    "ppg": 3.4,
+    "fantasy_ppg": 8.0
+  },
+  {
+    "name": "Charles Bassey",
+    "team": "GSW",
+    "ppg": 9.7,
+    "fantasy_ppg": 22.5
+  },
+  {
+    "name": "Chaz Lanier",
+    "team": "DET",
+    "ppg": 3.7,
+    "fantasy_ppg": 6.3
+  },
+  {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "ppg": 12.0,
+    "fantasy_ppg": 34.4
+  },
+  {
+    "name": "Chris Cenac Jr.",
+    "team": "BOS",
+    "ppg": 2.6,
+    "fantasy_ppg": 5.4
+  },
+  {
+    "name": "Chris Ma\u00f1on",
+    "team": "LAL",
+    "ppg": 1.0,
+    "fantasy_ppg": 1.0
+  },
+  {
+    "name": "Chris Youngblood",
+    "team": "POR",
+    "ppg": 4.0,
+    "fantasy_ppg": 5.9
+  },
+  {
+    "name": "Christian Anderson",
+    "team": "CHA",
+    "ppg": 7.0,
+    "fantasy_ppg": 14.5
+  },
+  {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "ppg": 12.3,
+    "fantasy_ppg": 28.1
+  },
+  {
+    "name": "Clint Capela",
+    "team": "HOU",
+    "ppg": 2.5,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Coby White",
+    "team": "CHA",
+    "ppg": 18.1,
+    "fantasy_ppg": 27.9
+  },
+  {
+    "name": "Cody Williams",
+    "team": "MIN",
+    "ppg": 0.1,
+    "fantasy_ppg": 0.3
+  },
+  {
+    "name": "Colin Castleton",
+    "team": "ORL",
+    "ppg": 2.5,
+    "fantasy_ppg": 6.5
+  },
+  {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "ppg": 10.4,
+    "fantasy_ppg": 25.0
+  },
+  {
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "ppg": 11.4,
+    "fantasy_ppg": 29.4
+  },
+  {
+    "name": "Collin Sexton",
+    "team": "LAL",
+    "ppg": 10.1,
+    "fantasy_ppg": 16.2
+  },
+  {
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "ppg": 27.1,
+    "fantasy_ppg": 55.1
+  },
+  {
+    "name": "Corey Kispert",
+    "team": "ATL",
+    "ppg": 10.0,
+    "fantasy_ppg": 16.7
+  },
+  {
+    "name": "Cormac Ryan",
+    "team": "MIL",
+    "ppg": 4.5,
+    "fantasy_ppg": 8.8
+  },
+  {
+    "name": "Craig Porter Jr.",
+    "team": "CLE",
+    "ppg": 2.6,
+    "fantasy_ppg": 11.0
+  },
+  {
+    "name": "DaRon Holmes II",
+    "team": "DEN",
+    "ppg": 0.7,
+    "fantasy_ppg": 2.1
+  },
+  {
+    "name": "Daeqwon Plowden",
+    "team": "SAC",
+    "ppg": 2.9,
+    "fantasy_ppg": 5.2
+  },
+  {
+    "name": "Dailyn Swain",
+    "team": "CHI",
+    "ppg": 3.3,
+    "fantasy_ppg": 7.6
+  },
+  {
+    "name": "Dalen Terry",
+    "team": "OKC",
+    "ppg": 1.0,
+    "fantasy_ppg": 4.5
+  },
+  {
+    "name": "Dalton Knecht",
+    "team": "NYK",
+    "ppg": 2.9,
+    "fantasy_ppg": 4.9
+  },
+  {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "ppg": 20.9,
+    "fantasy_ppg": 31.1
+  },
+  {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "ppg": 10.5,
+    "fantasy_ppg": 29.7
+  },
+  {
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "ppg": 15.3,
+    "fantasy_ppg": 28.7
+  },
+  {
+    "name": "Danny Wolf",
+    "team": "BKN",
+    "ppg": 9.0,
+    "fantasy_ppg": 19.5
+  },
+  {
+    "name": "Darius Acuff Jr.",
+    "team": "SAC",
+    "ppg": 24.6,
+    "fantasy_ppg": 38.2
+  },
+  {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "ppg": 18.9,
+    "fantasy_ppg": 32.0
+  },
+  {
+    "name": "Darryn Peterson",
+    "team": "UTA",
+    "ppg": 15.6,
+    "fantasy_ppg": 30.2
+  },
+  {
+    "name": "David Jones Garcia",
+    "team": "SAS",
+    "ppg": 0.8,
+    "fantasy_ppg": 2.0
+  },
+  {
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "ppg": 15.3,
+    "fantasy_ppg": 37.6
+  },
+  {
+    "name": "Day'Ron Sharpe",
+    "team": "BKN",
+    "ppg": 9.0,
+    "fantasy_ppg": 31.1
+  },
+  {
+    "name": "De'Aaron Fox",
+    "team": "SAS",
+    "ppg": 12.7,
+    "fantasy_ppg": 28.2
+  },
+  {
+    "name": "De'Andre Hunter",
+    "team": "SAC",
+    "ppg": 14.7,
+    "fantasy_ppg": 23.8
+  },
+  {
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "ppg": 10.0,
+    "fantasy_ppg": 24.9
+  },
+  {
+    "name": "DeAndre Jordan",
+    "team": "NOP",
+    "ppg": 3.3,
+    "fantasy_ppg": 10.9
+  },
+  {
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "ppg": 9.8,
+    "fantasy_ppg": 16.5
+  },
+  {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "ppg": 4.7,
+    "fantasy_ppg": 18.2
+  },
+  {
+    "name": "Deandre Ayton",
+    "team": "WAS",
+    "ppg": 3.7,
+    "fantasy_ppg": 10.1
+  },
+  {
+    "name": "Dejounte Murray",
+    "team": "PHX",
+    "ppg": 12.0,
+    "fantasy_ppg": 23.5
+  },
+  {
+    "name": "Deni Avdija",
+    "team": "POR",
+    "ppg": 23.4,
+    "fantasy_ppg": 41.1
+  },
+  {
+    "name": "Dennis Schr\u00f6der",
+    "team": "CHA",
+    "ppg": 8.5,
+    "fantasy_ppg": 16.8
+  },
+  {
+    "name": "Derik Queen",
+    "team": "NOP",
+    "ppg": 11.2,
+    "fantasy_ppg": 25.7
+  },
+  {
+    "name": "Derrick Jones Jr.",
+    "team": "DEN",
+    "ppg": 10.9,
+    "fantasy_ppg": 24.8
+  },
+  {
+    "name": "Derrick White",
+    "team": "BOS",
+    "ppg": 13.6,
+    "fantasy_ppg": 31.7
+  },
+  {
+    "name": "Desmond Bane",
+    "team": "ORL",
+    "ppg": 19.5,
+    "fantasy_ppg": 33.6
+  },
+  {
+    "name": "Devin Booker",
+    "team": "PHX",
+    "ppg": 26.5,
+    "fantasy_ppg": 38.6
+  },
+  {
+    "name": "Devin Carter",
+    "team": "BOS",
+    "ppg": 0.0,
+    "fantasy_ppg": 1.9
+  },
+  {
+    "name": "Devin Vassell",
+    "team": "SAS",
+    "ppg": 12.0,
+    "fantasy_ppg": 28.8
+  },
+  {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "ppg": 17.3,
+    "fantasy_ppg": 26.0
+  },
+  {
+    "name": "Dillon Mitchell",
+    "team": "BOS",
+    "ppg": 1.0,
+    "fantasy_ppg": 2.5
+  },
+  {
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "ppg": 14.1,
+    "fantasy_ppg": 33.8
+  },
+  {
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "ppg": 8.1,
+    "fantasy_ppg": 21.3
+  },
+  {
+    "name": "Donovan Clingan",
+    "team": "POR",
+    "ppg": 11.0,
+    "fantasy_ppg": 34.7
+  },
+  {
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "ppg": 25.0,
+    "fantasy_ppg": 42.9
+  },
+  {
+    "name": "Dorian Finney-Smith",
+    "team": "ATL",
+    "ppg": 0.9,
+    "fantasy_ppg": 3.6
+  },
+  {
+    "name": "Drake Powell",
+    "team": "BKN",
+    "ppg": 2.0,
+    "fantasy_ppg": 4.2
+  },
+  {
+    "name": "Draymond Green",
+    "team": "GSW",
+    "ppg": 4.1,
+    "fantasy_ppg": 20.6
+  },
+  {
+    "name": "Drew Peterson",
+    "team": "CHI",
+    "ppg": 2.0,
+    "fantasy_ppg": 10.0
+  },
+  {
+    "name": "Drew Timme",
+    "team": "PHX",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.0
+  },
+  {
+    "name": "Dru Smith",
+    "team": "MIA",
+    "ppg": 2.0,
+    "fantasy_ppg": 8.2
+  },
+  {
+    "name": "Duncan Robinson",
+    "team": "DET",
+    "ppg": 15.3,
+    "fantasy_ppg": 26.1
+  },
+  {
+    "name": "Duop Reath",
+    "team": "PHX",
+    "ppg": 2.1,
+    "fantasy_ppg": 3.0
+  },
+  {
+    "name": "Dylan Cardwell",
+    "team": "SAC",
+    "ppg": 3.4,
+    "fantasy_ppg": 11.4
+  },
+  {
+    "name": "Dylan Harper",
+    "team": "SAS",
+    "ppg": 19.4,
+    "fantasy_ppg": 34.5
+  },
+  {
+    "name": "Dyson Daniels",
+    "team": "ATL",
+    "ppg": 9.0,
+    "fantasy_ppg": 38.1
+  },
+  {
+    "name": "Ebuka Okorie",
+    "team": "DET",
+    "ppg": 6.5,
+    "fantasy_ppg": 9.2
+  },
+  {
+    "name": "Egor D\u00ebmin",
+    "team": "BKN",
+    "ppg": 11.5,
+    "fantasy_ppg": 18.9
+  },
+  {
+    "name": "Elijah Harkless",
+    "team": "DET",
+    "ppg": 3.2,
+    "fantasy_ppg": 10.3
+  },
+  {
+    "name": "Emanuel Sharp",
+    "team": "SAC",
+    "ppg": 5.1,
+    "fantasy_ppg": 10.9
+  },
+  {
+    "name": "Ernest Udeh Jr.",
+    "team": "CLE",
+    "ppg": 0.0,
+    "fantasy_ppg": 3.0
+  },
+  {
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "ppg": 16.4,
+    "fantasy_ppg": 34.3
+  },
+  {
+    "name": "Felix Okpara",
+    "team": "WAS",
+    "ppg": 1.8,
+    "fantasy_ppg": 2.7
+  },
+  {
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "ppg": 24.7,
+    "fantasy_ppg": 44.9
+  },
+  {
+    "name": "Fred VanVleet",
+    "team": "HOU",
+    "ppg": 12.3,
+    "fantasy_ppg": 32.3
+  },
+  {
+    "name": "GG Jackson",
+    "team": "MEM",
+    "ppg": 6.7,
+    "fantasy_ppg": 11.7
+  },
+  {
+    "name": "Gabe Vincent",
+    "team": "SAC",
+    "ppg": 4.3,
+    "fantasy_ppg": 6.6
+  },
+  {
+    "name": "Gary Payton II",
+    "team": "GSW",
+    "ppg": 5.2,
+    "fantasy_ppg": 11.8
+  },
+  {
+    "name": "Gary Trent Jr.",
+    "team": "MIL",
+    "ppg": 7.4,
+    "fantasy_ppg": 11.8
+  },
+  {
+    "name": "Georges Niang",
+    "team": "GSW",
+    "ppg": 6.3,
+    "fantasy_ppg": 10.9
+  },
+  {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "ppg": 27.4,
+    "fantasy_ppg": 54.6
+  },
+  {
+    "name": "Goga Bitadze",
+    "team": "ORL",
+    "ppg": 5.7,
+    "fantasy_ppg": 18.1
+  },
+  {
+    "name": "Gradey Dick",
+    "team": "LAC",
+    "ppg": 6.2,
+    "fantasy_ppg": 12.3
+  },
+  {
+    "name": "Graham Ike",
+    "team": "GSW",
+    "ppg": 3.7,
+    "fantasy_ppg": 10.1
+  },
+  {
+    "name": "Grant Nelson",
+    "team": "BKN",
+    "ppg": 3.0,
+    "fantasy_ppg": 14.6
+  },
+  {
+    "name": "Grant Williams",
+    "team": "CHA",
+    "ppg": 7.9,
+    "fantasy_ppg": 15.0
+  },
+  {
+    "name": "Grayson Allen",
+    "team": "CHA",
+    "ppg": 14.0,
+    "fantasy_ppg": 26.2
+  },
+  {
+    "name": "Gui Santos",
+    "team": "GSW",
+    "ppg": 8.4,
+    "fantasy_ppg": 17.1
+  },
+  {
+    "name": "Hannes Steinbach",
+    "team": "CHA",
+    "ppg": 4.0,
+    "fantasy_ppg": 10.6
+  },
+  {
+    "name": "Harrison Barnes",
+    "team": "SAS",
+    "ppg": 4.2,
+    "fantasy_ppg": 6.7
+  },
+  {
+    "name": "Harrison Ingram",
+    "team": "UTA",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.0
+  },
+  {
+    "name": "Herbert Jones",
+    "team": "NOP",
+    "ppg": 5.6,
+    "fantasy_ppg": 13.2
+  },
+  {
+    "name": "Hugo Gonz\u00e1lez",
+    "team": "BOS",
+    "ppg": 4.1,
+    "fantasy_ppg": 10.2
+  },
+  {
+    "name": "Immanuel Quickley",
+    "team": "TOR",
+    "ppg": 17.8,
+    "fantasy_ppg": 35.2
+  },
+  {
+    "name": "Isaac Jones",
+    "team": "DET",
+    "ppg": 0.8,
+    "fantasy_ppg": 2.6
+  },
+  {
+    "name": "Isaac Okoro",
+    "team": "CHI",
+    "ppg": 8.0,
+    "fantasy_ppg": 17.1
+  },
+  {
+    "name": "Isaiah Collier",
+    "team": "UTA",
+    "ppg": 6.5,
+    "fantasy_ppg": 14.9
+  },
+  {
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "ppg": 1.6,
+    "fantasy_ppg": 4.4
+  },
+  {
+    "name": "Isaiah Evans",
+    "team": "MIN",
+    "ppg": 0.4,
+    "fantasy_ppg": -0.1
+  },
+  {
+    "name": "Isaiah Hartenstein",
+    "team": "OKC",
+    "ppg": 8.6,
+    "fantasy_ppg": 29.3
+  },
+  {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "ppg": 7.1,
+    "fantasy_ppg": 20.8
+  },
+  {
+    "name": "Isaiah Joe",
+    "team": "DET",
+    "ppg": 13.8,
+    "fantasy_ppg": 26.4
+  },
+  {
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "ppg": 10.5,
+    "fantasy_ppg": 20.6
+  },
+  {
+    "name": "Ivica Zubac",
+    "team": "IND",
+    "ppg": 11.9,
+    "fantasy_ppg": 25.9
+  },
+  {
+    "name": "Ja Morant",
+    "team": "POR",
+    "ppg": 18.2,
+    "fantasy_ppg": 31.5
+  },
+  {
+    "name": "Ja'Kobe Walter",
+    "team": "TOR",
+    "ppg": 11.1,
+    "fantasy_ppg": 21.7
+  },
+  {
+    "name": "Ja'Kobi Gillespie",
+    "team": "SAS",
+    "ppg": 2.7,
+    "fantasy_ppg": 7.4
+  },
+  {
+    "name": "Jabari Smith Jr.",
+    "team": "HOU",
+    "ppg": 15.1,
+    "fantasy_ppg": 30.1
+  },
+  {
+    "name": "Jabari Walker",
+    "team": "PHI",
+    "ppg": 5.6,
+    "fantasy_ppg": 11.9
+  },
+  {
+    "name": "Jaden Akins",
+    "team": "NYK",
+    "ppg": 0.0,
+    "fantasy_ppg": -0.3
+  },
+  {
+    "name": "Jaden Bradley",
+    "team": "TOR",
+    "ppg": 1.6,
+    "fantasy_ppg": 3.6
+  },
+  {
+    "name": "Jaden Hardy",
+    "team": "LAL",
+    "ppg": 1.9,
+    "fantasy_ppg": 3.4
+  },
+  {
+    "name": "Jaden McDaniels",
+    "team": "MIN",
+    "ppg": 17.0,
+    "fantasy_ppg": 37.4
+  },
+  {
+    "name": "Jae'Sean Tate",
+    "team": "HOU",
+    "ppg": 0.8,
+    "fantasy_ppg": 1.6
+  },
+  {
+    "name": "Jahmai Mashack",
+    "team": "MEM",
+    "ppg": 1.1,
+    "fantasy_ppg": 7.7
+  },
+  {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "ppg": 14.8,
+    "fantasy_ppg": 25.4
+  },
+  {
+    "name": "Jake LaRavia",
+    "team": "LAL",
+    "ppg": 6.9,
+    "fantasy_ppg": 20.1
+  },
+  {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "ppg": 10.6,
+    "fantasy_ppg": 26.7
+  },
+  {
+    "name": "Jalen Brunson",
+    "team": "NYK",
+    "ppg": 25.5,
+    "fantasy_ppg": 38.7
+  },
+  {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "ppg": 12.3,
+    "fantasy_ppg": 28.4
+  },
+  {
+    "name": "Jalen Green",
+    "team": "NOP",
+    "ppg": 14.1,
+    "fantasy_ppg": 23.7
+  },
+  {
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "ppg": 19.7,
+    "fantasy_ppg": 38.6
+  },
+  {
+    "name": "Jalen Pickett",
+    "team": "LAC",
+    "ppg": 3.2,
+    "fantasy_ppg": 7.3
+  },
+  {
+    "name": "Jalen Slawson",
+    "team": "IND",
+    "ppg": 4.3,
+    "fantasy_ppg": 15.1
+  },
+  {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "ppg": 12.8,
+    "fantasy_ppg": 30.3
+  },
+  {
+    "name": "Jalen Suggs",
+    "team": "ORL",
+    "ppg": 13.4,
+    "fantasy_ppg": 29.0
+  },
+  {
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "ppg": 13.7,
+    "fantasy_ppg": 27.8
+  },
+  {
+    "name": "Jalen Wilson",
+    "team": "ATL",
+    "ppg": 1.0,
+    "fantasy_ppg": 0.9
+  },
+  {
+    "name": "Jamal Cain",
+    "team": "ORL",
+    "ppg": 3.8,
+    "fantasy_ppg": 5.7
+  },
+  {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "ppg": 26.1,
+    "fantasy_ppg": 48.9
+  },
+  {
+    "name": "Jamal Shead",
+    "team": "TOR",
+    "ppg": 8.0,
+    "fantasy_ppg": 21.8
+  },
+  {
+    "name": "Jamaree Bouyea",
+    "team": "PHX",
+    "ppg": 3.8,
+    "fantasy_ppg": 9.7
+  },
+  {
+    "name": "James Harden",
+    "team": "CLE",
+    "ppg": 19.2,
+    "fantasy_ppg": 36.9
+  },
+  {
+    "name": "James Wiseman",
+    "team": "NYK",
+    "ppg": 3.4,
+    "fantasy_ppg": 9.5
+  },
+  {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "ppg": 9.8,
+    "fantasy_ppg": 16.6
+  },
+  {
+    "name": "Jarace Walker",
+    "team": "IND",
+    "ppg": 5.0,
+    "fantasy_ppg": 11.5
+  },
+  {
+    "name": "Jared McCain",
+    "team": "OKC",
+    "ppg": 15.5,
+    "fantasy_ppg": 24.2
+  },
+  {
+    "name": "Jaren Jackson Jr.",
+    "team": "UTA",
+    "ppg": 13.9,
+    "fantasy_ppg": 23.1
+  },
+  {
+    "name": "Jaron Pierre Jr.",
+    "team": "NOP",
+    "ppg": 6.1,
+    "fantasy_ppg": 8.2
+  },
+  {
+    "name": "Jarred Vanderbilt",
+    "team": "LAL",
+    "ppg": 1.4,
+    "fantasy_ppg": 9.7
+  },
+  {
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "ppg": 12.9,
+    "fantasy_ppg": 32.0
+  },
+  {
+    "name": "Jase Richardson",
+    "team": "ORL",
+    "ppg": 4.3,
+    "fantasy_ppg": 11.3
+  },
+  {
+    "name": "Javon Small",
+    "team": "MEM",
+    "ppg": 8.4,
+    "fantasy_ppg": 19.2
+  },
+  {
+    "name": "Javonte Green",
+    "team": "DET",
+    "ppg": 6.5,
+    "fantasy_ppg": 14.1
+  },
+  {
+    "name": "Jaxson Hayes",
+    "team": "UTA",
+    "ppg": 9.8,
+    "fantasy_ppg": 24.5
+  },
+  {
+    "name": "Jay Huff",
+    "team": "IND",
+    "ppg": 6.1,
+    "fantasy_ppg": 11.9
+  },
+  {
+    "name": "Jaylen Brown",
+    "team": "PHI",
+    "ppg": 20.7,
+    "fantasy_ppg": 34.6
+  },
+  {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "ppg": 4.3,
+    "fantasy_ppg": 10.3
+  },
+  {
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "ppg": 10.1,
+    "fantasy_ppg": 19.3
+  },
+  {
+    "name": "Jaylin Sellers",
+    "team": "CHI",
+    "ppg": 6.6,
+    "fantasy_ppg": 15.9
+  },
+  {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "ppg": 2.8,
+    "fantasy_ppg": 8.6
+  },
+  {
+    "name": "Jaylon Tyson",
+    "team": "CLE",
+    "ppg": 6.6,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Jayson Kent",
+    "team": "POR",
+    "ppg": 4.8,
+    "fantasy_ppg": 8.0
+  },
+  {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "ppg": 27.7,
+    "fantasy_ppg": 46.5
+  },
+  {
+    "name": "Jerami Grant",
+    "team": "MEM",
+    "ppg": 11.1,
+    "fantasy_ppg": 20.5
+  },
+  {
+    "name": "Jeremiah Fears",
+    "team": "NOP",
+    "ppg": 15.2,
+    "fantasy_ppg": 30.3
+  },
+  {
+    "name": "Jericho Sims",
+    "team": "MIL",
+    "ppg": 1.5,
+    "fantasy_ppg": 5.3
+  },
+  {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "ppg": 1.9,
+    "fantasy_ppg": 1.9
+  },
+  {
+    "name": "Jevon Carter",
+    "team": "ORL",
+    "ppg": 4.3,
+    "fantasy_ppg": 11.6
+  },
+  {
+    "name": "Joan Beringer",
+    "team": "MIN",
+    "ppg": 5.3,
+    "fantasy_ppg": 19.3
+  },
+  {
+    "name": "Jock Landale",
+    "team": "ATL",
+    "ppg": 7.1,
+    "fantasy_ppg": 16.3
+  },
+  {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "ppg": 20.1,
+    "fantasy_ppg": 37.2
+  },
+  {
+    "name": "John Collins",
+    "team": "DET",
+    "ppg": 12.6,
+    "fantasy_ppg": 23.9
+  },
+  {
+    "name": "John Tonje",
+    "team": "POR",
+    "ppg": 2.4,
+    "fantasy_ppg": 3.9
+  },
+  {
+    "name": "John Ukomadu",
+    "team": "WAS",
+    "ppg": 0.5,
+    "fantasy_ppg": 2.5
+  },
+  {
+    "name": "Johni Broome",
+    "team": "MIN",
+    "ppg": 1.3,
+    "fantasy_ppg": 2.2
+  },
+  {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "ppg": 2.0,
+    "fantasy_ppg": 2.9
+  },
+  {
+    "name": "Jonas Aidoo",
+    "team": "UTA",
+    "ppg": 0.0,
+    "fantasy_ppg": 1.0
+  },
+  {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "ppg": 14.4,
+    "fantasy_ppg": 26.6
+  },
+  {
+    "name": "Jonathan Mogbo",
+    "team": "SAC",
+    "ppg": 3.0,
+    "fantasy_ppg": 9.6
+  },
+  {
+    "name": "Jordan Clarkson",
+    "team": "NYK",
+    "ppg": 4.9,
+    "fantasy_ppg": 8.6
+  },
+  {
+    "name": "Jordan Goodwin",
+    "team": "PHX",
+    "ppg": 7.7,
+    "fantasy_ppg": 21.6
+  },
+  {
+    "name": "Jordan Hawkins",
+    "team": "CHI",
+    "ppg": 6.7,
+    "fantasy_ppg": 11.9
+  },
+  {
+    "name": "Jordan McLaughlin",
+    "team": "SAS",
+    "ppg": 2.6,
+    "fantasy_ppg": 10.1
+  },
+  {
+    "name": "Jordan Poole",
+    "team": "BKN",
+    "ppg": 11.3,
+    "fantasy_ppg": 18.4
+  },
+  {
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "ppg": 5.6,
+    "fantasy_ppg": 12.3
+  },
+  {
+    "name": "Jose Alvarado",
+    "team": "NYK",
+    "ppg": 4.5,
+    "fantasy_ppg": 10.0
+  },
+  {
+    "name": "Josh Dix",
+    "team": "OKC",
+    "ppg": 2.1,
+    "fantasy_ppg": 5.8
+  },
+  {
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "ppg": 10.4,
+    "fantasy_ppg": 31.7
+  },
+  {
+    "name": "Josh Green",
+    "team": "UTA",
+    "ppg": 4.4,
+    "fantasy_ppg": 10.0
+  },
+  {
+    "name": "Josh Hart",
+    "team": "NYK",
+    "ppg": 8.2,
+    "fantasy_ppg": 26.5
+  },
+  {
+    "name": "Josh Minott",
+    "team": "BKN",
+    "ppg": 2.5,
+    "fantasy_ppg": 5.8
+  },
+  {
+    "name": "Josh Okogie",
+    "team": "UTA",
+    "ppg": 3.7,
+    "fantasy_ppg": 9.6
+  },
+  {
+    "name": "Joshua Jefferson",
+    "team": "BKN",
+    "ppg": 3.0,
+    "fantasy_ppg": 10.8
+  },
+  {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "ppg": 13.7,
+    "fantasy_ppg": 29.3
+  },
+  {
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "ppg": 10.7,
+    "fantasy_ppg": 23.3
+  },
+  {
+    "name": "Julian Phillips",
+    "team": "HOU",
+    "ppg": 3.0,
+    "fantasy_ppg": 5.0
+  },
+  {
+    "name": "Julian Reese",
+    "team": "NOP",
+    "ppg": 1.0,
+    "fantasy_ppg": 3.8
+  },
+  {
+    "name": "Julian Strawther",
+    "team": "DEN",
+    "ppg": 10.5,
+    "fantasy_ppg": 18.4
+  },
+  {
+    "name": "Julius Randle",
+    "team": "BKN",
+    "ppg": 22.1,
+    "fantasy_ppg": 34.5
+  },
+  {
+    "name": "Justin Champagnie",
+    "team": "WAS",
+    "ppg": 7.3,
+    "fantasy_ppg": 22.9
+  },
+  {
+    "name": "Justin Edwards",
+    "team": "PHI",
+    "ppg": 3.0,
+    "fantasy_ppg": 5.6
+  },
+  {
+    "name": "Jusuf Nurki\u0107",
+    "team": "UTA",
+    "ppg": 7.1,
+    "fantasy_ppg": 29.1
+  },
+  {
+    "name": "Kam Jones",
+    "team": "MIL",
+    "ppg": 2.0,
+    "fantasy_ppg": 5.0
+  },
+  {
+    "name": "Karim L\u00f3pez",
+    "team": "MEM",
+    "ppg": 1.3,
+    "fantasy_ppg": 3.3
+  },
+  {
+    "name": "Karl-Anthony Towns",
+    "team": "NYK",
+    "ppg": 21.4,
+    "fantasy_ppg": 46.1
+  },
+  {
+    "name": "Karlo Matkovi\u0107",
+    "team": "NOP",
+    "ppg": 5.6,
+    "fantasy_ppg": 13.2
+  },
+  {
+    "name": "Kasparas Jaku\u010dionis",
+    "team": "MIL",
+    "ppg": 7.9,
+    "fantasy_ppg": 15.6
+  },
+  {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "ppg": 19.5,
+    "fantasy_ppg": 37.5
+  },
+  {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "ppg": 11.2,
+    "fantasy_ppg": 17.1
+  },
+  {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "ppg": 10.8,
+    "fantasy_ppg": 20.9
+  },
+  {
+    "name": "Kel'el Ware",
+    "team": "MIL",
+    "ppg": 11.3,
+    "fantasy_ppg": 27.6
+  },
+  {
+    "name": "Keldon Johnson",
+    "team": "SAS",
+    "ppg": 8.3,
+    "fantasy_ppg": 17.6
+  },
+  {
+    "name": "Kelly Oubre Jr.",
+    "team": "IND",
+    "ppg": 13.0,
+    "fantasy_ppg": 25.0
+  },
+  {
+    "name": "Kenrich Williams",
+    "team": "OKC",
+    "ppg": 8.9,
+    "fantasy_ppg": 20.0
+  },
+  {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "ppg": 5.9,
+    "fantasy_ppg": 15.8
+  },
+  {
+    "name": "Keon Ellis",
+    "team": "BKN",
+    "ppg": 4.5,
+    "fantasy_ppg": 12.1
+  },
+  {
+    "name": "Keshad Johnson",
+    "team": "MIA",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.4
+  },
+  {
+    "name": "Kevin Durant",
+    "team": "HOU",
+    "ppg": 21.6,
+    "fantasy_ppg": 35.3
+  },
+  {
+    "name": "Kevin Huerter",
+    "team": "DET",
+    "ppg": 10.2,
+    "fantasy_ppg": 22.9
+  },
+  {
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "ppg": 10.7,
+    "fantasy_ppg": 17.5
+  },
+  {
+    "name": "Kevon Looney",
+    "team": "LAL",
+    "ppg": 1.8,
+    "fantasy_ppg": 4.5
+  },
+  {
+    "name": "Keyonte George",
+    "team": "UTA",
+    "ppg": 20.3,
+    "fantasy_ppg": 35.5
+  },
+  {
+    "name": "Khalifa Diop",
+    "team": "CLE",
+    "ppg": 0.5,
+    "fantasy_ppg": -1.0
+  },
+  {
+    "name": "Khaman Maluach",
+    "team": "PHX",
+    "ppg": 7.6,
+    "fantasy_ppg": 19.7
+  },
+  {
+    "name": "Khris Middleton",
+    "team": "WAS",
+    "ppg": 3.3,
+    "fantasy_ppg": 7.2
+  },
+  {
+    "name": "Kingston Flemings",
+    "team": "ATL",
+    "ppg": 8.8,
+    "fantasy_ppg": 21.4
+  },
+  {
+    "name": "Klay Thompson",
+    "team": "MIA",
+    "ppg": 14.2,
+    "fantasy_ppg": 25.6
+  },
+  {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "ppg": 2.6,
+    "fantasy_ppg": 4.0
+  },
+  {
+    "name": "Kobe Brown",
+    "team": "IND",
+    "ppg": 3.4,
+    "fantasy_ppg": 6.2
+  },
+  {
+    "name": "Kobe Bufkin",
+    "team": "UTA",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.0
+  },
+  {
+    "name": "Kobe Sanders",
+    "team": "LAC",
+    "ppg": 6.8,
+    "fantasy_ppg": 13.6
+  },
+  {
+    "name": "Kon Knueppel",
+    "team": "CHA",
+    "ppg": 3.0,
+    "fantasy_ppg": -2.0
+  },
+  {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "ppg": 6.2,
+    "fantasy_ppg": 23.8
+  },
+  {
+    "name": "Kris Murray",
+    "team": "MEM",
+    "ppg": 4.5,
+    "fantasy_ppg": 15.6
+  },
+  {
+    "name": "Kyle Anderson",
+    "team": "TOR",
+    "ppg": 1.2,
+    "fantasy_ppg": 5.4
+  },
+  {
+    "name": "Kyle Filipowski",
+    "team": "UTA",
+    "ppg": 4.4,
+    "fantasy_ppg": 8.7
+  },
+  {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "ppg": 13.1,
+    "fantasy_ppg": 23.5
+  },
+  {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "ppg": 19.4,
+    "fantasy_ppg": 35.8
+  },
+  {
+    "name": "Kyshawn George",
+    "team": "WAS",
+    "ppg": 17.6,
+    "fantasy_ppg": 35.2
+  },
+  {
+    "name": "LJ Cryer",
+    "team": "GSW",
+    "ppg": 6.2,
+    "fantasy_ppg": 9.8
+  },
+  {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "ppg": 19.1,
+    "fantasy_ppg": 37.0
+  },
+  {
+    "name": "Labaron Philon Jr.",
+    "team": "PHI",
+    "ppg": 3.3,
+    "fantasy_ppg": 5.7
+  },
+  {
+    "name": "Landry Shamet",
+    "team": "NYK",
+    "ppg": 11.6,
+    "fantasy_ppg": 20.8
+  },
+  {
+    "name": "Larry Nance Jr.",
+    "team": "IND",
+    "ppg": 4.5,
+    "fantasy_ppg": 10.7
+  },
+  {
+    "name": "Lauri Markkanen",
+    "team": "UTA",
+    "ppg": 18.0,
+    "fantasy_ppg": 29.9
+  },
+  {
+    "name": "Lawson Lovering",
+    "team": "MEM",
+    "ppg": 1.0,
+    "fantasy_ppg": 3.0
+  },
+  {
+    "name": "LeBron James",
+    "team": "PHI",
+    "ppg": 17.8,
+    "fantasy_ppg": 39.9
+  },
+  {
+    "name": "Leaky Black",
+    "team": "SAC",
+    "ppg": 3.6,
+    "fantasy_ppg": 15.6
+  },
+  {
+    "name": "Leonard Miller",
+    "team": "CHI",
+    "ppg": 6.1,
+    "fantasy_ppg": 13.5
+  },
+  {
+    "name": "Liam McNeeley",
+    "team": "CHA",
+    "ppg": 2.5,
+    "fantasy_ppg": 3.1
+  },
+  {
+    "name": "Luguentz Dort",
+    "team": "ATL",
+    "ppg": 10.4,
+    "fantasy_ppg": 19.9
+  },
+  {
+    "name": "Luka Don\u010di\u0107",
+    "team": "LAL",
+    "ppg": 36.0,
+    "fantasy_ppg": 58.4
+  },
+  {
+    "name": "Luka Garza",
+    "team": "BOS",
+    "ppg": 5.8,
+    "fantasy_ppg": 12.9
+  },
+  {
+    "name": "Luke Kennard",
+    "team": "PHX",
+    "ppg": 7.0,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Luke Kornet",
+    "team": "SAS",
+    "ppg": 3.6,
+    "fantasy_ppg": 11.0
+  },
+  {
+    "name": "Malachi Smith",
+    "team": "TOR",
+    "ppg": 2.6,
+    "fantasy_ppg": 7.5
+  },
+  {
+    "name": "Malevy Leons",
+    "team": "GSW",
+    "ppg": 1.3,
+    "fantasy_ppg": 5.2
+  },
+  {
+    "name": "Malik Dia",
+    "team": "NOP",
+    "ppg": 2.0,
+    "fantasy_ppg": 4.5
+  },
+  {
+    "name": "Malik Monk",
+    "team": "SAC",
+    "ppg": 7.9,
+    "fantasy_ppg": 14.5
+  },
+  {
+    "name": "Maliq Brown",
+    "team": "SAS",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.9
+  },
+  {
+    "name": "Marcus Sasser",
+    "team": "DAL",
+    "ppg": 3.6,
+    "fantasy_ppg": 6.4
+  },
+  {
+    "name": "Marcus Smart",
+    "team": "HOU",
+    "ppg": 7.6,
+    "fantasy_ppg": 16.6
+  },
+  {
+    "name": "Mario Hezonja",
+    "team": "CLE",
+    "ppg": 7.6,
+    "fantasy_ppg": 16.0
+  },
+  {
+    "name": "Marvin Bagley III",
+    "team": "DEN",
+    "ppg": 6.2,
+    "fantasy_ppg": 13.3
+  },
+  {
+    "name": "Mason Plumlee",
+    "team": "SAC",
+    "ppg": 1.0,
+    "fantasy_ppg": 4.0
+  },
+  {
+    "name": "Matas Buzelis",
+    "team": "CHI",
+    "ppg": 15.6,
+    "fantasy_ppg": 26.8
+  },
+  {
+    "name": "Matisse Thybulle",
+    "team": "LAL",
+    "ppg": 6.4,
+    "fantasy_ppg": 21.4
+  },
+  {
+    "name": "Max Christie",
+    "team": "DAL",
+    "ppg": 6.5,
+    "fantasy_ppg": 12.0
+  },
+  {
+    "name": "Max Strus",
+    "team": "LAC",
+    "ppg": 8.4,
+    "fantasy_ppg": 18.6
+  },
+  {
+    "name": "Maxime Raynaud",
+    "team": "SAC",
+    "ppg": 7.8,
+    "fantasy_ppg": 17.4
+  },
+  {
+    "name": "Meleek Thomas",
+    "team": "CLE",
+    "ppg": 11.2,
+    "fantasy_ppg": 20.9
+  },
+  {
+    "name": "Micah Peavy",
+    "team": "OKC",
+    "ppg": 3.0,
+    "fantasy_ppg": 9.0
+  },
+  {
+    "name": "Micah Potter",
+    "team": "POR",
+    "ppg": 2.9,
+    "fantasy_ppg": 6.7
+  },
+  {
+    "name": "Michael Porter Jr.",
+    "team": "NOP",
+    "ppg": 19.3,
+    "fantasy_ppg": 32.4
+  },
+  {
+    "name": "Mikal Bridges",
+    "team": "NYK",
+    "ppg": 11.8,
+    "fantasy_ppg": 26.4
+  },
+  {
+    "name": "Mike Conley",
+    "team": "BOS",
+    "ppg": 5.8,
+    "fantasy_ppg": 16.8
+  },
+  {
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "ppg": 14.9,
+    "fantasy_ppg": 24.0
+  },
+  {
+    "name": "Miles Bridges",
+    "team": "PHX",
+    "ppg": 15.1,
+    "fantasy_ppg": 31.8
+  },
+  {
+    "name": "Miles McBride",
+    "team": "NYK",
+    "ppg": 6.7,
+    "fantasy_ppg": 14.4
+  },
+  {
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "ppg": 5.5,
+    "fantasy_ppg": 19.5
+  },
+  {
+    "name": "Mo Bamba",
+    "team": "UTA",
+    "ppg": 6.9,
+    "fantasy_ppg": 21.1
+  },
+  {
+    "name": "Mohamed Diawara",
+    "team": "NYK",
+    "ppg": 3.1,
+    "fantasy_ppg": 7.7
+  },
+  {
+    "name": "Morez Johnson Jr.",
+    "team": "DAL",
+    "ppg": 7.4,
+    "fantasy_ppg": 17.0
+  },
+  {
+    "name": "Moritz Wagner",
+    "team": "BKN",
+    "ppg": 8.6,
+    "fantasy_ppg": 16.5
+  },
+  {
+    "name": "Moussa Ciss\u00e9",
+    "team": "DAL",
+    "ppg": 1.1,
+    "fantasy_ppg": 3.3
+  },
+  {
+    "name": "Moussa Diabat\u00e9",
+    "team": "CHA",
+    "ppg": 9.8,
+    "fantasy_ppg": 29.8
+  },
+  {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "ppg": 7.9,
+    "fantasy_ppg": 26.0
+  },
+  {
+    "name": "Myron Gardner",
+    "team": "MIA",
+    "ppg": 3.2,
+    "fantasy_ppg": 7.5
+  },
+  {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "ppg": 10.2,
+    "fantasy_ppg": 21.5
+  },
+  {
+    "name": "Nate Ament",
+    "team": "MIL",
+    "ppg": 6.9,
+    "fantasy_ppg": 11.3
+  },
+  {
+    "name": "Nate Bittle",
+    "team": "TOR",
+    "ppg": 4.7,
+    "fantasy_ppg": 11.7
+  },
+  {
+    "name": "Naz Reid",
+    "team": "CHA",
+    "ppg": 17.2,
+    "fantasy_ppg": 29.4
+  },
+  {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "ppg": 11.0,
+    "fantasy_ppg": 26.0
+  },
+  {
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "ppg": 8.5,
+    "fantasy_ppg": 21.0
+  },
+  {
+    "name": "Nick Martinelli",
+    "team": "LAC",
+    "ppg": 3.0,
+    "fantasy_ppg": 5.8
+  },
+  {
+    "name": "Nick Richards",
+    "team": "MIA",
+    "ppg": 1.7,
+    "fantasy_ppg": 3.3
+  },
+  {
+    "name": "Nickeil Alexander-Walker",
+    "team": "ATL",
+    "ppg": 20.8,
+    "fantasy_ppg": 32.1
+  },
+  {
+    "name": "Nikola Joki\u0107",
+    "team": "DEN",
+    "ppg": 23.3,
+    "fantasy_ppg": 54.7
+  },
+  {
+    "name": "Nikola Jovi\u0107",
+    "team": "MIA",
+    "ppg": 5.7,
+    "fantasy_ppg": 13.8
+  },
+  {
+    "name": "Nikola Topi\u0107",
+    "team": "OKC",
+    "ppg": 4.3,
+    "fantasy_ppg": 7.4
+  },
+  {
+    "name": "Nikola Vu\u010devi\u0107",
+    "team": "ORL",
+    "ppg": 5.2,
+    "fantasy_ppg": 13.2
+  },
+  {
+    "name": "Nique Clifford",
+    "team": "OKC",
+    "ppg": 3.9,
+    "fantasy_ppg": 8.0
+  },
+  {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "ppg": 6.0,
+    "fantasy_ppg": 11.3
+  },
+  {
+    "name": "Noah Clowney",
+    "team": "BKN",
+    "ppg": 7.7,
+    "fantasy_ppg": 16.9
+  },
+  {
+    "name": "Nolan Traore",
+    "team": "BKN",
+    "ppg": 12.9,
+    "fantasy_ppg": 24.2
+  },
+  {
+    "name": "Norchad Omier",
+    "team": "CLE",
+    "ppg": 3.3,
+    "fantasy_ppg": 11.4
+  },
+  {
+    "name": "Norman Powell",
+    "team": "CHI",
+    "ppg": 21.3,
+    "fantasy_ppg": 29.0
+  },
+  {
+    "name": "OG Anunoby",
+    "team": "NYK",
+    "ppg": 16.1,
+    "fantasy_ppg": 29.8
+  },
+  {
+    "name": "Obi Toppin",
+    "team": "IND",
+    "ppg": 11.8,
+    "fantasy_ppg": 21.3
+  },
+  {
+    "name": "Olivier-Maxence Prosper",
+    "team": "MEM",
+    "ppg": 4.8,
+    "fantasy_ppg": 6.8
+  },
+  {
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "ppg": 14.9,
+    "fantasy_ppg": 33.7
+  },
+  {
+    "name": "Oscar Tshiebwe",
+    "team": "HOU",
+    "ppg": 2.6,
+    "fantasy_ppg": 9.1
+  },
+  {
+    "name": "Oso Ighodaro",
+    "team": "PHX",
+    "ppg": 5.5,
+    "fantasy_ppg": 19.1
+  },
+  {
+    "name": "Ousmane Dieng",
+    "team": "MIL",
+    "ppg": 5.9,
+    "fantasy_ppg": 15.6
+  },
+  {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "ppg": 14.0,
+    "fantasy_ppg": 27.3
+  },
+  {
+    "name": "PJ Hall",
+    "team": "CHA",
+    "ppg": 0.0,
+    "fantasy_ppg": 4.5
+  },
+  {
+    "name": "Pac\u00f4me Dadiet",
+    "team": "NYK",
+    "ppg": 3.7,
+    "fantasy_ppg": 7.1
+  },
+  {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "ppg": 24.5,
+    "fantasy_ppg": 45.0
+  },
+  {
+    "name": "Pascal Siakam",
+    "team": "IND",
+    "ppg": 21.9,
+    "fantasy_ppg": 35.5
+  },
+  {
+    "name": "Pat Spencer",
+    "team": "PHX",
+    "ppg": 1.3,
+    "fantasy_ppg": 4.7
+  },
+  {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "ppg": 6.6,
+    "fantasy_ppg": 16.6
+  },
+  {
+    "name": "Paul George",
+    "team": "BOS",
+    "ppg": 19.0,
+    "fantasy_ppg": 35.5
+  },
+  {
+    "name": "Paul Reed",
+    "team": "DET",
+    "ppg": 11.0,
+    "fantasy_ppg": 27.7
+  },
+  {
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "ppg": 13.6,
+    "fantasy_ppg": 25.0
+  },
+  {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "ppg": 11.2,
+    "fantasy_ppg": 22.2
+  },
+  {
+    "name": "Pete Nance",
+    "team": "MIL",
+    "ppg": 5.7,
+    "fantasy_ppg": 12.7
+  },
+  {
+    "name": "Peyton Watson",
+    "team": "CLE",
+    "ppg": 11.3,
+    "fantasy_ppg": 24.5
+  },
+  {
+    "name": "Precious Achiuwa",
+    "team": "SAC",
+    "ppg": 10.2,
+    "fantasy_ppg": 22.6
+  },
+  {
+    "name": "Quadir Copeland",
+    "team": "HOU",
+    "ppg": 3.0,
+    "fantasy_ppg": 2.0
+  },
+  {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "ppg": 12.4,
+    "fantasy_ppg": 22.3
+  },
+  {
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "ppg": 9.1,
+    "fantasy_ppg": 22.2
+  },
+  {
+    "name": "Quinten Post",
+    "team": "MEM",
+    "ppg": 3.5,
+    "fantasy_ppg": 6.6
+  },
+  {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "ppg": 19.3,
+    "fantasy_ppg": 30.4
+  },
+  {
+    "name": "Rasheer Fleming",
+    "team": "PHX",
+    "ppg": 2.1,
+    "fantasy_ppg": 4.3
+  },
+  {
+    "name": "RayJ Dennis",
+    "team": "ATL",
+    "ppg": 4.6,
+    "fantasy_ppg": 9.5
+  },
+  {
+    "name": "Rayan Rupert",
+    "team": "PHI",
+    "ppg": 2.3,
+    "fantasy_ppg": 7.2
+  },
+  {
+    "name": "Reece Beekman",
+    "team": "WAS",
+    "ppg": 0.0,
+    "fantasy_ppg": 0.0
+  },
+  {
+    "name": "Reed Sheppard",
+    "team": "HOU",
+    "ppg": 8.9,
+    "fantasy_ppg": 19.9
+  },
+  {
+    "name": "Riley Minix",
+    "team": "CLE",
+    "ppg": 3.0,
+    "fantasy_ppg": 3.8
+  },
+  {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "ppg": 5.6,
+    "fantasy_ppg": 19.5
+  },
+  {
+    "name": "Rocco Zikarsky",
+    "team": "MIN",
+    "ppg": 0.0,
+    "fantasy_ppg": -0.5
+  },
+  {
+    "name": "Ron Harper Jr.",
+    "team": "BOS",
+    "ppg": 3.2,
+    "fantasy_ppg": 6.0
+  },
+  {
+    "name": "Ronald Holland II",
+    "team": "DET",
+    "ppg": 6.6,
+    "fantasy_ppg": 16.1
+  },
+  {
+    "name": "Royce O'Neale",
+    "team": "CHA",
+    "ppg": 4.9,
+    "fantasy_ppg": 10.6
+  },
+  {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "ppg": 9.4,
+    "fantasy_ppg": 26.0
+  },
+  {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "ppg": 14.1,
+    "fantasy_ppg": 25.3
+  },
+  {
+    "name": "Ryan Conwell",
+    "team": "MIA",
+    "ppg": 8.3,
+    "fantasy_ppg": 15.1
+  },
+  {
+    "name": "Ryan Dunn",
+    "team": "PHX",
+    "ppg": 4.1,
+    "fantasy_ppg": 13.5
+  },
+  {
+    "name": "Ryan Kalkbrenner",
+    "team": "CHA",
+    "ppg": 5.1,
+    "fantasy_ppg": 19.0
+  },
+  {
+    "name": "Ryan Nembhard",
+    "team": "DEN",
+    "ppg": 3.6,
+    "fantasy_ppg": 9.2
+  },
+  {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "ppg": 12.9,
+    "fantasy_ppg": 27.0
+  },
+  {
+    "name": "Saddiq Bey",
+    "team": "NOP",
+    "ppg": 14.1,
+    "fantasy_ppg": 26.1
+  },
+  {
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "ppg": 8.1,
+    "fantasy_ppg": 17.9
+  },
+  {
+    "name": "Sam Merrill",
+    "team": "CLE",
+    "ppg": 8.8,
+    "fantasy_ppg": 21.6
+  },
+  {
+    "name": "Sandro Mamukelashvili",
+    "team": "LAL",
+    "ppg": 8.0,
+    "fantasy_ppg": 17.8
+  },
+  {
+    "name": "Santi Aldama",
+    "team": "DAL",
+    "ppg": 7.1,
+    "fantasy_ppg": 15.2
+  },
+  {
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "ppg": 11.7,
+    "fantasy_ppg": 16.8
+  },
+  {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "ppg": 28.1,
+    "fantasy_ppg": 51.3
+  },
+  {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "ppg": 7.3,
+    "fantasy_ppg": 14.5
+  },
+  {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "ppg": 4.4,
+    "fantasy_ppg": 7.6
+  },
+  {
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "ppg": 30.5,
+    "fantasy_ppg": 47.3
+  },
+  {
+    "name": "Sidy Cissoko",
+    "team": "POR",
+    "ppg": 7.6,
+    "fantasy_ppg": 17.5
+  },
+  {
+    "name": "Simone Fontecchio",
+    "team": "MIA",
+    "ppg": 3.7,
+    "fantasy_ppg": 6.9
+  },
+  {
+    "name": "Sion James",
+    "team": "CHA",
+    "ppg": 4.3,
+    "fantasy_ppg": 11.0
+  },
+  {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "ppg": 3.4,
+    "fantasy_ppg": 8.5
+  },
+  {
+    "name": "Stephen Curry",
+    "team": "GSW",
+    "ppg": 29.1,
+    "fantasy_ppg": 46.2
+  },
+  {
+    "name": "Stephon Castle",
+    "team": "SAS",
+    "ppg": 17.8,
+    "fantasy_ppg": 37.7
+  },
+  {
+    "name": "Steven Adams",
+    "team": "HOU",
+    "ppg": 3.8,
+    "fantasy_ppg": 10.9
+  },
+  {
+    "name": "Svi Mykhailiuk",
+    "team": "UTA",
+    "ppg": 6.8,
+    "fantasy_ppg": 13.2
+  },
+  {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "ppg": 7.6,
+    "fantasy_ppg": 21.9
+  },
+  {
+    "name": "Tacko Fall",
+    "team": "PHI",
+    "ppg": 1.8,
+    "fantasy_ppg": 6.1
+  },
+  {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "ppg": 10.8,
+    "fantasy_ppg": 26.2
+  },
+  {
+    "name": "Tarris Reed Jr.",
+    "team": "SAS",
+    "ppg": 2.3,
+    "fantasy_ppg": 7.1
+  },
+  {
+    "name": "Taurean Prince",
+    "team": "DET",
+    "ppg": 2.0,
+    "fantasy_ppg": 5.4
+  },
+  {
+    "name": "Taylor Hendricks",
+    "team": "MEM",
+    "ppg": 8.0,
+    "fantasy_ppg": 14.6
+  },
+  {
+    "name": "Terance Mann",
+    "team": "NOP",
+    "ppg": 1.1,
+    "fantasy_ppg": 4.6
+  },
+  {
+    "name": "Terrence Shannon Jr",
+    "team": "MIN",
+    "ppg": 13.7,
+    "fantasy_ppg": 21.4
+  },
+  {
+    "name": "Thomas Bryant",
+    "team": "CLE",
+    "ppg": 7.6,
+    "fantasy_ppg": 14.6
+  },
+  {
+    "name": "Tidjane Sala\u00fcn",
+    "team": "CHA",
+    "ppg": 5.6,
+    "fantasy_ppg": 13.3
+  },
+  {
+    "name": "Tim Hardaway Jr.",
+    "team": "MIA",
+    "ppg": 5.3,
+    "fantasy_ppg": 8.1
+  },
+  {
+    "name": "Tobe Awaka",
+    "team": "CHI",
+    "ppg": 2.8,
+    "fantasy_ppg": 12.0
+  },
+  {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "ppg": 1.4,
+    "fantasy_ppg": 3.5
+  },
+  {
+    "name": "Tobias Harris",
+    "team": "SAS",
+    "ppg": 9.6,
+    "fantasy_ppg": 23.4
+  },
+  {
+    "name": "Tolu Smith",
+    "team": "DET",
+    "ppg": 3.1,
+    "fantasy_ppg": 9.1
+  },
+  {
+    "name": "Tony Bradley",
+    "team": "UTA",
+    "ppg": 2.0,
+    "fantasy_ppg": 5.2
+  },
+  {
+    "name": "Toumani Camara",
+    "team": "POR",
+    "ppg": 13.7,
+    "fantasy_ppg": 25.6
+  },
+  {
+    "name": "Trae Young",
+    "team": "WAS",
+    "ppg": 17.3,
+    "fantasy_ppg": 36.0
+  },
+  {
+    "name": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "ppg": 3.3,
+    "fantasy_ppg": 11.9
+  },
+  {
+    "name": "Tre Donaldson",
+    "team": "MIA",
+    "ppg": 0.5,
+    "fantasy_ppg": -1.8
+  },
+  {
+    "name": "Tre Johnson",
+    "team": "WAS",
+    "ppg": 8.2,
+    "fantasy_ppg": 11.4
+  },
+  {
+    "name": "Tre Jones",
+    "team": "CHI",
+    "ppg": 12.5,
+    "fantasy_ppg": 25.8
+  },
+  {
+    "name": "Tre Mann",
+    "team": "WAS",
+    "ppg": 1.1,
+    "fantasy_ppg": 3.6
+  },
+  {
+    "name": "Trendon Watford",
+    "team": "NOP",
+    "ppg": 5.8,
+    "fantasy_ppg": 14.2
+  },
+  {
+    "name": "Trevon Brazile",
+    "team": "DEN",
+    "ppg": 6.1,
+    "fantasy_ppg": 15.3
+  },
+  {
+    "name": "Trey Lyles",
+    "team": "MIN",
+    "ppg": 7.4,
+    "fantasy_ppg": 16.6
+  },
+  {
+    "name": "Trey Murphy III",
+    "team": "BKN",
+    "ppg": 16.9,
+    "fantasy_ppg": 31.5
+  },
+  {
+    "name": "Tristan Enaruna",
+    "team": "CLE",
+    "ppg": 2.3,
+    "fantasy_ppg": 5.7
+  },
+  {
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "ppg": 14.0,
+    "fantasy_ppg": 24.1
+  },
+  {
+    "name": "Ty Jerome",
+    "team": "MEM",
+    "ppg": 21.9,
+    "fantasy_ppg": 35.5
+  },
+  {
+    "name": "Tyler Bilodeau",
+    "team": "BKN",
+    "ppg": 5.6,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Tyler Herro",
+    "team": "MIL",
+    "ppg": 20.9,
+    "fantasy_ppg": 33.0
+  },
+  {
+    "name": "Tyler Kolek",
+    "team": "NYK",
+    "ppg": 4.1,
+    "fantasy_ppg": 13.4
+  },
+  {
+    "name": "Tyler Nickel",
+    "team": "NYK",
+    "ppg": 1.3,
+    "fantasy_ppg": 0.7
+  },
+  {
+    "name": "Tyreke Key",
+    "team": "TOR",
+    "ppg": 3.0,
+    "fantasy_ppg": 9.0
+  },
+  {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "ppg": 19.9,
+    "fantasy_ppg": 43.8
+  },
+  {
+    "name": "Tyrese Maxey",
+    "team": "PHI",
+    "ppg": 24.0,
+    "fantasy_ppg": 40.4
+  },
+  {
+    "name": "Tyrese Proctor",
+    "team": "CLE",
+    "ppg": 7.1,
+    "fantasy_ppg": 14.2
+  },
+  {
+    "name": "Tyus Jones",
+    "team": "DEN",
+    "ppg": 1.8,
+    "fantasy_ppg": 5.8
+  },
+  {
+    "name": "VJ Edgecombe",
+    "team": "PHI",
+    "ppg": 13.0,
+    "fantasy_ppg": 32.8
+  },
+  {
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "ppg": 31.6,
+    "fantasy_ppg": 67.3
+  },
+  {
+    "name": "V\u00edt Krej\u010d\u00ed",
+    "team": "POR",
+    "ppg": 2.7,
+    "fantasy_ppg": 6.5
+  },
+  {
+    "name": "Walker Kessler",
+    "team": "LAL",
+    "ppg": 12.4,
+    "fantasy_ppg": 38.1
+  },
+  {
+    "name": "Walter Clayton Jr.",
+    "team": "DAL",
+    "ppg": 7.1,
+    "fantasy_ppg": 15.0
+  },
+  {
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "ppg": 12.0,
+    "fantasy_ppg": 27.8
+  },
+  {
+    "name": "Will Richard",
+    "team": "GSW",
+    "ppg": 6.0,
+    "fantasy_ppg": 13.0
+  },
+  {
+    "name": "Will Riley",
+    "team": "WAS",
+    "ppg": 4.8,
+    "fantasy_ppg": 8.7
+  },
+  {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "ppg": 3.0,
+    "fantasy_ppg": 7.0
+  },
+  {
+    "name": "Yanic Konan Niederh\u00e4user",
+    "team": "LAC",
+    "ppg": 5.4,
+    "fantasy_ppg": 12.2
+  },
+  {
+    "name": "Yaxel Lendeborg",
+    "team": "GSW",
+    "ppg": 18.3,
+    "fantasy_ppg": 34.0
+  },
+  {
+    "name": "Yves Missi",
+    "team": "NOP",
+    "ppg": 5.5,
+    "fantasy_ppg": 19.0
+  },
+  {
+    "name": "Zaccharie Risacher",
+    "team": "DAL",
+    "ppg": 9.8,
+    "fantasy_ppg": 22.6
+  },
+  {
+    "name": "Zach Collins",
+    "team": "CHI",
+    "ppg": 4.0,
+    "fantasy_ppg": 9.7
+  },
+  {
+    "name": "Zach Edey",
+    "team": "MEM",
+    "ppg": 8.8,
+    "fantasy_ppg": 21.3
+  },
+  {
+    "name": "Zach LaVine",
+    "team": "SAC",
+    "ppg": 19.7,
+    "fantasy_ppg": 32.2
+  },
+  {
+    "name": "Zack Austin",
+    "team": "CLE",
+    "ppg": 2.8,
+    "fantasy_ppg": 5.5
+  },
+  {
+    "name": "Zeke Nnaji",
+    "team": "LAC",
+    "ppg": 2.1,
+    "fantasy_ppg": 3.5
+  },
+  {
+    "name": "Ziaire Williams",
+    "team": "LAL",
+    "ppg": 8.7,
+    "fantasy_ppg": 19.4
+  },
+  {
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "ppg": 22.5,
+    "fantasy_ppg": 39.8
+  },
+  {
+    "name": "Zuby Ejiofor",
+    "team": "ATL",
+    "ppg": 6.1,
+    "fantasy_ppg": 13.9
+  },
+  {
+    "name": "Zyon Pullin",
+    "team": "MIN",
+    "ppg": 5.1,
+    "fantasy_ppg": 11.4
+  }
+]
