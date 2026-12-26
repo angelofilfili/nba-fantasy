@@ -3,3024 +3,3528 @@
     "name": "AJ Dybantsa",
     "team": "WAS",
     "ppg": 17.1,
-    "fantasy_ppg": 29.1
+    "fantasy_ppg": 29.1,
+    "player_id": 1643407
   },
   {
     "name": "AJ Green",
     "team": "MIL",
     "ppg": 6.5,
-    "fantasy_ppg": 11.5
+    "fantasy_ppg": 11.5,
+    "player_id": 1631260
   },
   {
     "name": "AJ Johnson",
     "team": "NOP",
     "ppg": 1.0,
-    "fantasy_ppg": 2.0
+    "fantasy_ppg": 2.0,
+    "player_id": 1642358
   },
   {
     "name": "Aaron Gordon",
     "team": "LAC",
     "ppg": 10.5,
-    "fantasy_ppg": 22.0
+    "fantasy_ppg": 22.0,
+    "player_id": 203932
   },
   {
     "name": "Aaron Nesmith",
     "team": "IND",
     "ppg": 13.5,
-    "fantasy_ppg": 23.4
+    "fantasy_ppg": 23.4,
+    "player_id": 1630174
   },
   {
     "name": "Aaron Wiggins",
     "team": "ATL",
     "ppg": 13.7,
-    "fantasy_ppg": 24.0
+    "fantasy_ppg": 24.0,
+    "player_id": 1630598
   },
   {
     "name": "Ace Bailey",
     "team": "UTA",
     "ppg": 14.8,
-    "fantasy_ppg": 29.4
+    "fantasy_ppg": 29.4,
+    "player_id": 1642846
   },
   {
     "name": "Aday Mara",
     "team": "OKC",
     "ppg": 11.7,
-    "fantasy_ppg": 30.5
+    "fantasy_ppg": 30.5,
+    "player_id": 1643530
   },
   {
     "name": "Adem Bona",
     "team": "PHI",
     "ppg": 3.0,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 1641737
   },
   {
     "name": "Adou Thiero",
     "team": "LAL",
     "ppg": 2.5,
-    "fantasy_ppg": 9.0
+    "fantasy_ppg": 9.0,
+    "player_id": 1642876
   },
   {
     "name": "Ajay Mitchell",
     "team": "OKC",
     "ppg": 17.2,
-    "fantasy_ppg": 30.7
+    "fantasy_ppg": 30.7,
+    "player_id": 1642349
   },
   {
     "name": "Al Horford",
     "team": "GSW",
     "ppg": 4.0,
-    "fantasy_ppg": 14.1
+    "fantasy_ppg": 14.1,
+    "player_id": 201143
   },
   {
     "name": "Alex Caruso",
     "team": "OKC",
     "ppg": 8.9,
-    "fantasy_ppg": 23.5
+    "fantasy_ppg": 23.5,
+    "player_id": 1627936
   },
   {
     "name": "Alex Karaban",
     "team": "SAC",
     "ppg": 0.7,
-    "fantasy_ppg": 1.5
+    "fantasy_ppg": 1.5,
+    "player_id": 1642284
   },
   {
     "name": "Alex Morales",
     "team": "ORL",
     "ppg": 1.5,
-    "fantasy_ppg": 4.0
+    "fantasy_ppg": 4.0,
+    "player_id": 1631457
   },
   {
     "name": "Alex Sarr",
     "team": "WAS",
     "ppg": 10.4,
-    "fantasy_ppg": 26.5
+    "fantasy_ppg": 26.5,
+    "player_id": 1642259
   },
   {
     "name": "Alijah Martin",
     "team": "TOR",
     "ppg": 5.2,
-    "fantasy_ppg": 10.3
+    "fantasy_ppg": 10.3,
+    "player_id": 1642918
   },
   {
     "name": "Allen Graves",
     "team": "TOR",
     "ppg": 6.1,
-    "fantasy_ppg": 14.2
+    "fantasy_ppg": 14.2,
+    "player_id": 1643512
   },
   {
     "name": "Alperen Sengun",
     "team": "HOU",
     "ppg": 22.5,
-    "fantasy_ppg": 48.7
+    "fantasy_ppg": 48.7,
+    "player_id": 1630578
   },
   {
     "name": "Alpha Diallo",
     "team": "DEN",
     "ppg": 1.6,
-    "fantasy_ppg": 3.9
+    "fantasy_ppg": 3.9,
+    "player_id": 1643813
   },
   {
     "name": "Amari Williams",
     "team": "BOS",
     "ppg": 0.0,
-    "fantasy_ppg": -2.0
+    "fantasy_ppg": -2.0,
+    "player_id": 1642873
   },
   {
     "name": "Amen Thompson",
     "team": "HOU",
     "ppg": 16.8,
-    "fantasy_ppg": 33.4
+    "fantasy_ppg": 33.4,
+    "player_id": 1641708
   },
   {
     "name": "Andre Drummond",
     "team": "NYK",
     "ppg": 3.4,
-    "fantasy_ppg": 13.2
+    "fantasy_ppg": 13.2,
+    "player_id": 203083
   },
   {
     "name": "Andrew Nembhard",
     "team": "IND",
     "ppg": 13.0,
-    "fantasy_ppg": 29.2
+    "fantasy_ppg": 29.2,
+    "player_id": 1629614
   },
   {
     "name": "Andrew Wiggins",
     "team": "MIA",
     "ppg": 8.3,
-    "fantasy_ppg": 17.4
+    "fantasy_ppg": 17.4,
+    "player_id": 203952
   },
   {
     "name": "Anfernee Simons",
     "team": "PHI",
     "ppg": 9.4,
-    "fantasy_ppg": 15.0
+    "fantasy_ppg": 15.0,
+    "player_id": 1629014
   },
   {
     "name": "Anthony Black",
     "team": "ORL",
     "ppg": 13.2,
-    "fantasy_ppg": 31.9
+    "fantasy_ppg": 31.9,
+    "player_id": 1641710
   },
   {
     "name": "Anthony Davis",
     "team": "WAS",
     "ppg": 24.3,
-    "fantasy_ppg": 48.5
+    "fantasy_ppg": 48.5,
+    "player_id": 203076
   },
   {
     "name": "Anthony Edwards",
     "team": "MIN",
     "ppg": 33.3,
-    "fantasy_ppg": 51.6
+    "fantasy_ppg": 51.6,
+    "player_id": 1630162
   },
   {
     "name": "Anthony Gill",
     "team": "WAS",
     "ppg": 1.0,
-    "fantasy_ppg": 1.1
+    "fantasy_ppg": 1.1,
+    "player_id": 1630264
   },
   {
     "name": "Asa Newell",
     "team": "ATL",
     "ppg": 3.6,
-    "fantasy_ppg": 8.0
+    "fantasy_ppg": 8.0,
+    "player_id": 1642854
   },
   {
     "name": "Ausar Thompson",
     "team": "DET",
     "ppg": 11.3,
-    "fantasy_ppg": 37.5
+    "fantasy_ppg": 37.5,
+    "player_id": 1641709
   },
   {
     "name": "Austin Reaves",
     "team": "LAL",
     "ppg": 25.1,
-    "fantasy_ppg": 39.2
+    "fantasy_ppg": 39.2,
+    "player_id": 1630559
   },
   {
     "name": "Ayo Dosunmu",
     "team": "MIN",
     "ppg": 18.0,
-    "fantasy_ppg": 33.9
+    "fantasy_ppg": 33.9,
+    "player_id": 1630245
   },
   {
     "name": "Baba Miller",
     "team": "LAC",
     "ppg": 5.0,
-    "fantasy_ppg": 12.4
+    "fantasy_ppg": 12.4,
+    "player_id": 1642394
   },
   {
     "name": "Bam Adebayo",
     "team": "MIA",
     "ppg": 19.5,
-    "fantasy_ppg": 40.9
+    "fantasy_ppg": 40.9,
+    "player_id": 1628389
   },
   {
     "name": "Baylor Scheierman",
     "team": "BOS",
     "ppg": 6.9,
-    "fantasy_ppg": 16.5
+    "fantasy_ppg": 16.5,
+    "player_id": 1631248
   },
   {
     "name": "Ben Saraf",
     "team": "BKN",
     "ppg": 3.0,
-    "fantasy_ppg": 8.0
+    "fantasy_ppg": 8.0,
+    "player_id": 1642879
   },
   {
     "name": "Ben Sheppard",
     "team": "IND",
     "ppg": 3.0,
-    "fantasy_ppg": 4.0
+    "fantasy_ppg": 4.0,
+    "player_id": 1641767
   },
   {
     "name": "Bennedict Mathurin",
     "team": "NOP",
     "ppg": 5.1,
-    "fantasy_ppg": 7.5
+    "fantasy_ppg": 7.5,
+    "player_id": 1631097
   },
   {
     "name": "Bennett Stirtz",
     "team": "OKC",
     "ppg": 8.7,
-    "fantasy_ppg": 18.2
+    "fantasy_ppg": 18.2,
+    "player_id": 1642892
   },
   {
     "name": "Bilal Coulibaly",
     "team": "WAS",
     "ppg": 6.6,
-    "fantasy_ppg": 17.8
+    "fantasy_ppg": 17.8,
+    "player_id": 1641731
   },
   {
     "name": "Blake Wesley",
     "team": "IND",
     "ppg": 2.8,
-    "fantasy_ppg": 10.2
+    "fantasy_ppg": 10.2,
+    "player_id": 1631104
   },
   {
     "name": "Bobby Portis Jr.",
     "team": "MIA",
     "ppg": 7.1,
-    "fantasy_ppg": 16.9
+    "fantasy_ppg": 16.9,
+    "player_id": 1626171
   },
   {
     "name": "Bogdan Bogdanovi\u0107",
     "team": "HOU",
     "ppg": 4.5,
-    "fantasy_ppg": 9.2
+    "fantasy_ppg": 9.2,
+    "player_id": 203992
   },
   {
     "name": "Bogoljub Markovi\u0107",
     "team": "MIL",
     "ppg": 0.4,
-    "fantasy_ppg": 1.8
+    "fantasy_ppg": 1.8,
+    "player_id": 1642881
   },
   {
     "name": "Bones Hyland",
     "team": "MIN",
     "ppg": 12.6,
-    "fantasy_ppg": 25.1
+    "fantasy_ppg": 25.1,
+    "player_id": 1630538
   },
   {
     "name": "Braden Smith",
     "team": "IND",
     "ppg": 3.9,
-    "fantasy_ppg": 12.9
+    "fantasy_ppg": 12.9,
+    "player_id": 1643552
   },
   {
     "name": "Branden Carlson",
     "team": "POR",
     "ppg": 2.1,
-    "fantasy_ppg": 5.2
+    "fantasy_ppg": 5.2,
+    "player_id": 1642382
   },
   {
     "name": "Brandin Podziemski",
     "team": "GSW",
     "ppg": 17.3,
-    "fantasy_ppg": 33.3
+    "fantasy_ppg": 33.3,
+    "player_id": 1641764
   },
   {
     "name": "Brandon Ingram",
     "team": "LAC",
     "ppg": 15.8,
-    "fantasy_ppg": 26.2
+    "fantasy_ppg": 26.2,
+    "player_id": 1627742
   },
   {
     "name": "Brandon Miller",
     "team": "CHA",
     "ppg": 19.5,
-    "fantasy_ppg": 29.0
+    "fantasy_ppg": 29.0,
+    "player_id": 1641706
   },
   {
     "name": "Brandon Williams",
     "team": "GSW",
     "ppg": 11.0,
-    "fantasy_ppg": 17.9
+    "fantasy_ppg": 17.9,
+    "player_id": 1630314
   },
   {
     "name": "Brayden Burries",
     "team": "MIL",
     "ppg": 12.3,
-    "fantasy_ppg": 25.5
+    "fantasy_ppg": 25.5,
+    "player_id": 1643415
   },
   {
     "name": "Brice Sensabaugh",
     "team": "UTA",
     "ppg": 12.2,
-    "fantasy_ppg": 21.1
+    "fantasy_ppg": 21.1,
+    "player_id": 1641729
   },
   {
     "name": "Bronny James",
     "team": "LAL",
     "ppg": 1.0,
-    "fantasy_ppg": 0.9
+    "fantasy_ppg": 0.9,
+    "player_id": 1642355
   },
   {
     "name": "Brook Lopez",
     "team": "LAC",
     "ppg": 13.2,
-    "fantasy_ppg": 27.0
+    "fantasy_ppg": 27.0,
+    "player_id": 201572
   },
   {
     "name": "Brooks Barnhizer",
     "team": "OKC",
     "ppg": 1.4,
-    "fantasy_ppg": 4.3
+    "fantasy_ppg": 4.3,
+    "player_id": 1642964
   },
   {
     "name": "Bruce Thornton",
     "team": "HOU",
     "ppg": 2.5,
-    "fantasy_ppg": 3.3
+    "fantasy_ppg": 3.3,
+    "player_id": 1643570
   },
   {
     "name": "Bryce Hopkins",
     "team": "DEN",
     "ppg": 4.4,
-    "fantasy_ppg": 6.5
+    "fantasy_ppg": 6.5,
+    "player_id": 1643624
   },
   {
     "name": "Bryce McGowens",
     "team": "NOP",
     "ppg": 6.7,
-    "fantasy_ppg": 14.5
+    "fantasy_ppg": 14.5,
+    "player_id": 1631121
   },
   {
     "name": "Bub Carrington",
     "team": "WAS",
     "ppg": 4.1,
-    "fantasy_ppg": 9.9
+    "fantasy_ppg": 9.9,
+    "player_id": 1642267
   },
   {
     "name": "Buddy Hield",
     "team": "CHI",
     "ppg": 10.6,
-    "fantasy_ppg": 22.7
+    "fantasy_ppg": 22.7,
+    "player_id": 1627741
   },
   {
     "name": "CJ McCollum",
     "team": "ATL",
     "ppg": 14.5,
-    "fantasy_ppg": 27.9
+    "fantasy_ppg": 27.9,
+    "player_id": 203468
   },
   {
     "name": "Cade Cunningham",
     "team": "DET",
     "ppg": 24.2,
-    "fantasy_ppg": 47.6
+    "fantasy_ppg": 47.6,
+    "player_id": 1630595
   },
   {
     "name": "Caleb Love",
     "team": "PHI",
     "ppg": 1.3,
-    "fantasy_ppg": 1.0
+    "fantasy_ppg": 1.0,
+    "player_id": 1631126
   },
   {
     "name": "Caleb Martin",
     "team": "DAL",
     "ppg": 7.8,
-    "fantasy_ppg": 22.1
+    "fantasy_ppg": 22.1,
+    "player_id": 1628997
   },
   {
     "name": "Caleb Wilson",
     "team": "CHI",
     "ppg": 18.9,
-    "fantasy_ppg": 32.9
+    "fantasy_ppg": 32.9,
+    "player_id": 1643410
   },
   {
     "name": "Cam Christie",
     "team": "LAC",
     "ppg": 2.6,
-    "fantasy_ppg": 4.7
+    "fantasy_ppg": 4.7,
+    "player_id": 1642353
   },
   {
     "name": "Cam Spencer",
     "team": "MEM",
     "ppg": 14.0,
-    "fantasy_ppg": 32.8
+    "fantasy_ppg": 32.8,
+    "player_id": 1642285
   },
   {
     "name": "Cam Thomas",
     "team": "UTA",
     "ppg": 9.8,
-    "fantasy_ppg": 17.9
+    "fantasy_ppg": 17.9,
+    "player_id": 1630560
   },
   {
     "name": "Cam Whitmore",
     "team": "DEN",
     "ppg": 6.0,
-    "fantasy_ppg": 8.1
+    "fantasy_ppg": 8.1,
+    "player_id": 1641715
   },
   {
     "name": "Cameron Boozer",
     "team": "MEM",
     "ppg": 15.8,
-    "fantasy_ppg": 33.4
+    "fantasy_ppg": 33.4,
+    "player_id": 1643409
   },
   {
     "name": "Cameron Carr",
     "team": "LAL",
     "ppg": 3.5,
-    "fantasy_ppg": 4.4
+    "fantasy_ppg": 4.4,
+    "player_id": 1643418
   },
   {
     "name": "Cameron Johnson",
     "team": "DEN",
     "ppg": 12.1,
-    "fantasy_ppg": 25.0
+    "fantasy_ppg": 25.0,
+    "player_id": 1629661
   },
   {
     "name": "Caris LeVert",
     "team": "MIL",
     "ppg": 2.6,
-    "fantasy_ppg": 7.1
+    "fantasy_ppg": 7.1,
+    "player_id": 1627747
   },
   {
     "name": "Carson Cooper",
     "team": "LAL",
     "ppg": 2.5,
-    "fantasy_ppg": 8.1
+    "fantasy_ppg": 8.1,
+    "player_id": 1643721
   },
   {
     "name": "Carter Bryant",
     "team": "SAS",
-    "ppg": 4.7,
-    "fantasy_ppg": 11.6
+    "ppg": 4.8,
+    "fantasy_ppg": 11.7,
+    "player_id": 1642868
   },
   {
     "name": "Cason Wallace",
     "team": "OKC",
     "ppg": 6.3,
-    "fantasy_ppg": 18.5
+    "fantasy_ppg": 18.5,
+    "player_id": 1641717
   },
   {
     "name": "Cedric Coward",
     "team": "MEM",
     "ppg": 17.9,
-    "fantasy_ppg": 36.3
+    "fantasy_ppg": 36.3,
+    "player_id": 1642907
   },
   {
     "name": "Chaney Johnson",
     "team": "BKN",
     "ppg": 3.4,
-    "fantasy_ppg": 8.0
+    "fantasy_ppg": 8.0,
+    "player_id": 1643052
   },
   {
     "name": "Charles Bassey",
     "team": "GSW",
     "ppg": 9.7,
-    "fantasy_ppg": 22.5
+    "fantasy_ppg": 22.5,
+    "player_id": 1629646
   },
   {
     "name": "Chaz Lanier",
     "team": "DET",
     "ppg": 3.7,
-    "fantasy_ppg": 6.3
+    "fantasy_ppg": 6.3,
+    "player_id": 1642404
   },
   {
     "name": "Chet Holmgren",
     "team": "OKC",
     "ppg": 12.0,
-    "fantasy_ppg": 34.4
+    "fantasy_ppg": 34.4,
+    "player_id": 1631096
   },
   {
     "name": "Chris Cenac Jr.",
     "team": "BOS",
     "ppg": 2.6,
-    "fantasy_ppg": 5.4
+    "fantasy_ppg": 5.4,
+    "player_id": 1643416
   },
   {
     "name": "Chris Ma\u00f1on",
     "team": "LAL",
     "ppg": 1.0,
-    "fantasy_ppg": 1.0
+    "fantasy_ppg": 1.0,
+    "player_id": 1643024
   },
   {
     "name": "Chris Youngblood",
     "team": "POR",
     "ppg": 4.0,
-    "fantasy_ppg": 5.9
+    "fantasy_ppg": 5.9,
+    "player_id": 1642959
   },
   {
     "name": "Christian Anderson",
     "team": "CHA",
     "ppg": 7.0,
-    "fantasy_ppg": 14.5
+    "fantasy_ppg": 14.5,
+    "player_id": 1643515
   },
   {
     "name": "Christian Braun",
     "team": "DEN",
     "ppg": 12.3,
-    "fantasy_ppg": 28.1
+    "fantasy_ppg": 28.1,
+    "player_id": 1631128
   },
   {
     "name": "Clint Capela",
     "team": "HOU",
     "ppg": 2.5,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 203991
   },
   {
     "name": "Coby White",
     "team": "CHA",
     "ppg": 18.1,
-    "fantasy_ppg": 27.9
+    "fantasy_ppg": 27.9,
+    "player_id": 1629632
   },
   {
     "name": "Cody Williams",
     "team": "MIN",
     "ppg": 0.1,
-    "fantasy_ppg": 0.3
+    "fantasy_ppg": 0.3,
+    "player_id": 1642262
   },
   {
     "name": "Colin Castleton",
     "team": "ORL",
     "ppg": 2.5,
-    "fantasy_ppg": 6.5
+    "fantasy_ppg": 6.5,
+    "player_id": 1630658
   },
   {
     "name": "Collin Gillespie",
     "team": "PHX",
     "ppg": 10.4,
-    "fantasy_ppg": 25.0
+    "fantasy_ppg": 25.0,
+    "player_id": 1631221
   },
   {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
     "ppg": 11.4,
-    "fantasy_ppg": 29.4
+    "fantasy_ppg": 29.4,
+    "player_id": 1642867
   },
   {
     "name": "Collin Sexton",
     "team": "LAL",
     "ppg": 10.1,
-    "fantasy_ppg": 16.2
+    "fantasy_ppg": 16.2,
+    "player_id": 1629012
   },
   {
     "name": "Cooper Flagg",
     "team": "DAL",
     "ppg": 27.1,
-    "fantasy_ppg": 55.1
+    "fantasy_ppg": 55.1,
+    "player_id": 1642843
   },
   {
     "name": "Corey Kispert",
     "team": "ATL",
     "ppg": 10.0,
-    "fantasy_ppg": 16.7
+    "fantasy_ppg": 16.7,
+    "player_id": 1630557
   },
   {
     "name": "Cormac Ryan",
     "team": "MIL",
     "ppg": 4.5,
-    "fantasy_ppg": 8.8
+    "fantasy_ppg": 8.8,
+    "player_id": 1642504
   },
   {
     "name": "Craig Porter Jr.",
     "team": "CLE",
     "ppg": 2.6,
-    "fantasy_ppg": 11.0
+    "fantasy_ppg": 11.0,
+    "player_id": 1641854
   },
   {
     "name": "DaRon Holmes II",
     "team": "DEN",
     "ppg": 0.7,
-    "fantasy_ppg": 2.1
+    "fantasy_ppg": 2.1,
+    "player_id": 1641747
   },
   {
     "name": "Daeqwon Plowden",
     "team": "SAC",
     "ppg": 2.9,
-    "fantasy_ppg": 5.2
+    "fantasy_ppg": 5.2,
+    "player_id": 1631342
   },
   {
     "name": "Dailyn Swain",
     "team": "CHI",
     "ppg": 3.3,
-    "fantasy_ppg": 7.6
+    "fantasy_ppg": 7.6,
+    "player_id": 1643517
   },
   {
     "name": "Dalen Terry",
     "team": "OKC",
     "ppg": 1.0,
-    "fantasy_ppg": 4.5
+    "fantasy_ppg": 4.5,
+    "player_id": 1631207
   },
   {
     "name": "Dalton Knecht",
     "team": "NYK",
     "ppg": 2.9,
-    "fantasy_ppg": 4.9
+    "fantasy_ppg": 4.9,
+    "player_id": 1642261
   },
   {
     "name": "Damian Lillard",
     "team": "POR",
     "ppg": 20.9,
-    "fantasy_ppg": 31.1
+    "fantasy_ppg": 31.1,
+    "player_id": 203081
   },
   {
     "name": "Daniel Gafford",
     "team": "DAL",
     "ppg": 10.5,
-    "fantasy_ppg": 29.7
+    "fantasy_ppg": 29.7,
+    "player_id": 1629655
   },
   {
     "name": "Daniss Jenkins",
     "team": "DET",
     "ppg": 15.3,
-    "fantasy_ppg": 28.7
+    "fantasy_ppg": 28.7,
+    "player_id": 1642450
   },
   {
     "name": "Danny Wolf",
     "team": "BKN",
     "ppg": 9.0,
-    "fantasy_ppg": 19.5
+    "fantasy_ppg": 19.5,
+    "player_id": 1642874
   },
   {
     "name": "Darius Acuff Jr.",
     "team": "SAC",
     "ppg": 24.6,
-    "fantasy_ppg": 38.2
+    "fantasy_ppg": 38.2,
+    "player_id": 1643411
   },
   {
     "name": "Darius Garland",
     "team": "LAC",
     "ppg": 18.9,
-    "fantasy_ppg": 32.0
+    "fantasy_ppg": 32.0,
+    "player_id": 1629636
   },
   {
     "name": "Darryn Peterson",
     "team": "UTA",
     "ppg": 15.6,
-    "fantasy_ppg": 30.2
+    "fantasy_ppg": 30.2,
+    "player_id": 1643408
   },
   {
     "name": "David Jones Garcia",
     "team": "SAS",
     "ppg": 0.8,
-    "fantasy_ppg": 2.0
+    "fantasy_ppg": 2.0,
+    "player_id": 1642357
   },
   {
     "name": "Davion Mitchell",
     "team": "MIA",
     "ppg": 15.3,
-    "fantasy_ppg": 37.6
+    "fantasy_ppg": 37.6,
+    "player_id": 1630558
   },
   {
     "name": "Day'Ron Sharpe",
     "team": "BKN",
     "ppg": 9.0,
-    "fantasy_ppg": 31.1
+    "fantasy_ppg": 31.1,
+    "player_id": 1630549
   },
   {
     "name": "De'Aaron Fox",
     "team": "SAS",
     "ppg": 12.7,
-    "fantasy_ppg": 28.2
+    "fantasy_ppg": 28.2,
+    "player_id": 1628368
   },
   {
     "name": "De'Andre Hunter",
     "team": "SAC",
     "ppg": 14.7,
-    "fantasy_ppg": 23.8
+    "fantasy_ppg": 23.8,
+    "player_id": 1629631
   },
   {
     "name": "De'Anthony Melton",
     "team": "GSW",
     "ppg": 10.0,
-    "fantasy_ppg": 24.9
+    "fantasy_ppg": 24.9,
+    "player_id": 1629001
   },
   {
     "name": "DeAndre Jordan",
     "team": "NOP",
     "ppg": 3.3,
-    "fantasy_ppg": 10.9
+    "fantasy_ppg": 10.9,
+    "player_id": 201599
   },
   {
     "name": "DeMar DeRozan",
     "team": "DEN",
     "ppg": 9.8,
-    "fantasy_ppg": 16.5
+    "fantasy_ppg": 16.5,
+    "player_id": 201942
   },
   {
     "name": "Dean Wade",
     "team": "PHI",
     "ppg": 4.7,
-    "fantasy_ppg": 18.2
+    "fantasy_ppg": 18.2,
+    "player_id": 1629731
   },
   {
     "name": "Deandre Ayton",
     "team": "WAS",
     "ppg": 3.7,
-    "fantasy_ppg": 10.1
+    "fantasy_ppg": 10.1,
+    "player_id": 1629028
   },
   {
     "name": "Dejounte Murray",
     "team": "PHX",
     "ppg": 12.0,
-    "fantasy_ppg": 23.5
+    "fantasy_ppg": 23.5,
+    "player_id": 1627749
   },
   {
     "name": "Deni Avdija",
     "team": "POR",
     "ppg": 23.4,
-    "fantasy_ppg": 41.1
+    "fantasy_ppg": 41.1,
+    "player_id": 1630166
   },
   {
     "name": "Dennis Schr\u00f6der",
     "team": "CHA",
     "ppg": 8.5,
-    "fantasy_ppg": 16.8
+    "fantasy_ppg": 16.8,
+    "player_id": 203471
   },
   {
     "name": "Derik Queen",
     "team": "NOP",
     "ppg": 11.2,
-    "fantasy_ppg": 25.7
+    "fantasy_ppg": 25.7,
+    "player_id": 1642852
   },
   {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
     "ppg": 10.9,
-    "fantasy_ppg": 24.8
+    "fantasy_ppg": 24.8,
+    "player_id": 1627884
   },
   {
     "name": "Derrick White",
     "team": "BOS",
     "ppg": 13.6,
-    "fantasy_ppg": 31.7
+    "fantasy_ppg": 31.7,
+    "player_id": 1628401
   },
   {
     "name": "Desmond Bane",
     "team": "ORL",
     "ppg": 19.5,
-    "fantasy_ppg": 33.6
+    "fantasy_ppg": 33.6,
+    "player_id": 1630217
   },
   {
     "name": "Devin Booker",
     "team": "PHX",
     "ppg": 26.5,
-    "fantasy_ppg": 38.6
+    "fantasy_ppg": 38.6,
+    "player_id": 1626164
   },
   {
     "name": "Devin Carter",
     "team": "BOS",
     "ppg": 0.0,
-    "fantasy_ppg": 1.9
+    "fantasy_ppg": 1.9,
+    "player_id": 1642269
   },
   {
     "name": "Devin Vassell",
     "team": "SAS",
-    "ppg": 12.0,
-    "fantasy_ppg": 28.8
+    "ppg": 12.1,
+    "fantasy_ppg": 28.2,
+    "player_id": 1630170
   },
   {
     "name": "Dillon Brooks",
     "team": "PHX",
     "ppg": 17.3,
-    "fantasy_ppg": 26.0
+    "fantasy_ppg": 26.0,
+    "player_id": 1628415
   },
   {
     "name": "Dillon Mitchell",
     "team": "BOS",
     "ppg": 1.0,
-    "fantasy_ppg": 2.5
+    "fantasy_ppg": 2.5,
+    "player_id": 1641759
   },
   {
     "name": "Domantas Sabonis",
     "team": "SAC",
     "ppg": 14.1,
-    "fantasy_ppg": 33.8
+    "fantasy_ppg": 33.8,
+    "player_id": 1627734
   },
   {
     "name": "Dominick Barlow",
     "team": "PHI",
     "ppg": 8.1,
-    "fantasy_ppg": 21.3
+    "fantasy_ppg": 21.3,
+    "player_id": 1631230
   },
   {
     "name": "Donovan Clingan",
     "team": "POR",
     "ppg": 11.0,
-    "fantasy_ppg": 34.7
+    "fantasy_ppg": 34.7,
+    "player_id": 1642270
   },
   {
     "name": "Donovan Mitchell",
     "team": "CLE",
     "ppg": 25.0,
-    "fantasy_ppg": 42.9
+    "fantasy_ppg": 42.9,
+    "player_id": 1628378
   },
   {
     "name": "Dorian Finney-Smith",
     "team": "ATL",
     "ppg": 0.9,
-    "fantasy_ppg": 3.6
+    "fantasy_ppg": 3.6,
+    "player_id": 1627827
   },
   {
     "name": "Drake Powell",
     "team": "BKN",
     "ppg": 2.0,
-    "fantasy_ppg": 4.2
+    "fantasy_ppg": 4.2,
+    "player_id": 1642962
   },
   {
     "name": "Draymond Green",
     "team": "GSW",
     "ppg": 4.1,
-    "fantasy_ppg": 20.6
+    "fantasy_ppg": 20.6,
+    "player_id": 203110
   },
   {
     "name": "Drew Peterson",
     "team": "CHI",
     "ppg": 2.0,
-    "fantasy_ppg": 10.0
+    "fantasy_ppg": 10.0,
+    "player_id": 1641809
   },
   {
     "name": "Drew Timme",
     "team": "PHX",
     "ppg": 0.0,
-    "fantasy_ppg": 0.0
+    "fantasy_ppg": 0.0,
+    "player_id": 1631166
   },
   {
     "name": "Dru Smith",
     "team": "MIA",
     "ppg": 2.0,
-    "fantasy_ppg": 8.2
+    "fantasy_ppg": 8.2,
+    "player_id": 1630696
   },
   {
     "name": "Duncan Robinson",
     "team": "DET",
     "ppg": 15.3,
-    "fantasy_ppg": 26.1
+    "fantasy_ppg": 26.1,
+    "player_id": 1629130
   },
   {
     "name": "Duop Reath",
     "team": "PHX",
     "ppg": 2.1,
-    "fantasy_ppg": 3.0
+    "fantasy_ppg": 3.0,
+    "player_id": 1641871
   },
   {
     "name": "Dylan Cardwell",
     "team": "SAC",
     "ppg": 3.4,
-    "fantasy_ppg": 11.4
+    "fantasy_ppg": 11.4,
+    "player_id": 1642928
   },
   {
     "name": "Dylan Harper",
     "team": "SAS",
-    "ppg": 19.4,
-    "fantasy_ppg": 34.5
+    "ppg": 18.8,
+    "fantasy_ppg": 33.6,
+    "player_id": 1642844
   },
   {
     "name": "Dyson Daniels",
     "team": "ATL",
     "ppg": 9.0,
-    "fantasy_ppg": 38.1
+    "fantasy_ppg": 38.1,
+    "player_id": 1630700
   },
   {
     "name": "Ebuka Okorie",
     "team": "DET",
     "ppg": 6.5,
-    "fantasy_ppg": 9.2
+    "fantasy_ppg": 9.2,
+    "player_id": 1643536
   },
   {
     "name": "Egor D\u00ebmin",
     "team": "BKN",
     "ppg": 11.5,
-    "fantasy_ppg": 18.9
+    "fantasy_ppg": 18.9,
+    "player_id": 1642856
   },
   {
     "name": "Elijah Harkless",
     "team": "DET",
     "ppg": 3.2,
-    "fantasy_ppg": 10.3
+    "fantasy_ppg": 10.3,
+    "player_id": 1641989
   },
   {
     "name": "Emanuel Sharp",
     "team": "SAC",
     "ppg": 5.1,
-    "fantasy_ppg": 10.9
+    "fantasy_ppg": 10.9,
+    "player_id": 1643567
   },
   {
     "name": "Ernest Udeh Jr.",
     "team": "CLE",
     "ppg": 0.0,
-    "fantasy_ppg": 3.0
+    "fantasy_ppg": 3.0,
+    "player_id": 1643640
   },
   {
     "name": "Evan Mobley",
     "team": "CLE",
     "ppg": 16.4,
-    "fantasy_ppg": 34.3
+    "fantasy_ppg": 34.3,
+    "player_id": 1630596
   },
   {
     "name": "Felix Okpara",
     "team": "WAS",
     "ppg": 1.8,
-    "fantasy_ppg": 2.7
+    "fantasy_ppg": 2.7,
+    "player_id": 1643590
   },
   {
     "name": "Franz Wagner",
     "team": "ORL",
     "ppg": 24.7,
-    "fantasy_ppg": 44.9
+    "fantasy_ppg": 44.9,
+    "player_id": 1630532
   },
   {
     "name": "Fred VanVleet",
     "team": "HOU",
     "ppg": 12.3,
-    "fantasy_ppg": 32.3
+    "fantasy_ppg": 32.3,
+    "player_id": 1627832
   },
   {
     "name": "GG Jackson",
     "team": "MEM",
     "ppg": 6.7,
-    "fantasy_ppg": 11.7
+    "fantasy_ppg": 11.7,
+    "player_id": 1641713
   },
   {
     "name": "Gabe Vincent",
     "team": "SAC",
     "ppg": 4.3,
-    "fantasy_ppg": 6.6
+    "fantasy_ppg": 6.6,
+    "player_id": 1629216
   },
   {
     "name": "Gary Payton II",
     "team": "GSW",
     "ppg": 5.2,
-    "fantasy_ppg": 11.8
+    "fantasy_ppg": 11.8,
+    "player_id": 1627780
   },
   {
     "name": "Gary Trent Jr.",
     "team": "MIL",
     "ppg": 7.4,
-    "fantasy_ppg": 11.8
+    "fantasy_ppg": 11.8,
+    "player_id": 1629018
   },
   {
     "name": "Georges Niang",
     "team": "GSW",
     "ppg": 6.3,
-    "fantasy_ppg": 10.9
+    "fantasy_ppg": 10.9,
+    "player_id": 1627777
   },
   {
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
     "ppg": 27.4,
-    "fantasy_ppg": 54.6
+    "fantasy_ppg": 54.6,
+    "player_id": 203507
   },
   {
     "name": "Goga Bitadze",
     "team": "ORL",
     "ppg": 5.7,
-    "fantasy_ppg": 18.1
+    "fantasy_ppg": 18.1,
+    "player_id": 1629048
   },
   {
     "name": "Gradey Dick",
     "team": "LAC",
     "ppg": 6.2,
-    "fantasy_ppg": 12.3
+    "fantasy_ppg": 12.3,
+    "player_id": 1641711
   },
   {
     "name": "Graham Ike",
     "team": "GSW",
     "ppg": 3.7,
-    "fantasy_ppg": 10.1
+    "fantasy_ppg": 10.1,
+    "player_id": 1643633
   },
   {
     "name": "Grant Nelson",
     "team": "BKN",
     "ppg": 3.0,
-    "fantasy_ppg": 14.6
+    "fantasy_ppg": 14.6,
+    "player_id": 1641761
   },
   {
     "name": "Grant Williams",
     "team": "CHA",
     "ppg": 7.9,
-    "fantasy_ppg": 15.0
+    "fantasy_ppg": 15.0,
+    "player_id": 1629684
   },
   {
     "name": "Grayson Allen",
     "team": "CHA",
     "ppg": 14.0,
-    "fantasy_ppg": 26.2
+    "fantasy_ppg": 26.2,
+    "player_id": 1628960
   },
   {
     "name": "Gui Santos",
     "team": "GSW",
     "ppg": 8.4,
-    "fantasy_ppg": 17.1
+    "fantasy_ppg": 17.1,
+    "player_id": 1630611
   },
   {
     "name": "Hannes Steinbach",
     "team": "CHA",
     "ppg": 4.0,
-    "fantasy_ppg": 10.6
+    "fantasy_ppg": 10.6,
+    "player_id": 1643419
   },
   {
     "name": "Harrison Barnes",
     "team": "SAS",
     "ppg": 4.2,
-    "fantasy_ppg": 6.7
+    "fantasy_ppg": 6.7,
+    "player_id": 203084
   },
   {
     "name": "Harrison Ingram",
     "team": "UTA",
     "ppg": 0.0,
-    "fantasy_ppg": 0.0
+    "fantasy_ppg": 0.0,
+    "player_id": 1631127
   },
   {
     "name": "Herbert Jones",
     "team": "NOP",
     "ppg": 5.6,
-    "fantasy_ppg": 13.2
+    "fantasy_ppg": 13.2,
+    "player_id": 1630529
   },
   {
     "name": "Hugo Gonz\u00e1lez",
     "team": "BOS",
     "ppg": 4.1,
-    "fantasy_ppg": 10.2
+    "fantasy_ppg": 10.2,
+    "player_id": 1642864
   },
   {
     "name": "Immanuel Quickley",
     "team": "TOR",
     "ppg": 17.8,
-    "fantasy_ppg": 35.2
+    "fantasy_ppg": 35.2,
+    "player_id": 1630193
   },
   {
     "name": "Isaac Jones",
     "team": "DET",
     "ppg": 0.8,
-    "fantasy_ppg": 2.6
+    "fantasy_ppg": 2.6,
+    "player_id": 1642403
   },
   {
     "name": "Isaac Okoro",
     "team": "CHI",
     "ppg": 8.0,
-    "fantasy_ppg": 17.1
+    "fantasy_ppg": 17.1,
+    "player_id": 1630171
   },
   {
     "name": "Isaiah Collier",
     "team": "UTA",
     "ppg": 6.5,
-    "fantasy_ppg": 14.9
+    "fantasy_ppg": 14.9,
+    "player_id": 1642268
   },
   {
     "name": "Isaiah Crawford",
     "team": "HOU",
     "ppg": 1.6,
-    "fantasy_ppg": 4.4
+    "fantasy_ppg": 4.4,
+    "player_id": 1642384
   },
   {
     "name": "Isaiah Evans",
     "team": "MIN",
     "ppg": 0.4,
-    "fantasy_ppg": -0.1
+    "fantasy_ppg": -0.1,
+    "player_id": 1642912
   },
   {
     "name": "Isaiah Hartenstein",
     "team": "OKC",
     "ppg": 8.6,
-    "fantasy_ppg": 29.3
+    "fantasy_ppg": 29.3,
+    "player_id": 1628392
   },
   {
     "name": "Isaiah Jackson",
     "team": "LAC",
     "ppg": 7.1,
-    "fantasy_ppg": 20.8
+    "fantasy_ppg": 20.8,
+    "player_id": 1630543
   },
   {
     "name": "Isaiah Joe",
     "team": "DET",
     "ppg": 13.8,
-    "fantasy_ppg": 26.4
+    "fantasy_ppg": 26.4,
+    "player_id": 1630198
   },
   {
     "name": "Isaiah Stewart",
     "team": "MEM",
     "ppg": 10.5,
-    "fantasy_ppg": 20.6
+    "fantasy_ppg": 20.6,
+    "player_id": 1630191
   },
   {
     "name": "Ivica Zubac",
     "team": "IND",
     "ppg": 11.9,
-    "fantasy_ppg": 25.9
+    "fantasy_ppg": 25.9,
+    "player_id": 1627826
   },
   {
     "name": "Ja Morant",
     "team": "POR",
     "ppg": 18.2,
-    "fantasy_ppg": 31.5
+    "fantasy_ppg": 31.5,
+    "player_id": 1629630
   },
   {
     "name": "Ja'Kobe Walter",
     "team": "TOR",
     "ppg": 11.1,
-    "fantasy_ppg": 21.7
+    "fantasy_ppg": 21.7,
+    "player_id": 1642266
   },
   {
     "name": "Ja'Kobi Gillespie",
     "team": "SAS",
-    "ppg": 2.7,
-    "fantasy_ppg": 7.4
+    "ppg": 2.8,
+    "fantasy_ppg": 7.1,
+    "player_id": 1643551
   },
   {
     "name": "Jabari Smith Jr.",
     "team": "HOU",
     "ppg": 15.1,
-    "fantasy_ppg": 30.1
+    "fantasy_ppg": 30.1,
+    "player_id": 1631095
   },
   {
     "name": "Jabari Walker",
     "team": "PHI",
     "ppg": 5.6,
-    "fantasy_ppg": 11.9
+    "fantasy_ppg": 11.9,
+    "player_id": 1631133
   },
   {
     "name": "Jaden Akins",
     "team": "NYK",
     "ppg": 0.0,
-    "fantasy_ppg": -0.3
+    "fantasy_ppg": -0.3,
+    "player_id": 1643022
   },
   {
     "name": "Jaden Bradley",
     "team": "TOR",
     "ppg": 1.6,
-    "fantasy_ppg": 3.6
+    "fantasy_ppg": 3.6,
+    "player_id": 1643558
   },
   {
     "name": "Jaden Hardy",
     "team": "LAL",
     "ppg": 1.9,
-    "fantasy_ppg": 3.4
+    "fantasy_ppg": 3.4,
+    "player_id": 1630702
   },
   {
     "name": "Jaden McDaniels",
     "team": "MIN",
     "ppg": 17.0,
-    "fantasy_ppg": 37.4
+    "fantasy_ppg": 37.4,
+    "player_id": 1630183
   },
   {
     "name": "Jae'Sean Tate",
     "team": "HOU",
     "ppg": 0.8,
-    "fantasy_ppg": 1.6
+    "fantasy_ppg": 1.6,
+    "player_id": 1630256
   },
   {
     "name": "Jahmai Mashack",
     "team": "MEM",
     "ppg": 1.1,
-    "fantasy_ppg": 7.7
+    "fantasy_ppg": 7.7,
+    "player_id": 1642942
   },
   {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
     "ppg": 14.8,
-    "fantasy_ppg": 25.4
+    "fantasy_ppg": 25.4,
+    "player_id": 1631170
   },
   {
     "name": "Jake LaRavia",
     "team": "LAL",
     "ppg": 6.9,
-    "fantasy_ppg": 20.1
+    "fantasy_ppg": 20.1,
+    "player_id": 1631222
   },
   {
     "name": "Jakob Poeltl",
     "team": "TOR",
     "ppg": 10.6,
-    "fantasy_ppg": 26.7
+    "fantasy_ppg": 26.7,
+    "player_id": 1627751
   },
   {
     "name": "Jalen Brunson",
     "team": "NYK",
-    "ppg": 25.5,
-    "fantasy_ppg": 38.7
+    "ppg": 25.7,
+    "fantasy_ppg": 38.6,
+    "player_id": 1628973
   },
   {
     "name": "Jalen Duren",
     "team": "DET",
     "ppg": 12.3,
-    "fantasy_ppg": 28.4
+    "fantasy_ppg": 28.4,
+    "player_id": 1631105
   },
   {
     "name": "Jalen Green",
     "team": "NOP",
     "ppg": 14.1,
-    "fantasy_ppg": 23.7
+    "fantasy_ppg": 23.7,
+    "player_id": 1630224
   },
   {
     "name": "Jalen Johnson",
     "team": "ATL",
     "ppg": 19.7,
-    "fantasy_ppg": 38.6
+    "fantasy_ppg": 38.6,
+    "player_id": 1630552
   },
   {
     "name": "Jalen Pickett",
     "team": "LAC",
     "ppg": 3.2,
-    "fantasy_ppg": 7.3
+    "fantasy_ppg": 7.3,
+    "player_id": 1629618
   },
   {
     "name": "Jalen Slawson",
     "team": "IND",
     "ppg": 4.3,
-    "fantasy_ppg": 15.1
+    "fantasy_ppg": 15.1,
+    "player_id": 1641771
   },
   {
     "name": "Jalen Smith",
     "team": "CHI",
     "ppg": 12.8,
-    "fantasy_ppg": 30.3
+    "fantasy_ppg": 30.3,
+    "player_id": 1630188
   },
   {
     "name": "Jalen Suggs",
     "team": "ORL",
     "ppg": 13.4,
-    "fantasy_ppg": 29.0
+    "fantasy_ppg": 29.0,
+    "player_id": 1630591
   },
   {
     "name": "Jalen Williams",
     "team": "OKC",
     "ppg": 13.7,
-    "fantasy_ppg": 27.8
+    "fantasy_ppg": 27.8,
+    "player_id": 1631114
   },
   {
     "name": "Jalen Wilson",
     "team": "ATL",
     "ppg": 1.0,
-    "fantasy_ppg": 0.9
+    "fantasy_ppg": 0.9,
+    "player_id": 1630592
   },
   {
     "name": "Jamal Cain",
     "team": "ORL",
     "ppg": 3.8,
-    "fantasy_ppg": 5.7
+    "fantasy_ppg": 5.7,
+    "player_id": 1631288
   },
   {
     "name": "Jamal Murray",
     "team": "DEN",
     "ppg": 26.1,
-    "fantasy_ppg": 48.9
+    "fantasy_ppg": 48.9,
+    "player_id": 1627750
   },
   {
     "name": "Jamal Shead",
     "team": "TOR",
     "ppg": 8.0,
-    "fantasy_ppg": 21.8
+    "fantasy_ppg": 21.8,
+    "player_id": 1642347
   },
   {
     "name": "Jamaree Bouyea",
     "team": "PHX",
     "ppg": 3.8,
-    "fantasy_ppg": 9.7
+    "fantasy_ppg": 9.7,
+    "player_id": 1631123
   },
   {
     "name": "James Harden",
     "team": "CLE",
     "ppg": 19.2,
-    "fantasy_ppg": 36.9
+    "fantasy_ppg": 36.9,
+    "player_id": 201935
   },
   {
     "name": "James Wiseman",
     "team": "NYK",
     "ppg": 3.4,
-    "fantasy_ppg": 9.5
+    "fantasy_ppg": 9.4,
+    "player_id": 1630164
   },
   {
     "name": "Jamison Battle",
     "team": "TOR",
     "ppg": 9.8,
-    "fantasy_ppg": 16.6
+    "fantasy_ppg": 16.6,
+    "player_id": 1642419
   },
   {
     "name": "Jarace Walker",
     "team": "IND",
     "ppg": 5.0,
-    "fantasy_ppg": 11.5
+    "fantasy_ppg": 11.5,
+    "player_id": 1641716
   },
   {
     "name": "Jared McCain",
     "team": "OKC",
     "ppg": 15.5,
-    "fantasy_ppg": 24.2
+    "fantasy_ppg": 24.2,
+    "player_id": 1642272
   },
   {
     "name": "Jaren Jackson Jr.",
     "team": "UTA",
     "ppg": 13.9,
-    "fantasy_ppg": 23.1
+    "fantasy_ppg": 23.1,
+    "player_id": 1628991
   },
   {
     "name": "Jaron Pierre Jr.",
     "team": "NOP",
     "ppg": 6.1,
-    "fantasy_ppg": 8.2
+    "fantasy_ppg": 8.2,
+    "player_id": 1643555
   },
   {
     "name": "Jarred Vanderbilt",
     "team": "LAL",
     "ppg": 1.4,
-    "fantasy_ppg": 9.7
+    "fantasy_ppg": 9.7,
+    "player_id": 1629020
   },
   {
     "name": "Jarrett Allen",
     "team": "CLE",
     "ppg": 12.9,
-    "fantasy_ppg": 32.0
+    "fantasy_ppg": 32.0,
+    "player_id": 1628386
   },
   {
     "name": "Jase Richardson",
     "team": "ORL",
     "ppg": 4.3,
-    "fantasy_ppg": 11.3
+    "fantasy_ppg": 11.3,
+    "player_id": 1642859
   },
   {
     "name": "Javon Small",
     "team": "MEM",
     "ppg": 8.4,
-    "fantasy_ppg": 19.2
+    "fantasy_ppg": 19.2,
+    "player_id": 1642914
   },
   {
     "name": "Javonte Green",
     "team": "DET",
     "ppg": 6.5,
-    "fantasy_ppg": 14.1
+    "fantasy_ppg": 14.1,
+    "player_id": 1629750
   },
   {
     "name": "Jaxson Hayes",
     "team": "UTA",
     "ppg": 9.8,
-    "fantasy_ppg": 24.5
+    "fantasy_ppg": 24.5,
+    "player_id": 1629637
   },
   {
     "name": "Jay Huff",
     "team": "IND",
     "ppg": 6.1,
-    "fantasy_ppg": 11.9
+    "fantasy_ppg": 11.9,
+    "player_id": 1630643
   },
   {
     "name": "Jaylen Brown",
     "team": "PHI",
     "ppg": 20.7,
-    "fantasy_ppg": 34.6
+    "fantasy_ppg": 34.6,
+    "player_id": 1627759
   },
   {
     "name": "Jaylen Clark",
     "team": "MIN",
     "ppg": 4.3,
-    "fantasy_ppg": 10.3
+    "fantasy_ppg": 10.3,
+    "player_id": 1641740
   },
   {
     "name": "Jaylen Wells",
     "team": "MEM",
     "ppg": 10.1,
-    "fantasy_ppg": 19.3
+    "fantasy_ppg": 19.3,
+    "player_id": 1642377
   },
   {
     "name": "Jaylin Sellers",
     "team": "CHI",
     "ppg": 6.6,
-    "fantasy_ppg": 15.9
+    "fantasy_ppg": 15.9,
+    "player_id": 1643637
   },
   {
     "name": "Jaylin Williams",
     "team": "OKC",
     "ppg": 2.8,
-    "fantasy_ppg": 8.6
+    "fantasy_ppg": 8.6,
+    "player_id": 1631119
   },
   {
     "name": "Jaylon Tyson",
     "team": "CLE",
     "ppg": 6.6,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 1642281
   },
   {
     "name": "Jayson Kent",
     "team": "POR",
     "ppg": 4.8,
-    "fantasy_ppg": 8.0
+    "fantasy_ppg": 8.0,
+    "player_id": 1643257
   },
   {
     "name": "Jayson Tatum",
     "team": "BOS",
     "ppg": 27.7,
-    "fantasy_ppg": 46.5
+    "fantasy_ppg": 46.5,
+    "player_id": 1628369
   },
   {
     "name": "Jerami Grant",
     "team": "MEM",
     "ppg": 11.1,
-    "fantasy_ppg": 20.5
+    "fantasy_ppg": 20.5,
+    "player_id": 203924
   },
   {
     "name": "Jeremiah Fears",
     "team": "NOP",
     "ppg": 15.2,
-    "fantasy_ppg": 30.3
+    "fantasy_ppg": 30.3,
+    "player_id": 1642847
   },
   {
     "name": "Jericho Sims",
     "team": "MIL",
     "ppg": 1.5,
-    "fantasy_ppg": 5.3
+    "fantasy_ppg": 5.3,
+    "player_id": 1630579
   },
   {
     "name": "Jett Howard",
     "team": "DAL",
     "ppg": 1.9,
-    "fantasy_ppg": 1.9
+    "fantasy_ppg": 1.9,
+    "player_id": 1641724
   },
   {
     "name": "Jevon Carter",
     "team": "ORL",
     "ppg": 4.3,
-    "fantasy_ppg": 11.6
+    "fantasy_ppg": 11.6,
+    "player_id": 1628975
   },
   {
     "name": "Joan Beringer",
     "team": "MIN",
     "ppg": 5.3,
-    "fantasy_ppg": 19.3
+    "fantasy_ppg": 19.3,
+    "player_id": 1642866
   },
   {
     "name": "Jock Landale",
     "team": "ATL",
     "ppg": 7.1,
-    "fantasy_ppg": 16.3
+    "fantasy_ppg": 16.3,
+    "player_id": 1629111
   },
   {
     "name": "Joel Embiid",
     "team": "PHI",
     "ppg": 20.1,
-    "fantasy_ppg": 37.2
+    "fantasy_ppg": 37.2,
+    "player_id": 203954
   },
   {
     "name": "John Collins",
     "team": "DET",
     "ppg": 12.6,
-    "fantasy_ppg": 23.9
+    "fantasy_ppg": 23.9,
+    "player_id": 1628381
   },
   {
     "name": "John Tonje",
     "team": "POR",
     "ppg": 2.4,
-    "fantasy_ppg": 3.9
+    "fantasy_ppg": 3.9,
+    "player_id": 1642910
   },
   {
     "name": "John Ukomadu",
     "team": "WAS",
     "ppg": 0.5,
-    "fantasy_ppg": 2.5
+    "fantasy_ppg": 2.5,
+    "player_id": 1642578
   },
   {
     "name": "Johni Broome",
     "team": "MIN",
     "ppg": 1.3,
-    "fantasy_ppg": 2.2
+    "fantasy_ppg": 2.2,
+    "player_id": 1641780
   },
   {
     "name": "Johnny Furphy",
     "team": "IND",
     "ppg": 2.0,
-    "fantasy_ppg": 2.9
+    "fantasy_ppg": 2.9,
+    "player_id": 1642277
   },
   {
     "name": "Jonas Aidoo",
     "team": "UTA",
     "ppg": 0.0,
-    "fantasy_ppg": 1.0
+    "fantasy_ppg": 1.0,
+    "player_id": 1643265
   },
   {
     "name": "Jonathan Kuminga",
     "team": "MIN",
     "ppg": 14.4,
-    "fantasy_ppg": 26.6
+    "fantasy_ppg": 26.6,
+    "player_id": 1630228
   },
   {
     "name": "Jonathan Mogbo",
     "team": "SAC",
     "ppg": 3.0,
-    "fantasy_ppg": 9.6
+    "fantasy_ppg": 9.6,
+    "player_id": 1642367
   },
   {
     "name": "Jordan Clarkson",
     "team": "NYK",
     "ppg": 4.9,
-    "fantasy_ppg": 8.6
+    "fantasy_ppg": 8.0,
+    "player_id": 203903
   },
   {
     "name": "Jordan Goodwin",
     "team": "PHX",
     "ppg": 7.7,
-    "fantasy_ppg": 21.6
+    "fantasy_ppg": 21.6,
+    "player_id": 1630692
   },
   {
     "name": "Jordan Hawkins",
     "team": "CHI",
     "ppg": 6.7,
-    "fantasy_ppg": 11.9
+    "fantasy_ppg": 11.9,
+    "player_id": 1641722
   },
   {
     "name": "Jordan McLaughlin",
     "team": "SAS",
     "ppg": 2.6,
-    "fantasy_ppg": 10.1
+    "fantasy_ppg": 10.1,
+    "player_id": 1629162
   },
   {
     "name": "Jordan Poole",
     "team": "BKN",
     "ppg": 11.3,
-    "fantasy_ppg": 18.4
+    "fantasy_ppg": 18.4,
+    "player_id": 1629673
   },
   {
     "name": "Jordan Walsh",
     "team": "BOS",
     "ppg": 5.6,
-    "fantasy_ppg": 12.3
+    "fantasy_ppg": 12.3,
+    "player_id": 1641775
   },
   {
     "name": "Jose Alvarado",
     "team": "NYK",
-    "ppg": 4.5,
-    "fantasy_ppg": 10.0
+    "ppg": 4.7,
+    "fantasy_ppg": 10.8,
+    "player_id": 1630631
   },
   {
     "name": "Josh Dix",
     "team": "OKC",
     "ppg": 2.1,
-    "fantasy_ppg": 5.8
+    "fantasy_ppg": 5.8,
+    "player_id": 1643717
   },
   {
     "name": "Josh Giddey",
     "team": "CHI",
     "ppg": 10.4,
-    "fantasy_ppg": 31.7
+    "fantasy_ppg": 31.7,
+    "player_id": 1630581
   },
   {
     "name": "Josh Green",
     "team": "UTA",
     "ppg": 4.4,
-    "fantasy_ppg": 10.0
+    "fantasy_ppg": 10.0,
+    "player_id": 1630182
   },
   {
     "name": "Josh Hart",
     "team": "NYK",
-    "ppg": 8.2,
-    "fantasy_ppg": 26.5
+    "ppg": 8.5,
+    "fantasy_ppg": 26.9,
+    "player_id": 1628404
   },
   {
     "name": "Josh Minott",
     "team": "BKN",
     "ppg": 2.5,
-    "fantasy_ppg": 5.8
+    "fantasy_ppg": 5.8,
+    "player_id": 1631169
   },
   {
     "name": "Josh Okogie",
     "team": "UTA",
     "ppg": 3.7,
-    "fantasy_ppg": 9.6
+    "fantasy_ppg": 9.6,
+    "player_id": 1629006
   },
   {
     "name": "Joshua Jefferson",
     "team": "BKN",
     "ppg": 3.0,
-    "fantasy_ppg": 10.8
+    "fantasy_ppg": 10.8,
+    "player_id": 1643538
   },
   {
     "name": "Jrue Holiday",
     "team": "POR",
     "ppg": 13.7,
-    "fantasy_ppg": 29.3
+    "fantasy_ppg": 29.3,
+    "player_id": 201950
   },
   {
     "name": "Julian Champagnie",
     "team": "SAS",
-    "ppg": 10.7,
-    "fantasy_ppg": 23.3
+    "ppg": 10.5,
+    "fantasy_ppg": 23.2,
+    "player_id": 1630577
   },
   {
     "name": "Julian Phillips",
     "team": "HOU",
     "ppg": 3.0,
-    "fantasy_ppg": 5.0
+    "fantasy_ppg": 5.0,
+    "player_id": 1641763
   },
   {
     "name": "Julian Reese",
     "team": "NOP",
     "ppg": 1.0,
-    "fantasy_ppg": 3.8
+    "fantasy_ppg": 3.8,
+    "player_id": 1642882
   },
   {
     "name": "Julian Strawther",
     "team": "DEN",
     "ppg": 10.5,
-    "fantasy_ppg": 18.4
+    "fantasy_ppg": 18.4,
+    "player_id": 1631124
   },
   {
     "name": "Julius Randle",
     "team": "BKN",
     "ppg": 22.1,
-    "fantasy_ppg": 34.5
+    "fantasy_ppg": 34.5,
+    "player_id": 203944
   },
   {
     "name": "Justin Champagnie",
     "team": "WAS",
     "ppg": 7.3,
-    "fantasy_ppg": 22.9
+    "fantasy_ppg": 22.9,
+    "player_id": 1630551
   },
   {
     "name": "Justin Edwards",
     "team": "PHI",
     "ppg": 3.0,
-    "fantasy_ppg": 5.6
+    "fantasy_ppg": 5.6,
+    "player_id": 1642348
   },
   {
     "name": "Jusuf Nurki\u0107",
     "team": "UTA",
     "ppg": 7.1,
-    "fantasy_ppg": 29.1
+    "fantasy_ppg": 29.1,
+    "player_id": 203994
   },
   {
     "name": "Kam Jones",
     "team": "MIL",
     "ppg": 2.0,
-    "fantasy_ppg": 5.0
+    "fantasy_ppg": 5.0,
+    "player_id": 1642880
   },
   {
     "name": "Karim L\u00f3pez",
     "team": "MEM",
     "ppg": 1.3,
-    "fantasy_ppg": 3.3
+    "fantasy_ppg": 3.3,
+    "player_id": 1643510
   },
   {
     "name": "Karl-Anthony Towns",
     "team": "NYK",
-    "ppg": 21.4,
-    "fantasy_ppg": 46.1
+    "ppg": 21.1,
+    "fantasy_ppg": 45.8,
+    "player_id": 1626157
   },
   {
     "name": "Karlo Matkovi\u0107",
     "team": "NOP",
     "ppg": 5.6,
-    "fantasy_ppg": 13.2
+    "fantasy_ppg": 13.2,
+    "player_id": 1631255
   },
   {
     "name": "Kasparas Jaku\u010dionis",
     "team": "MIL",
     "ppg": 7.9,
-    "fantasy_ppg": 15.6
+    "fantasy_ppg": 15.6,
+    "player_id": 1642857
   },
   {
     "name": "Kawhi Leonard",
     "team": "TOR",
     "ppg": 19.5,
-    "fantasy_ppg": 37.5
+    "fantasy_ppg": 37.5,
+    "player_id": 202695
   },
   {
     "name": "Keaton Wagler",
     "team": "LAC",
     "ppg": 11.2,
-    "fantasy_ppg": 17.1
+    "fantasy_ppg": 17.1,
+    "player_id": 1643413
   },
   {
     "name": "Keegan Murray",
     "team": "SAC",
     "ppg": 10.8,
-    "fantasy_ppg": 20.9
+    "fantasy_ppg": 20.9,
+    "player_id": 1631099
   },
   {
     "name": "Kel'el Ware",
     "team": "MIL",
     "ppg": 11.3,
-    "fantasy_ppg": 27.6
+    "fantasy_ppg": 27.6,
+    "player_id": 1642276
   },
   {
     "name": "Keldon Johnson",
     "team": "SAS",
     "ppg": 8.3,
-    "fantasy_ppg": 17.6
+    "fantasy_ppg": 17.6,
+    "player_id": 1629640
   },
   {
     "name": "Kelly Oubre Jr.",
     "team": "IND",
     "ppg": 13.0,
-    "fantasy_ppg": 25.0
+    "fantasy_ppg": 25.0,
+    "player_id": 1626162
   },
   {
     "name": "Kenrich Williams",
     "team": "OKC",
     "ppg": 8.9,
-    "fantasy_ppg": 20.0
+    "fantasy_ppg": 20.0,
+    "player_id": 1629026
   },
   {
     "name": "Kentavious Caldwell-Pope",
     "team": "PHI",
     "ppg": 5.9,
-    "fantasy_ppg": 15.8
+    "fantasy_ppg": 15.8,
+    "player_id": 203484
   },
   {
     "name": "Keon Ellis",
     "team": "BKN",
     "ppg": 4.5,
-    "fantasy_ppg": 12.1
+    "fantasy_ppg": 12.1,
+    "player_id": 1631165
   },
   {
     "name": "Keshad Johnson",
     "team": "MIA",
     "ppg": 0.0,
-    "fantasy_ppg": 0.4
+    "fantasy_ppg": 0.4,
+    "player_id": 1642352
   },
   {
     "name": "Kevin Durant",
     "team": "HOU",
     "ppg": 21.6,
-    "fantasy_ppg": 35.3
+    "fantasy_ppg": 35.3,
+    "player_id": 201142
   },
   {
     "name": "Kevin Huerter",
     "team": "DET",
     "ppg": 10.2,
-    "fantasy_ppg": 22.9
+    "fantasy_ppg": 22.9,
+    "player_id": 1628989
   },
   {
     "name": "Kevin Porter Jr.",
     "team": "ORL",
     "ppg": 10.7,
-    "fantasy_ppg": 17.5
+    "fantasy_ppg": 17.5,
+    "player_id": 1629645
   },
   {
     "name": "Kevon Looney",
     "team": "LAL",
     "ppg": 1.8,
-    "fantasy_ppg": 4.5
+    "fantasy_ppg": 4.5,
+    "player_id": 1626172
   },
   {
     "name": "Keyonte George",
     "team": "UTA",
     "ppg": 20.3,
-    "fantasy_ppg": 35.5
+    "fantasy_ppg": 35.5,
+    "player_id": 1641718
   },
   {
     "name": "Khalifa Diop",
     "team": "CLE",
     "ppg": 0.5,
-    "fantasy_ppg": -1.0
+    "fantasy_ppg": -1.0,
+    "player_id": 1631215
   },
   {
     "name": "Khaman Maluach",
     "team": "PHX",
     "ppg": 7.6,
-    "fantasy_ppg": 19.7
+    "fantasy_ppg": 19.7,
+    "player_id": 1642863
   },
   {
     "name": "Khris Middleton",
     "team": "WAS",
     "ppg": 3.3,
-    "fantasy_ppg": 7.2
+    "fantasy_ppg": 7.2,
+    "player_id": 203114
   },
   {
     "name": "Kingston Flemings",
     "team": "ATL",
     "ppg": 8.8,
-    "fantasy_ppg": 21.4
+    "fantasy_ppg": 21.4,
+    "player_id": 1643412
   },
   {
     "name": "Klay Thompson",
     "team": "MIA",
     "ppg": 14.2,
-    "fantasy_ppg": 25.6
+    "fantasy_ppg": 25.6,
+    "player_id": 202691
   },
   {
     "name": "Koa Peat",
     "team": "PHX",
     "ppg": 2.6,
-    "fantasy_ppg": 4.0
+    "fantasy_ppg": 4.0,
+    "player_id": 1643520
   },
   {
     "name": "Kobe Brown",
     "team": "IND",
     "ppg": 3.4,
-    "fantasy_ppg": 6.2
+    "fantasy_ppg": 6.2,
+    "player_id": 1641738
   },
   {
     "name": "Kobe Bufkin",
     "team": "UTA",
     "ppg": 0.0,
-    "fantasy_ppg": 0.0
+    "fantasy_ppg": 0.0,
+    "player_id": 1641723
   },
   {
     "name": "Kobe Sanders",
     "team": "LAC",
     "ppg": 6.8,
-    "fantasy_ppg": 13.6
+    "fantasy_ppg": 13.6,
+    "player_id": 1642920
   },
   {
     "name": "Kon Knueppel",
     "team": "CHA",
     "ppg": 3.0,
-    "fantasy_ppg": -2.0
+    "fantasy_ppg": -2.0,
+    "player_id": 1642851
   },
   {
     "name": "Kris Dunn",
     "team": "DEN",
     "ppg": 6.2,
-    "fantasy_ppg": 23.8
+    "fantasy_ppg": 23.8,
+    "player_id": 1627739
   },
   {
     "name": "Kris Murray",
     "team": "MEM",
     "ppg": 4.5,
-    "fantasy_ppg": 15.6
+    "fantasy_ppg": 15.6,
+    "player_id": 1631200
   },
   {
     "name": "Kyle Anderson",
     "team": "TOR",
     "ppg": 1.2,
-    "fantasy_ppg": 5.4
+    "fantasy_ppg": 5.4,
+    "player_id": 203937
   },
   {
     "name": "Kyle Filipowski",
     "team": "UTA",
     "ppg": 4.4,
-    "fantasy_ppg": 8.7
+    "fantasy_ppg": 8.7,
+    "player_id": 1642271
   },
   {
     "name": "Kyle Kuzma",
     "team": "MIL",
     "ppg": 13.1,
-    "fantasy_ppg": 23.5
+    "fantasy_ppg": 23.5,
+    "player_id": 1628398
   },
   {
     "name": "Kyrie Irving",
     "team": "DAL",
     "ppg": 19.4,
-    "fantasy_ppg": 35.8
+    "fantasy_ppg": 35.8,
+    "player_id": 202681
   },
   {
     "name": "Kyshawn George",
     "team": "WAS",
     "ppg": 17.6,
-    "fantasy_ppg": 35.2
+    "fantasy_ppg": 35.2,
+    "player_id": 1642273
   },
   {
     "name": "LJ Cryer",
     "team": "GSW",
     "ppg": 6.2,
-    "fantasy_ppg": 9.8
+    "fantasy_ppg": 9.8,
+    "player_id": 1643018
   },
   {
     "name": "LaMelo Ball",
     "team": "MIN",
     "ppg": 19.1,
-    "fantasy_ppg": 37.0
+    "fantasy_ppg": 37.0,
+    "player_id": 1630163
   },
   {
     "name": "Labaron Philon Jr.",
     "team": "PHI",
     "ppg": 3.3,
-    "fantasy_ppg": 5.7
+    "fantasy_ppg": 5.7,
+    "player_id": 1642889
   },
   {
     "name": "Landry Shamet",
     "team": "NYK",
     "ppg": 11.6,
-    "fantasy_ppg": 20.8
+    "fantasy_ppg": 20.8,
+    "player_id": 1629013
   },
   {
     "name": "Larry Nance Jr.",
     "team": "IND",
     "ppg": 4.5,
-    "fantasy_ppg": 10.7
+    "fantasy_ppg": 10.7,
+    "player_id": 1626204
   },
   {
     "name": "Lauri Markkanen",
     "team": "UTA",
     "ppg": 18.0,
-    "fantasy_ppg": 29.9
+    "fantasy_ppg": 29.9,
+    "player_id": 1628374
   },
   {
     "name": "Lawson Lovering",
     "team": "MEM",
     "ppg": 1.0,
-    "fantasy_ppg": 3.0
+    "fantasy_ppg": 3.0,
+    "player_id": 1643133
   },
   {
     "name": "LeBron James",
     "team": "PHI",
     "ppg": 17.8,
-    "fantasy_ppg": 39.9
+    "fantasy_ppg": 39.9,
+    "player_id": 2544
   },
   {
     "name": "Leaky Black",
     "team": "SAC",
     "ppg": 3.6,
-    "fantasy_ppg": 15.6
+    "fantasy_ppg": 15.6,
+    "player_id": 1641778
   },
   {
     "name": "Leonard Miller",
     "team": "CHI",
     "ppg": 6.1,
-    "fantasy_ppg": 13.5
+    "fantasy_ppg": 13.5,
+    "player_id": 1631159
   },
   {
     "name": "Liam McNeeley",
     "team": "CHA",
     "ppg": 2.5,
-    "fantasy_ppg": 3.1
+    "fantasy_ppg": 3.1,
+    "player_id": 1642862
   },
   {
     "name": "Luguentz Dort",
     "team": "ATL",
     "ppg": 10.4,
-    "fantasy_ppg": 19.9
+    "fantasy_ppg": 19.9,
+    "player_id": 1629652
   },
   {
     "name": "Luka Don\u010di\u0107",
     "team": "LAL",
     "ppg": 36.0,
-    "fantasy_ppg": 58.4
+    "fantasy_ppg": 58.4,
+    "player_id": 1629029
   },
   {
     "name": "Luka Garza",
     "team": "BOS",
     "ppg": 5.8,
-    "fantasy_ppg": 12.9
+    "fantasy_ppg": 12.9,
+    "player_id": 1630568
   },
   {
     "name": "Luke Kennard",
     "team": "PHX",
     "ppg": 7.0,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 1628379
   },
   {
     "name": "Luke Kornet",
     "team": "SAS",
     "ppg": 3.6,
-    "fantasy_ppg": 11.0
+    "fantasy_ppg": 11.2,
+    "player_id": 1628436
   },
   {
     "name": "Malachi Smith",
     "team": "TOR",
     "ppg": 2.6,
-    "fantasy_ppg": 7.5
+    "fantasy_ppg": 7.5,
+    "player_id": 1641869
   },
   {
     "name": "Malevy Leons",
     "team": "GSW",
     "ppg": 1.3,
-    "fantasy_ppg": 5.2
+    "fantasy_ppg": 5.2,
+    "player_id": 1642502
   },
   {
     "name": "Malik Dia",
     "team": "NOP",
     "ppg": 2.0,
-    "fantasy_ppg": 4.5
+    "fantasy_ppg": 4.5,
+    "player_id": 1643738
   },
   {
     "name": "Malik Monk",
     "team": "SAC",
     "ppg": 7.9,
-    "fantasy_ppg": 14.5
+    "fantasy_ppg": 14.5,
+    "player_id": 1628370
   },
   {
     "name": "Maliq Brown",
     "team": "SAS",
     "ppg": 0.0,
-    "fantasy_ppg": 0.9
+    "fantasy_ppg": 0.9,
+    "player_id": 1643576
   },
   {
     "name": "Marcus Sasser",
     "team": "DAL",
     "ppg": 3.6,
-    "fantasy_ppg": 6.4
+    "fantasy_ppg": 6.4,
+    "player_id": 1631204
   },
   {
     "name": "Marcus Smart",
     "team": "HOU",
     "ppg": 7.6,
-    "fantasy_ppg": 16.6
+    "fantasy_ppg": 16.6,
+    "player_id": 203935
   },
   {
     "name": "Mario Hezonja",
     "team": "CLE",
     "ppg": 7.6,
-    "fantasy_ppg": 16.0
+    "fantasy_ppg": 16.0,
+    "player_id": 1626209
   },
   {
     "name": "Marvin Bagley III",
     "team": "DEN",
     "ppg": 6.2,
-    "fantasy_ppg": 13.3
+    "fantasy_ppg": 13.3,
+    "player_id": 1628963
   },
   {
     "name": "Mason Plumlee",
     "team": "SAC",
     "ppg": 1.0,
-    "fantasy_ppg": 4.0
+    "fantasy_ppg": 4.0,
+    "player_id": 203486
   },
   {
     "name": "Matas Buzelis",
     "team": "CHI",
     "ppg": 15.6,
-    "fantasy_ppg": 26.8
+    "fantasy_ppg": 26.8,
+    "player_id": 1641824
   },
   {
     "name": "Matisse Thybulle",
     "team": "LAL",
     "ppg": 6.4,
-    "fantasy_ppg": 21.4
+    "fantasy_ppg": 21.4,
+    "player_id": 1629680
   },
   {
     "name": "Max Christie",
     "team": "DAL",
     "ppg": 6.5,
-    "fantasy_ppg": 12.0
+    "fantasy_ppg": 12.0,
+    "player_id": 1631108
   },
   {
     "name": "Max Strus",
     "team": "LAC",
     "ppg": 8.4,
-    "fantasy_ppg": 18.6
+    "fantasy_ppg": 18.6,
+    "player_id": 1629622
   },
   {
     "name": "Maxime Raynaud",
     "team": "SAC",
     "ppg": 7.8,
-    "fantasy_ppg": 17.4
+    "fantasy_ppg": 17.4,
+    "player_id": 1642875
   },
   {
     "name": "Meleek Thomas",
     "team": "CLE",
     "ppg": 11.2,
-    "fantasy_ppg": 20.9
+    "fantasy_ppg": 20.9,
+    "player_id": 1643509
   },
   {
     "name": "Micah Peavy",
     "team": "OKC",
     "ppg": 3.0,
-    "fantasy_ppg": 9.0
+    "fantasy_ppg": 9.0,
+    "player_id": 1642877
   },
   {
     "name": "Micah Potter",
     "team": "POR",
     "ppg": 2.9,
-    "fantasy_ppg": 6.7
+    "fantasy_ppg": 6.7,
+    "player_id": 1630695
   },
   {
     "name": "Michael Porter Jr.",
     "team": "NOP",
     "ppg": 19.3,
-    "fantasy_ppg": 32.4
+    "fantasy_ppg": 32.4,
+    "player_id": 1629008
   },
   {
     "name": "Mikal Bridges",
     "team": "NYK",
-    "ppg": 11.8,
-    "fantasy_ppg": 26.4
+    "ppg": 11.4,
+    "fantasy_ppg": 25.6,
+    "player_id": 1628969
   },
   {
     "name": "Mike Conley",
     "team": "BOS",
     "ppg": 5.8,
-    "fantasy_ppg": 16.8
+    "fantasy_ppg": 16.8,
+    "player_id": 201144
   },
   {
     "name": "Mikel Brown Jr.",
     "team": "BKN",
     "ppg": 14.9,
-    "fantasy_ppg": 24.0
+    "fantasy_ppg": 24.0,
+    "player_id": 1643414
   },
   {
     "name": "Miles Bridges",
     "team": "PHX",
     "ppg": 15.1,
-    "fantasy_ppg": 31.8
+    "fantasy_ppg": 31.8,
+    "player_id": 1628970
   },
   {
     "name": "Miles McBride",
     "team": "NYK",
     "ppg": 6.7,
-    "fantasy_ppg": 14.4
+    "fantasy_ppg": 14.4,
+    "player_id": 1630540
   },
   {
     "name": "Mitchell Robinson",
     "team": "BOS",
     "ppg": 5.5,
-    "fantasy_ppg": 19.5
+    "fantasy_ppg": 19.5,
+    "player_id": 1629011
   },
   {
     "name": "Mo Bamba",
     "team": "UTA",
     "ppg": 6.9,
-    "fantasy_ppg": 21.1
+    "fantasy_ppg": 21.1,
+    "player_id": 1628964
   },
   {
     "name": "Mohamed Diawara",
     "team": "NYK",
     "ppg": 3.1,
-    "fantasy_ppg": 7.7
+    "fantasy_ppg": 7.7,
+    "player_id": 1642885
   },
   {
     "name": "Morez Johnson Jr.",
     "team": "DAL",
     "ppg": 7.4,
-    "fantasy_ppg": 17.0
+    "fantasy_ppg": 17.0,
+    "player_id": 1643516
   },
   {
     "name": "Moritz Wagner",
     "team": "BKN",
     "ppg": 8.6,
-    "fantasy_ppg": 16.5
+    "fantasy_ppg": 16.5,
+    "player_id": 1629021
   },
   {
     "name": "Moussa Ciss\u00e9",
     "team": "DAL",
     "ppg": 1.1,
-    "fantasy_ppg": 3.3
+    "fantasy_ppg": 3.3,
+    "player_id": 1630619
   },
   {
     "name": "Moussa Diabat\u00e9",
     "team": "CHA",
     "ppg": 9.8,
-    "fantasy_ppg": 29.8
+    "fantasy_ppg": 29.8,
+    "player_id": 1631217
   },
   {
     "name": "Myles Turner",
     "team": "MIL",
     "ppg": 7.9,
-    "fantasy_ppg": 26.0
+    "fantasy_ppg": 26.0,
+    "player_id": 1626167
   },
   {
     "name": "Myron Gardner",
     "team": "MIA",
     "ppg": 3.2,
-    "fantasy_ppg": 7.5
+    "fantasy_ppg": 7.5,
+    "player_id": 1642066
   },
   {
     "name": "Naji Marshall",
     "team": "DAL",
     "ppg": 10.2,
-    "fantasy_ppg": 21.5
+    "fantasy_ppg": 21.5,
+    "player_id": 1630230
   },
   {
     "name": "Nate Ament",
     "team": "MIL",
     "ppg": 6.9,
-    "fantasy_ppg": 11.3
+    "fantasy_ppg": 11.3,
+    "player_id": 1643417
   },
   {
     "name": "Nate Bittle",
     "team": "TOR",
     "ppg": 4.7,
-    "fantasy_ppg": 11.7
+    "fantasy_ppg": 11.7,
+    "player_id": 1642927
   },
   {
     "name": "Naz Reid",
     "team": "CHA",
     "ppg": 17.2,
-    "fantasy_ppg": 29.4
+    "fantasy_ppg": 29.4,
+    "player_id": 1629675
   },
   {
     "name": "Neemias Queta",
     "team": "BOS",
     "ppg": 11.0,
-    "fantasy_ppg": 26.0
+    "fantasy_ppg": 26.0,
+    "player_id": 1629674
   },
   {
     "name": "Nic Claxton",
     "team": "CHI",
     "ppg": 8.5,
-    "fantasy_ppg": 21.0
+    "fantasy_ppg": 21.0,
+    "player_id": 1629651
   },
   {
     "name": "Nick Martinelli",
     "team": "LAC",
     "ppg": 3.0,
-    "fantasy_ppg": 5.8
+    "fantasy_ppg": 5.8,
+    "player_id": 1643568
   },
   {
     "name": "Nick Richards",
     "team": "MIA",
     "ppg": 1.7,
-    "fantasy_ppg": 3.3
+    "fantasy_ppg": 3.3,
+    "player_id": 1630208
   },
   {
     "name": "Nickeil Alexander-Walker",
     "team": "ATL",
     "ppg": 20.8,
-    "fantasy_ppg": 32.1
+    "fantasy_ppg": 32.1,
+    "player_id": 1629638
   },
   {
     "name": "Nikola Joki\u0107",
     "team": "DEN",
     "ppg": 23.3,
-    "fantasy_ppg": 54.7
+    "fantasy_ppg": 54.7,
+    "player_id": 203999
   },
   {
     "name": "Nikola Jovi\u0107",
     "team": "MIA",
     "ppg": 5.7,
-    "fantasy_ppg": 13.8
+    "fantasy_ppg": 13.8,
+    "player_id": 1631107
   },
   {
     "name": "Nikola Topi\u0107",
     "team": "OKC",
     "ppg": 4.3,
-    "fantasy_ppg": 7.4
+    "fantasy_ppg": 7.4,
+    "player_id": 1642260
   },
   {
     "name": "Nikola Vu\u010devi\u0107",
     "team": "ORL",
     "ppg": 5.2,
-    "fantasy_ppg": 13.2
+    "fantasy_ppg": 13.2,
+    "player_id": 202696
   },
   {
     "name": "Nique Clifford",
     "team": "OKC",
     "ppg": 3.9,
-    "fantasy_ppg": 8.0
+    "fantasy_ppg": 8.0,
+    "player_id": 1642363
   },
   {
     "name": "Noa Essengue",
     "team": "CHI",
     "ppg": 6.0,
-    "fantasy_ppg": 11.3
+    "fantasy_ppg": 11.3,
+    "player_id": 1642855
   },
   {
     "name": "Noah Clowney",
     "team": "BKN",
     "ppg": 7.7,
-    "fantasy_ppg": 16.9
+    "fantasy_ppg": 16.9,
+    "player_id": 1641730
   },
   {
     "name": "Nolan Traore",
     "team": "BKN",
     "ppg": 12.9,
-    "fantasy_ppg": 24.2
+    "fantasy_ppg": 24.2,
+    "player_id": 1642849
   },
   {
     "name": "Norchad Omier",
     "team": "CLE",
     "ppg": 3.3,
-    "fantasy_ppg": 11.4
+    "fantasy_ppg": 11.4,
+    "player_id": 1641807
   },
   {
     "name": "Norman Powell",
     "team": "CHI",
     "ppg": 21.3,
-    "fantasy_ppg": 29.0
+    "fantasy_ppg": 29.0,
+    "player_id": 1626181
   },
   {
     "name": "OG Anunoby",
     "team": "NYK",
-    "ppg": 16.1,
-    "fantasy_ppg": 29.8
+    "ppg": 15.8,
+    "fantasy_ppg": 29.6,
+    "player_id": 1628384
   },
   {
     "name": "Obi Toppin",
     "team": "IND",
     "ppg": 11.8,
-    "fantasy_ppg": 21.3
+    "fantasy_ppg": 21.3,
+    "player_id": 1630167
   },
   {
     "name": "Olivier-Maxence Prosper",
     "team": "MEM",
     "ppg": 4.8,
-    "fantasy_ppg": 6.8
+    "fantasy_ppg": 6.8,
+    "player_id": 1641765
   },
   {
     "name": "Onyeka Okongwu",
     "team": "ATL",
     "ppg": 14.9,
-    "fantasy_ppg": 33.7
+    "fantasy_ppg": 33.7,
+    "player_id": 1630168
   },
   {
     "name": "Oscar Tshiebwe",
     "team": "HOU",
     "ppg": 2.6,
-    "fantasy_ppg": 9.1
+    "fantasy_ppg": 9.1,
+    "player_id": 1631131
   },
   {
     "name": "Oso Ighodaro",
     "team": "PHX",
     "ppg": 5.5,
-    "fantasy_ppg": 19.1
+    "fantasy_ppg": 19.1,
+    "player_id": 1642345
   },
   {
     "name": "Ousmane Dieng",
     "team": "MIL",
     "ppg": 5.9,
-    "fantasy_ppg": 15.6
+    "fantasy_ppg": 15.6,
+    "player_id": 1631172
   },
   {
     "name": "P.J. Washington",
     "team": "DAL",
     "ppg": 14.0,
-    "fantasy_ppg": 27.3
+    "fantasy_ppg": 27.3,
+    "player_id": 1629023
   },
   {
     "name": "PJ Hall",
     "team": "CHA",
     "ppg": 0.0,
-    "fantasy_ppg": 4.5
+    "fantasy_ppg": 4.5,
+    "player_id": 1641790
   },
   {
     "name": "Pac\u00f4me Dadiet",
     "team": "NYK",
     "ppg": 3.7,
-    "fantasy_ppg": 7.1
+    "fantasy_ppg": 6.9,
+    "player_id": 1642359
   },
   {
     "name": "Paolo Banchero",
     "team": "ORL",
     "ppg": 24.5,
-    "fantasy_ppg": 45.0
+    "fantasy_ppg": 45.0,
+    "player_id": 1631094
   },
   {
     "name": "Pascal Siakam",
     "team": "IND",
     "ppg": 21.9,
-    "fantasy_ppg": 35.5
+    "fantasy_ppg": 35.5,
+    "player_id": 1627783
   },
   {
     "name": "Pat Spencer",
     "team": "PHX",
     "ppg": 1.3,
-    "fantasy_ppg": 4.7
+    "fantasy_ppg": 4.7,
+    "player_id": 1630311
   },
   {
     "name": "Patrick Williams",
     "team": "CHI",
     "ppg": 6.6,
-    "fantasy_ppg": 16.6
+    "fantasy_ppg": 16.6,
+    "player_id": 1630172
   },
   {
     "name": "Paul George",
     "team": "BOS",
     "ppg": 19.0,
-    "fantasy_ppg": 35.5
+    "fantasy_ppg": 35.5,
+    "player_id": 202331
   },
   {
     "name": "Paul Reed",
     "team": "DET",
     "ppg": 11.0,
-    "fantasy_ppg": 27.7
+    "fantasy_ppg": 27.7,
+    "player_id": 1630194
   },
   {
     "name": "Payton Pritchard",
     "team": "BOS",
     "ppg": 13.6,
-    "fantasy_ppg": 25.0
+    "fantasy_ppg": 25.0,
+    "player_id": 1630202
   },
   {
     "name": "Pelle Larsson",
     "team": "MIA",
     "ppg": 11.2,
-    "fantasy_ppg": 22.2
+    "fantasy_ppg": 22.2,
+    "player_id": 1641796
   },
   {
     "name": "Pete Nance",
     "team": "MIL",
     "ppg": 5.7,
-    "fantasy_ppg": 12.7
+    "fantasy_ppg": 12.7,
+    "player_id": 1631250
   },
   {
     "name": "Peyton Watson",
     "team": "CLE",
     "ppg": 11.3,
-    "fantasy_ppg": 24.5
+    "fantasy_ppg": 24.5,
+    "player_id": 1631212
   },
   {
     "name": "Precious Achiuwa",
     "team": "SAC",
     "ppg": 10.2,
-    "fantasy_ppg": 22.6
+    "fantasy_ppg": 22.6,
+    "player_id": 1630173
   },
   {
     "name": "Quadir Copeland",
     "team": "HOU",
     "ppg": 3.0,
-    "fantasy_ppg": 2.0
+    "fantasy_ppg": 2.0,
+    "player_id": 1643595
   },
   {
     "name": "Quentin Grimes",
     "team": "LAL",
     "ppg": 12.4,
-    "fantasy_ppg": 22.3
+    "fantasy_ppg": 22.3,
+    "player_id": 1629656
   },
   {
     "name": "Quenton Jackson",
     "team": "IND",
     "ppg": 9.1,
-    "fantasy_ppg": 22.2
+    "fantasy_ppg": 22.2,
+    "player_id": 1631245
   },
   {
     "name": "Quinten Post",
     "team": "MEM",
     "ppg": 3.5,
-    "fantasy_ppg": 6.6
+    "fantasy_ppg": 6.6,
+    "player_id": 1642366
   },
   {
     "name": "RJ Barrett",
     "team": "TOR",
     "ppg": 19.3,
-    "fantasy_ppg": 30.4
+    "fantasy_ppg": 30.4,
+    "player_id": 1629628
   },
   {
     "name": "Rasheer Fleming",
     "team": "PHX",
     "ppg": 2.1,
-    "fantasy_ppg": 4.3
+    "fantasy_ppg": 4.3,
+    "player_id": 1642853
   },
   {
     "name": "RayJ Dennis",
     "team": "ATL",
     "ppg": 4.6,
-    "fantasy_ppg": 9.5
+    "fantasy_ppg": 9.5,
+    "player_id": 1642484
   },
   {
     "name": "Rayan Rupert",
     "team": "PHI",
     "ppg": 2.3,
-    "fantasy_ppg": 7.2
+    "fantasy_ppg": 7.2,
+    "player_id": 1641712
   },
   {
     "name": "Reece Beekman",
     "team": "WAS",
     "ppg": 0.0,
-    "fantasy_ppg": 0.0
+    "fantasy_ppg": 0.0,
+    "player_id": 1641736
   },
   {
     "name": "Reed Sheppard",
     "team": "HOU",
     "ppg": 8.9,
-    "fantasy_ppg": 19.9
+    "fantasy_ppg": 19.9,
+    "player_id": 1642263
   },
   {
     "name": "Riley Minix",
     "team": "CLE",
     "ppg": 3.0,
-    "fantasy_ppg": 3.8
+    "fantasy_ppg": 3.8,
+    "player_id": 1642434
   },
   {
     "name": "Robert Williams III",
     "team": "POR",
     "ppg": 5.6,
-    "fantasy_ppg": 19.5
+    "fantasy_ppg": 19.5,
+    "player_id": 1629057
   },
   {
     "name": "Rocco Zikarsky",
     "team": "MIN",
     "ppg": 0.0,
-    "fantasy_ppg": -0.5
+    "fantasy_ppg": -0.5,
+    "player_id": 1642911
   },
   {
     "name": "Ron Harper Jr.",
     "team": "BOS",
     "ppg": 3.2,
-    "fantasy_ppg": 6.0
+    "fantasy_ppg": 6.0,
+    "player_id": 1631199
   },
   {
     "name": "Ronald Holland II",
     "team": "DET",
     "ppg": 6.6,
-    "fantasy_ppg": 16.1
+    "fantasy_ppg": 16.1,
+    "player_id": 1641842
   },
   {
     "name": "Royce O'Neale",
     "team": "CHA",
     "ppg": 4.9,
-    "fantasy_ppg": 10.6
+    "fantasy_ppg": 10.6,
+    "player_id": 1626220
   },
   {
     "name": "Rudy Gobert",
     "team": "MIN",
     "ppg": 9.4,
-    "fantasy_ppg": 26.0
+    "fantasy_ppg": 26.0,
+    "player_id": 203497
   },
   {
     "name": "Rui Hachimura",
     "team": "DEN",
     "ppg": 14.1,
-    "fantasy_ppg": 25.3
+    "fantasy_ppg": 25.3,
+    "player_id": 1629060
   },
   {
     "name": "Ryan Conwell",
     "team": "MIA",
     "ppg": 8.3,
-    "fantasy_ppg": 15.1
+    "fantasy_ppg": 15.1,
+    "player_id": 1643553
   },
   {
     "name": "Ryan Dunn",
     "team": "PHX",
     "ppg": 4.1,
-    "fantasy_ppg": 13.5
+    "fantasy_ppg": 13.5,
+    "player_id": 1642346
   },
   {
     "name": "Ryan Kalkbrenner",
     "team": "CHA",
     "ppg": 5.1,
-    "fantasy_ppg": 19.0
+    "fantasy_ppg": 19.0,
+    "player_id": 1641750
   },
   {
     "name": "Ryan Nembhard",
     "team": "DEN",
     "ppg": 3.6,
-    "fantasy_ppg": 9.2
+    "fantasy_ppg": 9.2,
+    "player_id": 1642948
   },
   {
     "name": "Ryan Rollins",
     "team": "MIL",
     "ppg": 12.9,
-    "fantasy_ppg": 27.0
+    "fantasy_ppg": 27.0,
+    "player_id": 1631157
   },
   {
     "name": "Saddiq Bey",
     "team": "NOP",
     "ppg": 14.1,
-    "fantasy_ppg": 26.1
+    "fantasy_ppg": 26.1,
+    "player_id": 1630180
   },
   {
     "name": "Sam Hauser",
     "team": "BOS",
     "ppg": 8.1,
-    "fantasy_ppg": 17.9
+    "fantasy_ppg": 17.9,
+    "player_id": 1630573
   },
   {
     "name": "Sam Merrill",
     "team": "CLE",
     "ppg": 8.8,
-    "fantasy_ppg": 21.6
+    "fantasy_ppg": 21.6,
+    "player_id": 1630241
   },
   {
     "name": "Sandro Mamukelashvili",
     "team": "LAL",
     "ppg": 8.0,
-    "fantasy_ppg": 17.8
+    "fantasy_ppg": 17.8,
+    "player_id": 1630572
   },
   {
     "name": "Santi Aldama",
     "team": "DAL",
     "ppg": 7.1,
-    "fantasy_ppg": 15.2
+    "fantasy_ppg": 15.2,
+    "player_id": 1630583
   },
   {
     "name": "Scoot Henderson",
     "team": "POR",
     "ppg": 11.7,
-    "fantasy_ppg": 16.8
+    "fantasy_ppg": 16.8,
+    "player_id": 1630703
   },
   {
     "name": "Scottie Barnes",
     "team": "TOR",
     "ppg": 28.1,
-    "fantasy_ppg": 51.3
+    "fantasy_ppg": 51.3,
+    "player_id": 1630567
   },
   {
     "name": "Scotty Pippen Jr.",
     "team": "MEM",
     "ppg": 7.3,
-    "fantasy_ppg": 14.5
+    "fantasy_ppg": 14.5,
+    "player_id": 1630590
   },
   {
     "name": "Sergio de Larrea",
     "team": "DAL",
     "ppg": 4.4,
-    "fantasy_ppg": 7.6
+    "fantasy_ppg": 7.6,
+    "player_id": 1643547
   },
   {
     "name": "Shai Gilgeous-Alexander",
     "team": "OKC",
     "ppg": 30.5,
-    "fantasy_ppg": 47.3
+    "fantasy_ppg": 47.3,
+    "player_id": 1628983
   },
   {
     "name": "Sidy Cissoko",
     "team": "POR",
     "ppg": 7.6,
-    "fantasy_ppg": 17.5
+    "fantasy_ppg": 17.5,
+    "player_id": 1631321
   },
   {
     "name": "Simone Fontecchio",
     "team": "MIA",
     "ppg": 3.7,
-    "fantasy_ppg": 6.9
+    "fantasy_ppg": 6.9,
+    "player_id": 1631323
   },
   {
     "name": "Sion James",
     "team": "CHA",
     "ppg": 4.3,
-    "fantasy_ppg": 11.0
+    "fantasy_ppg": 11.0,
+    "player_id": 1642883
   },
   {
     "name": "Spencer Jones",
     "team": "DEN",
     "ppg": 3.4,
-    "fantasy_ppg": 8.5
+    "fantasy_ppg": 8.5,
+    "player_id": 1642461
   },
   {
     "name": "Stephen Curry",
     "team": "GSW",
     "ppg": 29.1,
-    "fantasy_ppg": 46.2
+    "fantasy_ppg": 46.2,
+    "player_id": 201939
   },
   {
     "name": "Stephon Castle",
     "team": "SAS",
-    "ppg": 17.8,
-    "fantasy_ppg": 37.7
+    "ppg": 17.4,
+    "fantasy_ppg": 37.3,
+    "player_id": 1642264
   },
   {
     "name": "Steven Adams",
     "team": "HOU",
     "ppg": 3.8,
-    "fantasy_ppg": 10.9
+    "fantasy_ppg": 10.9,
+    "player_id": 203500
   },
   {
     "name": "Svi Mykhailiuk",
     "team": "UTA",
     "ppg": 6.8,
-    "fantasy_ppg": 13.2
+    "fantasy_ppg": 13.2,
+    "player_id": 1629004
   },
   {
     "name": "T.J. McConnell",
     "team": "IND",
     "ppg": 7.6,
-    "fantasy_ppg": 21.9
+    "fantasy_ppg": 21.9,
+    "player_id": 204456
   },
   {
     "name": "Tacko Fall",
     "team": "PHI",
     "ppg": 1.8,
-    "fantasy_ppg": 6.1
+    "fantasy_ppg": 6.1,
+    "player_id": 1629605
   },
   {
     "name": "Tari Eason",
     "team": "HOU",
     "ppg": 10.8,
-    "fantasy_ppg": 26.2
+    "fantasy_ppg": 26.2,
+    "player_id": 1631106
   },
   {
     "name": "Tarris Reed Jr.",
     "team": "SAS",
     "ppg": 2.3,
-    "fantasy_ppg": 7.1
+    "fantasy_ppg": 7.1,
+    "player_id": 1643542
   },
   {
     "name": "Taurean Prince",
     "team": "DET",
     "ppg": 2.0,
-    "fantasy_ppg": 5.4
+    "fantasy_ppg": 5.4,
+    "player_id": 1627752
   },
   {
     "name": "Taylor Hendricks",
     "team": "MEM",
     "ppg": 8.0,
-    "fantasy_ppg": 14.6
+    "fantasy_ppg": 14.6,
+    "player_id": 1641707
   },
   {
     "name": "Terance Mann",
     "team": "NOP",
     "ppg": 1.1,
-    "fantasy_ppg": 4.6
+    "fantasy_ppg": 4.6,
+    "player_id": 1629611
   },
   {
     "name": "Terrence Shannon Jr",
     "team": "MIN",
     "ppg": 13.7,
-    "fantasy_ppg": 21.4
+    "fantasy_ppg": 21.4,
+    "player_id": 1630545
   },
   {
     "name": "Thomas Bryant",
     "team": "CLE",
     "ppg": 7.6,
-    "fantasy_ppg": 14.6
+    "fantasy_ppg": 14.6,
+    "player_id": 1628418
   },
   {
     "name": "Tidjane Sala\u00fcn",
     "team": "CHA",
     "ppg": 5.6,
-    "fantasy_ppg": 13.3
+    "fantasy_ppg": 13.3,
+    "player_id": 1642275
   },
   {
     "name": "Tim Hardaway Jr.",
     "team": "MIA",
     "ppg": 5.3,
-    "fantasy_ppg": 8.1
+    "fantasy_ppg": 8.1,
+    "player_id": 203501
   },
   {
     "name": "Tobe Awaka",
     "team": "CHI",
     "ppg": 2.8,
-    "fantasy_ppg": 12.0
+    "fantasy_ppg": 12.0,
+    "player_id": 1643591
   },
   {
     "name": "Tobi Lawal",
     "team": "DAL",
     "ppg": 1.4,
-    "fantasy_ppg": 3.5
+    "fantasy_ppg": 3.5,
+    "player_id": 1643588
   },
   {
     "name": "Tobias Harris",
     "team": "SAS",
-    "ppg": 9.6,
-    "fantasy_ppg": 23.4
+    "ppg": 9.3,
+    "fantasy_ppg": 24.7,
+    "player_id": 202699
   },
   {
     "name": "Tolu Smith",
     "team": "DET",
     "ppg": 3.1,
-    "fantasy_ppg": 9.1
+    "fantasy_ppg": 9.1,
+    "player_id": 1642449
   },
   {
     "name": "Tony Bradley",
     "team": "UTA",
     "ppg": 2.0,
-    "fantasy_ppg": 5.2
+    "fantasy_ppg": 5.2,
+    "player_id": 1628396
   },
   {
     "name": "Toumani Camara",
     "team": "POR",
     "ppg": 13.7,
-    "fantasy_ppg": 25.6
+    "fantasy_ppg": 25.6,
+    "player_id": 1641739
   },
   {
     "name": "Trae Young",
     "team": "WAS",
     "ppg": 17.3,
-    "fantasy_ppg": 36.0
+    "fantasy_ppg": 36.0,
+    "player_id": 1629027
   },
   {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
     "ppg": 3.3,
-    "fantasy_ppg": 11.9
+    "fantasy_ppg": 11.9,
+    "player_id": 1631218
   },
   {
     "name": "Tre Donaldson",
     "team": "MIA",
     "ppg": 0.5,
-    "fantasy_ppg": -1.8
+    "fantasy_ppg": -1.8,
+    "player_id": 1643621
   },
   {
     "name": "Tre Johnson",
     "team": "WAS",
     "ppg": 8.2,
-    "fantasy_ppg": 11.4
+    "fantasy_ppg": 11.4,
+    "player_id": 1642848
   },
   {
     "name": "Tre Jones",
     "team": "CHI",
     "ppg": 12.5,
-    "fantasy_ppg": 25.8
+    "fantasy_ppg": 25.8,
+    "player_id": 1630200
   },
   {
     "name": "Tre Mann",
     "team": "WAS",
     "ppg": 1.1,
-    "fantasy_ppg": 3.6
+    "fantasy_ppg": 3.6,
+    "player_id": 1630544
   },
   {
     "name": "Trendon Watford",
     "team": "NOP",
     "ppg": 5.8,
-    "fantasy_ppg": 14.2
+    "fantasy_ppg": 14.2,
+    "player_id": 1630570
   },
   {
     "name": "Trevon Brazile",
     "team": "DEN",
     "ppg": 6.1,
-    "fantasy_ppg": 15.3
+    "fantasy_ppg": 15.3,
+    "player_id": 1642350
   },
   {
     "name": "Trey Lyles",
     "team": "MIN",
     "ppg": 7.4,
-    "fantasy_ppg": 16.6
+    "fantasy_ppg": 16.6,
+    "player_id": 1626168
   },
   {
     "name": "Trey Murphy III",
     "team": "BKN",
     "ppg": 16.9,
-    "fantasy_ppg": 31.5
+    "fantasy_ppg": 31.5,
+    "player_id": 1630530
   },
   {
     "name": "Tristan Enaruna",
     "team": "CLE",
     "ppg": 2.3,
-    "fantasy_ppg": 5.7
+    "fantasy_ppg": 5.7,
+    "player_id": 1642400
   },
   {
     "name": "Tristan da Silva",
     "team": "ORL",
     "ppg": 14.0,
-    "fantasy_ppg": 24.1
+    "fantasy_ppg": 24.1,
+    "player_id": 1641783
   },
   {
     "name": "Ty Jerome",
     "team": "MEM",
     "ppg": 21.9,
-    "fantasy_ppg": 35.5
+    "fantasy_ppg": 35.5,
+    "player_id": 1629660
   },
   {
     "name": "Tyler Bilodeau",
     "team": "BKN",
     "ppg": 5.6,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 1643548
   },
   {
     "name": "Tyler Herro",
     "team": "MIL",
     "ppg": 20.9,
-    "fantasy_ppg": 33.0
+    "fantasy_ppg": 33.0,
+    "player_id": 1629639
   },
   {
     "name": "Tyler Kolek",
     "team": "NYK",
-    "ppg": 4.1,
-    "fantasy_ppg": 13.4
+    "ppg": 3.9,
+    "fantasy_ppg": 12.8,
+    "player_id": 1642278
   },
   {
     "name": "Tyler Nickel",
     "team": "NYK",
     "ppg": 1.3,
-    "fantasy_ppg": 0.7
+    "fantasy_ppg": 0.7,
+    "player_id": 1643589
   },
   {
     "name": "Tyreke Key",
     "team": "TOR",
     "ppg": 3.0,
-    "fantasy_ppg": 9.0
+    "fantasy_ppg": 9.0,
+    "player_id": 1642615
   },
   {
     "name": "Tyrese Haliburton",
     "team": "IND",
     "ppg": 19.9,
-    "fantasy_ppg": 43.8
+    "fantasy_ppg": 43.8,
+    "player_id": 1630169
   },
   {
     "name": "Tyrese Maxey",
     "team": "PHI",
     "ppg": 24.0,
-    "fantasy_ppg": 40.4
+    "fantasy_ppg": 40.4,
+    "player_id": 1630178
   },
   {
     "name": "Tyrese Proctor",
     "team": "CLE",
     "ppg": 7.1,
-    "fantasy_ppg": 14.2
+    "fantasy_ppg": 14.2,
+    "player_id": 1642878
   },
   {
     "name": "Tyus Jones",
     "team": "DEN",
     "ppg": 1.8,
-    "fantasy_ppg": 5.8
+    "fantasy_ppg": 5.8,
+    "player_id": 1626145
   },
   {
     "name": "VJ Edgecombe",
     "team": "PHI",
     "ppg": 13.0,
-    "fantasy_ppg": 32.8
+    "fantasy_ppg": 32.8,
+    "player_id": 1642845
   },
   {
     "name": "Victor Wembanyama",
     "team": "SAS",
-    "ppg": 31.6,
-    "fantasy_ppg": 67.3
+    "ppg": 31.9,
+    "fantasy_ppg": 67.1,
+    "player_id": 1641705
   },
   {
     "name": "V\u00edt Krej\u010d\u00ed",
     "team": "POR",
     "ppg": 2.7,
-    "fantasy_ppg": 6.5
+    "fantasy_ppg": 6.5,
+    "player_id": 1630249
   },
   {
     "name": "Walker Kessler",
     "team": "LAL",
     "ppg": 12.4,
-    "fantasy_ppg": 38.1
+    "fantasy_ppg": 38.1,
+    "player_id": 1631117
   },
   {
     "name": "Walter Clayton Jr.",
     "team": "DAL",
     "ppg": 7.1,
-    "fantasy_ppg": 15.0
+    "fantasy_ppg": 15.0,
+    "player_id": 1642383
   },
   {
     "name": "Wendell Carter Jr.",
     "team": "ORL",
     "ppg": 12.0,
-    "fantasy_ppg": 27.8
+    "fantasy_ppg": 27.8,
+    "player_id": 1628976
   },
   {
     "name": "Will Richard",
     "team": "GSW",
     "ppg": 6.0,
-    "fantasy_ppg": 13.0
+    "fantasy_ppg": 13.0,
+    "player_id": 1642954
   },
   {
     "name": "Will Riley",
     "team": "WAS",
     "ppg": 4.8,
-    "fantasy_ppg": 8.7
+    "fantasy_ppg": 8.7,
+    "player_id": 1642860
   },
   {
     "name": "Yang Hansen",
     "team": "POR",
     "ppg": 3.0,
-    "fantasy_ppg": 7.0
+    "fantasy_ppg": 7.0,
+    "player_id": 1642905
   },
   {
     "name": "Yanic Konan Niederh\u00e4user",
     "team": "LAC",
     "ppg": 5.4,
-    "fantasy_ppg": 12.2
+    "fantasy_ppg": 12.2,
+    "player_id": 1642949
   },
   {
     "name": "Yaxel Lendeborg",
     "team": "GSW",
     "ppg": 18.3,
-    "fantasy_ppg": 34.0
+    "fantasy_ppg": 34.0,
+    "player_id": 1642865
   },
   {
     "name": "Yves Missi",
     "team": "NOP",
     "ppg": 5.5,
-    "fantasy_ppg": 19.0
+    "fantasy_ppg": 19.0,
+    "player_id": 1642274
   },
   {
     "name": "Zaccharie Risacher",
     "team": "DAL",
     "ppg": 9.8,
-    "fantasy_ppg": 22.6
+    "fantasy_ppg": 22.6,
+    "player_id": 1642258
   },
   {
     "name": "Zach Collins",
     "team": "CHI",
     "ppg": 4.0,
-    "fantasy_ppg": 9.7
+    "fantasy_ppg": 9.7,
+    "player_id": 1628380
   },
   {
     "name": "Zach Edey",
     "team": "MEM",
     "ppg": 8.8,
-    "fantasy_ppg": 21.3
+    "fantasy_ppg": 21.3,
+    "player_id": 1641744
   },
   {
     "name": "Zach LaVine",
     "team": "SAC",
     "ppg": 19.7,
-    "fantasy_ppg": 32.2
+    "fantasy_ppg": 32.2,
+    "player_id": 203897
   },
   {
     "name": "Zack Austin",
     "team": "CLE",
     "ppg": 2.8,
-    "fantasy_ppg": 5.5
+    "fantasy_ppg": 5.5,
+    "player_id": 1643113
   },
   {
     "name": "Zeke Nnaji",
     "team": "LAC",
     "ppg": 2.1,
-    "fantasy_ppg": 3.5
+    "fantasy_ppg": 3.5,
+    "player_id": 1630192
   },
   {
     "name": "Ziaire Williams",
     "team": "LAL",
     "ppg": 8.7,
-    "fantasy_ppg": 19.4
+    "fantasy_ppg": 19.4,
+    "player_id": 1630533
   },
   {
     "name": "Zion Williamson",
     "team": "NOP",
     "ppg": 22.5,
-    "fantasy_ppg": 39.8
+    "fantasy_ppg": 39.8,
+    "player_id": 1629627
   },
   {
     "name": "Zuby Ejiofor",
     "team": "ATL",
     "ppg": 6.1,
-    "fantasy_ppg": 13.9
+    "fantasy_ppg": 13.9,
+    "player_id": 1643544
   },
   {
     "name": "Zyon Pullin",
     "team": "MIN",
     "ppg": 5.1,
-    "fantasy_ppg": 11.4
+    "fantasy_ppg": 11.4,
+    "player_id": 1642389
   }
 ]

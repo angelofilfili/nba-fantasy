@@ -7,6 +7,10 @@ from player_lookup import top_scores
 from player_lookup import suggest_player_names
 
 import os
+import asyncio
+from game_logs import get_recent_games
+
+from requests.exceptions import Timeout
 
 STAT_LABELS = {
     "ppg": "Points per game (PPG)",
@@ -36,7 +40,33 @@ async def player(interaction: discord.Interaction, name: str):
 
     else:
         message = f'{result["name"]} {result["team"]} - {result["ppg"]} PPG · {result["fantasy_ppg"]:.1f} Fantasy PPG'
+        await interaction.response.defer()
+        try:
+            recent_games = await asyncio.to_thread(get_recent_games, result["player_id"], "2026-27")
+        except Timeout:
+            message += "\nRecent games unavailable: the NBA request timed out."
+        else:
+            if not recent_games:
+                message += "\nNo recent games found."
+            else:
+                lines = []
+                total = 0
 
+                for game in recent_games:
+                    score = game["fantasy_points"]
+                    lines.append(
+                        f"{game['date']} | {game['matchup']} | {score:.1f} fantasy points"
+                    )
+                    total += score
+
+                count = len(recent_games)
+                average = total / count
+                game_label = "game" if count == 1 else "games"
+                lines.append(f"Last {count} {game_label}: {average:.1f} Fantasy PPG")
+
+                message += "\n\n" + "\n".join(lines)
+        await interaction.edit_original_response(content=message)
+        return
     await interaction.response.send_message(message)
 
 @player.autocomplete("name")
