@@ -8,6 +8,9 @@ from player_lookup import suggest_player_names
 
 import os
 import asyncio
+import logging
+from time import monotonic
+from check_espn_league import format_free_agent_rankings, load_free_agent_rankings
 from game_logs import get_recent_games
 
 from requests.exceptions import Timeout
@@ -127,6 +130,49 @@ async def suggest_stats(interaction: discord.Interaction, current: str):
 
 
 
+
+
+FREE_AGENTS_CACHE_SECONDS = 600
+free_agents_lock = asyncio.Lock()
+free_agents_reply = ""
+free_agents_expires_at = 0.0
+
+
+@bot.tree.command(name="freeagents", description="Rank available players by their last five fantasy scores")
+async def freeagents(interaction: discord.Interaction):
+    global free_agents_reply, free_agents_expires_at
+
+    # The ESPN league is private. Serve its rankings only in the configured server.
+    if interaction.guild_id is None or str(interaction.guild_id) != os.environ.get("ESPN_DISCORD_GUILD_ID"):
+        await interaction.response.send_message("This command is available in the configured league server.", ephemeral=True)
+        return
+
+    if not os.environ.get("ESPN_S2") or not os.environ.get("ESPN_SWID"):
+        await interaction.response.send_message(
+            "ESPN credentials are missing from the bot's startup terminal.",
+            ephemeral=True,
+        )
+        return
+
+    await interaction.response.defer()
+    async with free_agents_lock:
+        if monotonic() >= free_agents_expires_at:
+            try:
+                rankings = await asyncio.to_thread(load_free_agent_rankings)
+            except Exception as error:
+                # ESPN errors can contain session credentials.
+                logging.getLogger("discord.freeagents").warning(
+                    "Free-agent rankings failed: %s", type(error).__name__
+                )
+                message = "Free-agent rankings are unavailable right now."
+            else:
+                free_agents_reply = format_free_agent_rankings(rankings)
+                free_agents_expires_at = monotonic() + FREE_AGENTS_CACHE_SECONDS
+                message = free_agents_reply
+        else:
+            message = free_agents_reply
+
+    await interaction.edit_original_response(content=message)
 
 
 if __name__ == "__main__":
