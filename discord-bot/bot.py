@@ -7,6 +7,7 @@ from player_lookup import top_scores
 from player_lookup import suggest_player_names
 
 import os
+from pathlib import Path
 import asyncio
 import logging
 from time import monotonic
@@ -14,6 +15,9 @@ from check_espn_league import format_free_agent_rankings, load_free_agent_rankin
 from game_logs import get_recent_games
 
 from requests.exceptions import Timeout
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 STAT_LABELS = {
     "ppg": "Points per game (PPG)",
