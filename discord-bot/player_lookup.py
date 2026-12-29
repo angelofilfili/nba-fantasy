@@ -39,7 +39,10 @@ def top_scores(limit, team = None, stat="ppg"):
             if player["team"].casefold() == team.strip().casefold():
                 selected.append(player)
 
-    ranked = sorted(selected, key=lambda player: player[stat], reverse=True)
+    def stat_value(player):
+        return player[stat]
+
+    ranked = sorted(selected, key=stat_value, reverse=True)
     return ranked[:limit]
 
 def suggest_player_names(text):

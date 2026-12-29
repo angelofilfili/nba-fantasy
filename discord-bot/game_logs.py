@@ -33,7 +33,10 @@ if __name__ == "__main__":
         print(f"{game['date']} | {game['matchup']} | {game['fantasy_points']:.1f} fantasy points")
 
     if recent_games:
-        average = sum(game["fantasy_points"] for game in recent_games) / len(recent_games)
+        total = 0
+        for game in recent_games:
+            total += game["fantasy_points"]
+        average = total / len(recent_games)
         print(f"Last {len(recent_games)} games: {average:.1f} Fantasy PPG")
     else:
         print("No games found.")
